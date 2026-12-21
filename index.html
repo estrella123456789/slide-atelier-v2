@@ -4384,7 +4384,7 @@
             const tplSelPos = tplHadFocus ? (prevTplSearch.selectionStart || 0) : 0;
             const prevTplGridScroll = designTemplateLibWrap.querySelector(".tpl-lib-grid")?.scrollTop || 0;
             designTemplateLibWrap.innerHTML = `
-              <div class="tpl-lib-label"><span>真實設計師模板（${libTemplates.length} 套 · ${allRealSlides.length} 頁原版版型）</span></div>
+              <div class="tpl-lib-label"><span>模板（${libTemplates.length} 套 · ${allRealSlides.length} 頁原版版型）</span></div>
               <input id="tplLibSearch" type="search" value="${escapeText(activeTplQuery)}" placeholder="搜尋模板（例：Minimal、Dark、Pitch、Resume…）" style="width:100%;box-sizing:border-box;padding:6px 10px;margin-bottom:6px;border:1px solid var(--border);border-radius:7px;font-size:12px;background:var(--surface);color:var(--fg);" />
               <div class="layout-tabs" style="margin-bottom:6px;flex-wrap:wrap;gap:4px;">
                 ${presentCats.map((c) => {
