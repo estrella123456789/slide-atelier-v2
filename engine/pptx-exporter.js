@@ -526,6 +526,86 @@ window.SlidePptxExporter = (() => {
         };
         if (rot) textOpts.rotate = rot;
         s.addText(runs, textOpts);
+        continue;
+      }
+
+      // Export 3z zero-content-loss injected points (e.g. cv017::2 Management Team 01-04 list!) as native editable PPTX shapes & text
+      if (el.hasAttribute("data-real-injected-points")) {
+        const subEls = Array.from(el.querySelectorAll("*"));
+        // 1) Shapes & dividers
+        for (const sub of subEls) {
+          const scs = getComputedStyle(sub);
+          if (scs.display === "none" || scs.visibility === "hidden") continue;
+          const sr = relRect(sub);
+          if (sr.wPx < 2 || sr.hPx < 1) continue;
+          const sFill = parseColorToHex(scs.backgroundColor);
+          const sAlpha = sFill ? parseAlpha(scs.backgroundColor) : 1;
+          if (sFill && sr.hPx >= 2) {
+            const rad = parseFloat(scs.borderRadius) || 0;
+            const stype = rad >= 4 ? pptx.ShapeType.roundRect : pptx.ShapeType.rect;
+            const so = {
+              x: toInX(sr.xPx), y: toInY(sr.yPx),
+              w: toInX(sr.wPx), h: toInY(sr.hPx),
+              fill: { color: sFill, transparency: sAlpha < 0.98 ? Math.round((1 - sAlpha) * 100) : 0 },
+              line: { type: "none" }
+            };
+            if (stype === pptx.ShapeType.roundRect) so.rectRadius = Math.min(toInX(sr.wPx), toInY(sr.hPx)) / 2;
+            s.addShape(stype, so);
+          }
+          for (const side of ["Top", "Right", "Bottom", "Left"]) {
+            const bw = parseFloat(scs[`border${side}Width`]) || 0;
+            const bc = parseColorToHex(scs[`border${side}Color`]);
+            const bs = scs[`border${side}Style`];
+            if (bw > 0 && bc && bs !== "none" && bs !== "hidden") {
+              const horiz = side === "Top" || side === "Bottom";
+              s.addShape(pptx.ShapeType.rect, {
+                x: toInX(sr.xPx + (side === "Right" ? sr.wPx - bw : 0)),
+                y: toInY(sr.yPx + (side === "Bottom" ? sr.hPx - bw : 0)),
+                w: Math.max(0.01, toInX(horiz ? sr.wPx : bw)),
+                h: Math.max(0.01, toInY(horiz ? bw : sr.hPx)),
+                fill: { color: bc },
+                line: { type: "none" }
+              });
+            }
+          }
+        }
+        // 2) Leaf text nodes
+        const seenNodes = new Set();
+        const markSub = (n) => { seenNodes.add(n); Array.from(n.childNodes || []).forEach(markSub); };
+        for (const sub of subEls) {
+          if (seenNodes.has(sub)) continue;
+          const scs = getComputedStyle(sub);
+          if (scs.display === "none" || scs.visibility === "hidden") continue;
+          if (hasBlockChild(sub)) continue;
+          const txt = (sub.innerText || "").trim();
+          if (!txt) continue;
+          const sr = relRect(sub);
+          if (sr.wPx < 4 || sr.hPx < 4) continue;
+          markSub(sub);
+          const sCol = parseColorToHex(scs.color) || "141413";
+          const sWt = parseInt(scs.fontWeight, 10);
+          const sBold = !Number.isNaN(sWt) ? sWt >= 600 : (scs.fontWeight === "bold");
+          const sFs = parseFloat(scs.fontSize) * PPT_W_IN / SLIDE_W_PX * 72;
+          const sAlign = scs.textAlign === "center" ? "center" : (scs.textAlign === "right" ? "right" : "left");
+          const runs = buildRenderedRuns(sub, sCol, sBold);
+          if (!runs.length) continue;
+          s.addText(runs, {
+            x: toInX(sr.xPx),
+            y: toInY(sr.yPx),
+            w: Math.max(toInX(sr.wPx) + 0.04, 0.1),
+            h: Math.max(toInY(sr.hPx), 0.08),
+            fontSize: sFs,
+            bold: runs.length === 1 ? runs[0].options.bold : undefined,
+            color: runs.length === 1 ? runs[0].options.color : undefined,
+            fontFace: "Microsoft JhengHei",
+            align: sAlign,
+            valign: "top",
+            margin: 0,
+            wrap: false,
+            lineSpacingMultiple: Math.max(1, (parseFloat(scs.lineHeight) || parseFloat(scs.fontSize) * 1.2) / parseFloat(scs.fontSize))
+          });
+        }
+        continue;
       }
     }
 
