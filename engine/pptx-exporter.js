@@ -643,21 +643,22 @@ window.SlidePptxExporter = (() => {
       } catch {}
     }
 
-    // 1. Export all visible SVGs (backdrop + inline rings/diagrams) as crisp independent PNG objects
-    const svgs = Array.from(slideRoot.querySelectorAll("svg"));
-    for (const svg of svgs) {
-      const rr = relRect(svg);
-      if (rr.wPx < 4 || rr.hPx < 4) continue;
-      const png = await svgElementToPngData(svg, rr.wPx, rr.hPx);
-      if (png) {
-        s.addImage({
-          data: png,
-          x: toInX(rr.xPx),
-          y: toInY(rr.yPx),
-          w: toInX(rr.wPx),
-          h: toInY(rr.hPx)
-        });
-      }
+    // 1. Export full-bleed master/template background <img> layers FIRST so cards sit on top
+    const allImgs = Array.from(slideRoot.querySelectorAll("img"));
+    const isBgImg = (im) => Boolean(
+      im.hasAttribute("data-tpl-master-bg") ||
+      im.hasAttribute("data-real-bg") ||
+      im.closest("[data-tpl-native-bg]") ||
+      im.closest('[data-el="bfa-bg"]')
+    );
+    const isDecoImg = (im) => Boolean(im.hasAttribute("data-tpl-deco-img") || im.closest("[data-tpl-deco-layer]"));
+    for (const im of allImgs) {
+      if (!isBgImg(im)) continue;
+      const cs = getComputedStyle(im);
+      if (cs.display === "none") continue;
+      const rr = relRect(im);
+      if (rr.wPx < 10 || rr.hPx < 10) continue;
+      addClippedImage(s, im, rr.xPx, rr.yPx, rr.wPx, rr.hPx, parseRotateDeg(im), cs.objectFit || "cover");
     }
 
     // 2. Export optional background decorative numerals or watermark layers
@@ -681,17 +682,17 @@ window.SlidePptxExporter = (() => {
       });
     }
 
-    // 3. Export raster <img> elements cleanly
-    const imgs = Array.from(slideRoot.querySelectorAll("img"));
-    for (const im of imgs) {
+    // 2.5 Export repeating template edge/corner decorative PNGs above background & below foreground cards
+    for (const im of allImgs) {
+      if (!isDecoImg(im) || isBgImg(im)) continue;
       const cs = getComputedStyle(im);
       if (cs.display === "none") continue;
       const rr = relRect(im);
       if (rr.wPx < 10 || rr.hPx < 10) continue;
-      addClippedImage(s, im, rr.xPx, rr.yPx, rr.wPx, rr.hPx, parseRotateDeg(im), cs.objectFit || "cover");
+      addClippedImage(s, im, rr.xPx, rr.yPx, rr.wPx, rr.hPx, parseRotateDeg(im), cs.objectFit || "contain");
     }
 
-    // 4. Export card / badge / bar / border Shapes separately
+    // 3. Export card / badge / bar / border Shapes BEFORE foreground <img> & <svg> so icons are NEVER buried!
     const allEls = Array.from(slideRoot.querySelectorAll("*")).filter((el) => {
       if (el.closest("svg") || el.closest('[data-el="bfa-bg"]') || el.closest('[data-el="noir-bg"]') || el.closest("[data-pro-theme-deco]")) return false;
       const tag = el.tagName.toLowerCase();
@@ -761,6 +762,33 @@ window.SlidePptxExporter = (() => {
         });
       }
 
+    }
+
+    // 4. Export foreground raster <img> elements above card frames
+    for (const im of allImgs) {
+      if (isBgImg(im) || isDecoImg(im)) continue;
+      const cs = getComputedStyle(im);
+      if (cs.display === "none") continue;
+      const rr = relRect(im);
+      if (rr.wPx < 10 || rr.hPx < 10) continue;
+      addClippedImage(s, im, rr.xPx, rr.yPx, rr.wPx, rr.hPx, parseRotateDeg(im), cs.objectFit || "cover");
+    }
+
+    // 5. Export all visible SVGs (card icons + inline rings/diagrams) ON TOP of card & badge shapes
+    const svgs = Array.from(slideRoot.querySelectorAll("svg"));
+    for (const svg of svgs) {
+      const rr = relRect(svg);
+      if (rr.wPx < 4 || rr.hPx < 4) continue;
+      const png = await svgElementToPngData(svg, rr.wPx, rr.hPx);
+      if (png) {
+        s.addImage({
+          data: png,
+          x: toInX(rr.xPx),
+          y: toInY(rr.yPx),
+          w: toInX(rr.wPx),
+          h: toInY(rr.hPx)
+        });
+      }
     }
 
     // 5. Export each visible leaf text element as an individual PowerPoint TextBox

@@ -2679,7 +2679,7 @@
   <script src="engine/template-svgs.js"></script>
   <script src="engine/content-state.js?v=adaptive-prose-1"></script>
   <script src="engine/renderer.js?v=adaptive-prose-1"></script>
-  <script src="engine/pptx-exporter.js?v=20261221r12"></script>
+  <script src="engine/pptx-exporter.js?v=20261221r13"></script>
   <script src="engine/vendor/jszip.min.js"></script>
   <script src="engine/importer.js?v=20261221r8"></script>
   <script src="engine/topics.js?v=independent-md-1"></script>
@@ -2691,8 +2691,8 @@
   <script src="engine/shader-studio.js"></script>
   <script src="engine/icon-library.js"></script>
   <script src="engine/universal-layouts.js?v=20261221r8"></script>
-  <script src="engine/real-pptx-renderer.js?v=20261221r10"></script>
-  <script src="engine/template-library.js?v=20261221r10"></script>
+  <script src="engine/real-pptx-renderer.js?v=20261221r11"></script>
+  <script src="engine/template-library.js?v=20261221r11"></script>
   <script>
     (async () => {
       await window.SlideTopicsReady;
@@ -2839,7 +2839,7 @@
         }
       } catch {}
       // Auto-migrate stale frozen DOM snapshots from older renderer versions (keeps user text in pageOverrides!)
-      const RENDERER_MIGRATION_VER = "20261221r10";
+      const RENDERER_MIGRATION_VER = "20261221r11";
       try {
         if (localStorage.getItem("slide_atelier_renderer_ver") !== RENDERER_MIGRATION_VER) {
           state.customHtmlByPage = {};
@@ -3644,18 +3644,37 @@
                 }
                 if (rep) chosenBg = rep[0];
               }
+              const oldBg = target.querySelector("[data-tpl-native-bg]");
+              if (oldBg) oldBg.remove();
+              const oldDeco = target.querySelector("[data-tpl-deco-layer]");
+              if (oldDeco) oldDeco.remove();
+              let bgWrap = null;
               if (chosenBg) {
-                const oldBg = target.querySelector("[data-tpl-native-bg]");
-                if (oldBg) oldBg.remove();
-                const bgWrap = document.createElement("div");
+                bgWrap = document.createElement("div");
                 bgWrap.setAttribute("data-tpl-native-bg", "true");
                 bgWrap.style.cssText = "position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;";
                 const scrim = tplTheme.dark ? "rgba(10,15,28,0.42)" : "rgba(250,247,241,0.34)";
                 bgWrap.innerHTML = `<img src="${escapeText(chosenBg)}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;" /><div style="position:absolute;inset:0;background:${scrim};pointer-events:none;"></div>`;
                 if (target.firstChild) target.insertBefore(bgWrap, target.firstChild);
                 else target.appendChild(bgWrap);
+              }
+              let decoEl = null;
+              if (/^cv\d+/i.test(activeTpl.id || "") && TplLib && typeof TplLib.renderMasterDecoHtml === "function") {
+                const decoHtml = TplLib.renderMasterDecoHtml(activeTpl, chosenBg, "");
+                if (decoHtml) {
+                  const tmp = document.createElement("div");
+                  tmp.innerHTML = decoHtml;
+                  decoEl = tmp.firstElementChild;
+                  if (decoEl) {
+                    if (bgWrap && bgWrap.nextSibling) target.insertBefore(decoEl, bgWrap.nextSibling);
+                    else if (target.firstChild && !bgWrap) target.insertBefore(decoEl, target.firstChild);
+                    else target.appendChild(decoEl);
+                  }
+                }
+              }
+              if (bgWrap || decoEl) {
                 Array.from(target.children).forEach((ch) => {
-                  if (ch === bgWrap || ch === bar) return;
+                  if (ch === bgWrap || ch === decoEl || ch === bar) return;
                   if (getComputedStyle(ch).position === "static") ch.style.position = "relative";
                   if (!ch.style.zIndex) ch.style.zIndex = "1";
                 });

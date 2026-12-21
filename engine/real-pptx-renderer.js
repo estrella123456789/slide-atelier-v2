@@ -779,14 +779,31 @@
     const isInsideVisBox = (x, y, w, h) => isInsideBoxList(visBoxes, x, y, w, h);
 
     // Exact-N Horizontal Re-Centering when fewer points than template slots leave empty space on one side
+    // SAFETY GUARD: only shift when the visible & hidden items form a pure horizontal row with NO unlinked
+    // sibling shapes/slots in the same vertical band (prevents tearing asymmetrical/vertical stacks like cv009::s6).
     let shiftX = 0;
     if (ptCount > 0 && hiddenBoxes.length > 0 && visBoxes.length > 0) {
       const visMinX = Math.min(...visBoxes.map((b) => b.x));
       const visMaxX = Math.max(...visBoxes.map((b) => b.x + b.w));
       const visMinY = Math.min(...visBoxes.map((b) => b.y));
+      const visMaxY = Math.max(...visBoxes.map((b) => b.y + b.h));
       const hidMinY = Math.min(...hiddenBoxes.map((b) => b.y));
       const spanW = visMaxX - visMinX;
-      if (Math.abs(visMinY - hidMinY) < 120 && spanW < 1050) {
+      const allShapes = Array.isArray(sceneSlide.shapes) ? sceneSlide.shapes : [];
+      const allSlots = Array.isArray(sceneSlide.slots) ? sceneSlide.slots : [];
+      const hasUnlinkedInBand = [...allShapes, ...allSlots].some((it) => {
+        if (!it || typeof it !== "object") return false;
+        const pi = it.pointIndex;
+        if (pi !== null && pi !== undefined && pi !== "") return false;
+        const role = String(it.role || "");
+        if (role === "title" || role === "sub" || role === "subtitle") return false;
+        const iw = Math.max(0, num(it.w, 0)), ih = Math.max(0, num(it.h, 0));
+        // Ignore full-bleed backdrops
+        if (iw >= 1000 && ih >= 550) return false;
+        const iy = num(it.y, 0);
+        return iy < visMaxY - 4 && iy + ih > visMinY + 4;
+      });
+      if (!hasUnlinkedInBand && Math.abs(visMinY - hidMinY) < 120 && spanW < 1050) {
         const candidate = Math.round(((1280 - spanW) / 2) - visMinX);
         if (Math.abs(candidate) >= 30 && visMinX + candidate >= 24 && visMaxX + candidate <= 1256) {
           shiftX = candidate;

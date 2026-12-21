@@ -856,6 +856,63 @@
     return `${basePrefix || ""}${src.replace(/^\.?\//, "")}`;
   }
 
+  function collectRepeatedEdgeDecos(tpl, excludeSrc) {
+    if (!tpl || !Array.isArray(tpl.slides) || !tpl.slides.length) return [];
+    const srcOcc = Object.create(null);
+    for (let si = 0; si < tpl.slides.length; si++) {
+      const s = tpl.slides[si];
+      const seenInSlide = new Set();
+      for (const im of (Array.isArray(s?.images) ? s.images : [])) {
+        const src = String(im?.src || "");
+        if (!src || src === excludeSrc) continue;
+        // Only transparent graphic formats (PNG / SVG) — skip JPEG photos
+        if (!/\.(?:png|svg)(?:$|\?)/i.test(src)) continue;
+        const w = Number(im.w) || 0, h = Number(im.h) || 0;
+        const x = Number(im.x) || 0, y = Number(im.y) || 0;
+        if (w < 40 || h < 35 || w > 660 || h > 420) continue;
+        // Skip thin vertical edge strips that clash with card borders
+        if (w < 55 && h > 260) continue;
+        // Must touch the outer frame/corner margin so it never covers central reading zone
+        const isEdge = (x <= 180 || x + w >= 1100 || y <= 130 || y + h >= 590);
+        if (!isEdge) continue;
+        if (seenInSlide.has(src)) continue;
+        seenInSlide.add(src);
+        if (!srcOcc[src]) srcOcc[src] = [];
+        srcOcc[src].push({ src, x, y, w, h, rot: Number(im.rot) || 0 });
+      }
+    }
+    const candidates = Object.entries(srcOcc)
+      .filter(([, occ]) => occ.length >= 2)
+      .sort((a, b) => b[1].length - a[1].length)
+      .map(([, occ]) => occ[0]);
+    // Keep up to 6 non-overlapping edge/corner decorations
+    const picked = [];
+    for (const c of candidates) {
+      if (picked.length >= 6) break;
+      const overlaps = picked.some((p) => {
+        const ix = Math.max(0, Math.min(p.x + p.w, c.x + c.w) - Math.max(p.x, c.x));
+        const iy = Math.max(0, Math.min(p.y + p.h, c.y + c.h) - Math.max(p.y, c.y));
+        const ia = ix * iy;
+        const minA = Math.min(p.w * p.h, c.w * c.h);
+        return minA > 0 && ia / minA > 0.3;
+      });
+      if (!overlaps) picked.push(c);
+    }
+    return picked;
+  }
+
+  function renderMasterDecoHtml(tpl, excludeSrc, basePrefix) {
+    if (!tpl || !/^cv\d+/i.test(tpl.id || "")) return "";
+    const decos = collectRepeatedEdgeDecos(tpl, excludeSrc);
+    if (!decos.length) return "";
+    const imgs = decos.map((d) => {
+      const srcUrl = resolveTplSrc(d.src, basePrefix);
+      const rotCss = d.rot ? `transform:rotate(${d.rot}deg);` : "";
+      return `<img data-tpl-deco-img="true" src="${escapeHtml(srcUrl)}" alt="" style="position:absolute;left:${d.x}px;top:${d.y}px;width:${d.w}px;height:${d.h}px;object-fit:contain;opacity:0.82;pointer-events:none;${rotCss}" />`;
+    }).join("");
+    return `<div data-tpl-deco-layer="true" data-layer-label="模板裝飾圖案" style="position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;">${imgs}</div>`;
+  }
+
   function renderMasterChrome(tpl, t, basePrefix, slideIdxHint = 0) {
     if (!tpl || !tpl.isRealScene || !Array.isArray(tpl.slides) || !tpl.slides.length) return "";
     // 1. Clean PresentationGO master decks
@@ -875,9 +932,8 @@
         return `<div data-tpl-master-chrome="true" style="position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;"><img data-tpl-master-bg="true" src="${escapeHtml(srcUrl)}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;" /><div style="position:absolute;inset:0;background:${scrim};pointer-events:none;"></div></div>`;
       }
     }
-    // 2. Real Canva templates (cv*): keep the template's authentic REPEATED background texture (>=2 slides)
-    //    checking BOTH slide.background.src AND repeated full-bleed images[] (e.g. cv010, cv017, cv050 paper PNGs!)
-    //    so switching to ANY layout NEVER strips the selected template's style!
+    // 2. Real Canva templates (cv*): keep BOTH the template's repeated full-bleed background texture
+    //    AND its repeated transparent corner/edge decorative PNGs (e.g. cv008 doodles, cv017 corner flowers)!
     if (/^cv\d+/i.test(tpl.id || "")) {
       const bgCounts = Object.create(null);
       for (const s of tpl.slides) {
@@ -899,12 +955,16 @@
         }
         repEntry = Object.entries(fullCounts).sort((a, b) => b[1] - a[1]).find(([, cnt]) => cnt >= 2);
       }
-      if (repEntry) {
-        const srcUrl = resolveTplSrc(repEntry[0], basePrefix);
+      const bgSrc = repEntry ? repEntry[0] : "";
+      let bgHtml = "";
+      if (bgSrc) {
+        const srcUrl = resolveTplSrc(bgSrc, basePrefix);
         // Very light subtle veil so busy vintage paintings/textures stay unmistakable while keeping text crisp
         const veil = t.dark ? "rgba(10,12,18,0.38)" : "rgba(250,247,241,0.34)";
-        return `<div data-tpl-master-chrome="true" data-layer-label="背景底圖" style="position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;"><img data-tpl-master-bg="true" src="${escapeHtml(srcUrl)}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;" /><div style="position:absolute;inset:0;background:${veil};pointer-events:none;"></div></div>`;
+        bgHtml = `<div data-tpl-master-chrome="true" data-layer-label="背景底圖" style="position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;"><img data-tpl-master-bg="true" src="${escapeHtml(srcUrl)}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;" /><div style="position:absolute;inset:0;background:${veil};pointer-events:none;"></div></div>`;
       }
+      const decoHtml = renderMasterDecoHtml(tpl, bgSrc, basePrefix);
+      return `${bgHtml}${decoHtml}`;
     }
     return "";
   }
@@ -1227,7 +1287,7 @@
           ${renderHeader(t, page)}
           <div data-tpl-body="true" style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:${ds.gap}px;">
             ${res.html}
-            ${showSummaryBar ? `<div style="flex-shrink:0;padding:12px 18px;border-left:4px solid ${t.accent};background:${t.pillBg};border-radius:6px;font-family:${t.fontBody};font-size:16px;line-height:1.45;color:${t.text};">${escapeHtml(summary)}</div>` : ""}
+            ${showSummaryBar ? `<div style="flex-shrink:0;padding:12px 18px;border-left:4px solid ${t.accent};background:${t.dark ? "rgba(22,27,38,0.88)" : "rgba(255,255,255,0.88)"};border-radius:6px;font-family:${t.fontBody};font-size:16px;line-height:1.45;color:${t.text};">${escapeHtml(summary)}</div>` : ""}
           </div>
         `;
       }
@@ -1248,7 +1308,7 @@
         ${renderHeader(t, page)}
         <div data-tpl-body="true" style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:${ds.gap}px;">
           ${body}
-          ${showSummaryBar ? `<div style="flex-shrink:0;padding:12px 18px;border-left:4px solid ${t.accent};background:${t.pillBg};border-radius:6px;font-family:${t.fontBody};font-size:16px;line-height:1.45;color:${t.text};">${escapeHtml(summary)}</div>` : ""}
+          ${showSummaryBar ? `<div style="flex-shrink:0;padding:12px 18px;border-left:4px solid ${t.accent};background:${t.dark ? "rgba(22,27,38,0.88)" : "rgba(255,255,255,0.88)"};border-radius:6px;font-family:${t.fontBody};font-size:16px;line-height:1.45;color:${t.text};">${escapeHtml(summary)}</div>` : ""}
         </div>
       `;
     }
@@ -1511,6 +1571,7 @@
     get,
     autoAssign,
     render,
+    renderMasterDecoHtml,
     fit
   };
 })(typeof window !== "undefined" ? window : globalThis);
