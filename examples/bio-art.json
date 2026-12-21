@@ -1,0 +1,541 @@
+{
+  "id": "bio-art",
+  "title": "生物藝術（Bio-Art）：當細菌、黏菌與 DNA 成為創作媒材",
+  "label": "生物藝術 Bio-Art（12頁）",
+  "shortLabel": "Bio-Art",
+  "preferredStyle": "botanical-line",
+  "chapters": [
+    "導論與歷史",
+    "科學與基因",
+    "生物計算",
+    "微生物與組織",
+    "DNA 與倫理"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia — Bioart",
+      "url": "https://en.wikipedia.org/wiki/Bioart"
+    },
+    {
+      "title": "Wikipedia — Green fluorescent protein",
+      "url": "https://en.wikipedia.org/wiki/Green_fluorescent_protein"
+    },
+    {
+      "title": "Wikipedia — Eduardo Kac",
+      "url": "https://en.wikipedia.org/wiki/Eduardo_Kac"
+    },
+    {
+      "title": "Wikipedia — Physarum polycephalum",
+      "url": "https://en.wikipedia.org/wiki/Physarum_polycephalum"
+    },
+    {
+      "title": "Wikipedia — Cortical Labs",
+      "url": "https://en.wikipedia.org/wiki/Cortical_Labs"
+    },
+    {
+      "title": "Wikipedia — Microbial art",
+      "url": "https://en.wikipedia.org/wiki/Microbial_art"
+    },
+    {
+      "title": "Wikipedia — SymbioticA",
+      "url": "https://en.wikipedia.org/wiki/SymbioticA"
+    },
+    {
+      "title": "Wikipedia — Joe Davis (artist)",
+      "url": "https://en.wikipedia.org/wiki/Joe_Davis_(artist)"
+    },
+    {
+      "title": "Wikipedia — Heather Dewey-Hagborg",
+      "url": "https://en.wikipedia.org/wiki/Heather_Dewey-Hagborg"
+    }
+  ],
+  "pages": [
+    {
+      "mode": "cover-split-photo",
+      "chapter": "導論與歷史",
+      "kicker": "BIO-ART · 生命科學與當代藝術",
+      "title": "生物藝術（Bio-Art）：當細菌、黏菌與 DNA 成為創作媒材",
+      "sub": "走進濕實驗室與培養皿，見證會生長、演化與運算的活體藝術實踐。",
+      "summary": "把**實驗室當畫室**、培養皿當畫布，讓生命過程本身成為作品。",
+      "points": [
+        {
+          "num": "01",
+          "title": "基因與活體色票",
+          "stat": "GFP / 瓊脂",
+          "desc": "運用發光蛋白與色素細菌，在黑暗中點亮生命色彩。"
+        },
+        {
+          "num": "02",
+          "title": "黏菌與神經電腦",
+          "stat": "80萬神經元",
+          "desc": "從無腦黏菌路網演進至可編程商用生物電腦 CL1。"
+        },
+        {
+          "num": "03",
+          "title": "組織與基因倫理",
+          "stat": "DNA 隱私",
+          "desc": "跨越半活體雕塑與分子編碼，叩問動物權與法律紅線。"
+        }
+      ],
+      "image": "assets/bio-art/agar-art-microbial.jpg",
+      "notes": "封面圖為錢永健（Roger Tsien）實驗室以多種螢光蛋白基因改造細菌繪製的聖地牙哥海灘培養皿畫作。"
+    },
+    {
+      "mode": "before-after-compare",
+      "chapter": "導論與歷史",
+      "kicker": "01 · 定義與創作光譜",
+      "title": "從畫布走進實驗室：生物藝術的兩大創作光譜",
+      "sub": "界定生物藝術不僅取決於是否操作活體組織，也包含對生技社會衝擊的批判性設計。",
+      "summary": "在實驗室實作與推測設計之間，開展跨學科的公共對話。",
+      "points": [
+        {
+          "num": "01",
+          "title": "狹義：濕實驗室活體派",
+          "stat": "直接操作活體",
+          "desc": "作品必須在實驗室直接培養或改造活生物物質，涵蓋基因轉殖、組織支架與微生物菌落。",
+          "action": "實作範例：GFP 轉殖生物、半活體組織雕塑與瓊脂菌畫"
+        },
+        {
+          "num": "02",
+          "title": "廣義：社會批判設計派",
+          "stat": "反思生技盲點",
+          "desc": "運用醫學影像或推測專案探討倫理爭議，如 Ray Fish 基因魟魚鞋、BiteLabs 名人細胞香腸與鬥魚駕駛的《Augmented Fish Reality》。",
+          "action": "批判焦點：挑起商業濫用基因工程與消費文化的辯論"
+        }
+      ],
+      "image": null,
+      "notes": "生物藝術存在狹義濕實驗室實作與廣義批判性推測設計兩大光譜；廣義案例如 Ray Fish Shoes、BiteLabs 與 Ken Rinaldo《Augmented Fish Reality》。"
+    },
+    {
+      "mode": "horizontal-timeline",
+      "chapter": "導論與歷史",
+      "kicker": "02 · 跨世紀演進脈絡",
+      "title": "從解剖學先驅到 AI 雷射真菌：百年跨界演進軸",
+      "sub": "從文藝復興的細膩自然觀察，逐步發展為演算法引導活體生長的當代工具。",
+      "summary": "跨越五百年的跨界探索，將生物系統正式納入藝術表現媒介。",
+      "points": [
+        {
+          "num": "01",
+          "title": "達文西解剖研究",
+          "stat": "文藝復興",
+          "desc": "親手解剖約 30 具人類遺體並結合機械設計，奠定藝術與生命科學融合先驅。",
+          "action": "觀測人體構造與植物光學"
+        },
+        {
+          "num": "02",
+          "title": "海克爾自然形態",
+          "stat": "1904 年",
+          "desc": "出版《自然界的藝術形態》，以精緻插畫呈現微生物幾何構造，深刻啟發設計界。",
+          "action": "建立生物形態視覺百科"
+        },
+        {
+          "num": "03",
+          "title": "Peter Weibel 命名",
+          "stat": "1981 年",
+          "desc": "於論文《Biotechnology and Art》率先提出 bioart 一詞，早於基因轉殖藝術浪潮。",
+          "action": "確立生物系統藝術概念"
+        },
+        {
+          "num": "04",
+          "title": "AI 雷射真菌繪畫",
+          "stat": "2024 年",
+          "desc": "Kexin Wang 等於 SIGGRAPH Asia 發表零程式碼工具，結合神經網路與雷射藉避光性作畫。",
+          "action": "演算法與活體菌絲協作"
+        }
+      ],
+      "image": null,
+      "notes": "1981 年 Peter Weibel 率先提出 bioart；2024 年 SIGGRAPH Asia 由布朗大學、RISD 與 RCA 團隊（Kexin Wang 等）發表神經網路元胞自動機結合雷射控制絲狀真菌避光生長之創作工具。"
+    },
+    {
+      "mode": "photo-story-split",
+      "chapter": "科學與基因",
+      "kicker": "03 · 發光科學基礎",
+      "title": "綠色螢光蛋白（GFP）：點亮活體藝術的分子手電筒",
+      "sub": "分離自維多利亞多管發光水母（Aequorea victoria），成為跨物種顯影核心技術。",
+      "summary": "無須外加輔因子即可自發折疊發光，為生物藝術開啟彩虹調色盤。",
+      "points": [
+        {
+          "num": "01",
+          "title": "免輔因子自發折疊",
+          "stat": "238 胺基酸",
+          "desc": "僅需環境氧氣即可自行形成發光團（395 nm 激發、509 nm 放射），可無縫移植至細菌與哺乳類細胞。"
+        },
+        {
+          "num": "02",
+          "title": "四階段科學接力",
+          "stat": "2008 諾貝爾獎",
+          "desc": "下村脩純化蛋白、Douglas Prasher（1992）選殖基因並寄出樣本，Martin Chalfie 與錢永健接力推向巔峰。"
+        },
+        {
+          "num": "03",
+          "title": "工程改造彩虹色票",
+          "stat": "BFP / CFP / YFP",
+          "desc": "錢永健團隊透過 S65T 與定點突變拓展出藍、青、黃螢光色票，徹底改變科學觀測與菌畫創作。"
+        }
+      ],
+      "image": "assets/bio-art/gfp-jellyfish.jpg",
+      "notes": "天然 GFP 約 27 kD、對應 730 鹼基對、量子產率達 0.79；2008 年由下村脩、Martin Chalfie 與錢永健共享諾貝爾化學獎。"
+    },
+    {
+      "mode": "dual-nested-stat",
+      "chapter": "科學與基因",
+      "kicker": "04 · 基因轉殖藝術",
+      "title": "Eduardo Kac 的基因詩學：從《Genesis》到螢光兔 Alba",
+      "sub": "1998 年提出基因轉殖藝術（Transgenic Art），將經文、水母基因與自身序列寫入活體生命。",
+      "summary": "跨物種創作不僅挑戰科學與語言邊界，也引發藝術史著名的倫理與公關爭議。",
+      "dualGroups": [
+        {
+          "num": "01",
+          "title": "《Genesis》與《Edunia》跨物種編碼",
+          "stats": [
+            {
+              "value": "UV 突變",
+              "label": "觀眾遠端照射改寫聖經細菌 DNA"
+            },
+            {
+              "value": "Plantimal",
+              "label": "將人類基因植入矮牽牛花紅色葉脈"
+            }
+          ],
+          "summary": "1998–1999 年《Genesis》將《創世紀 1:26》轉成摩斯密碼與鹼基序列，任觀眾開啟紫外光改寫基因；2003–2008 年《Edunia》奪得 Ars Electronica 金尼卡獎。"
+        },
+        {
+          "num": "02",
+          "title": "《GFP Bunny》Alba 的光影與爭議",
+          "stats": [
+            {
+              "value": "2000 年",
+              "label": "法國亞維儂發表植入 GFP 白化兔"
+            },
+            {
+              "value": "藍光顯影",
+              "label": "日常呈白毛，僅特定藍光／UV 發綠光"
+            }
+          ],
+          "summary": "Kac 參訪法國研究機構時遇見 Alba，該機構並未同意公開展出並拒絕領養；Kac 隨後釋出人工調綠宣傳照控訴審查，引爆全球動物倫理與真實性辯論。"
+        }
+      ],
+      "points": [
+        {
+          "num": "01",
+          "title": "Genesis 經文突變",
+          "stat": "1998–1999",
+          "desc": "將聖經經文轉譯為細菌鹼基序列，展覽後生物突變改寫了原本宣告人類統治萬物的文字。"
+        },
+        {
+          "num": "02",
+          "title": "Alba 光學與領養真相",
+          "stat": "2000 年",
+          "desc": "Alba 在自然光下與一般白兔無異，僅在藍光或紫外光下顯影；對外宣傳照曾經過人工調綠。"
+        },
+        {
+          "num": "03",
+          "title": "Edunia 人花混種",
+          "stat": "2008 金尼卡獎",
+          "desc": "將創作者自身基因片段植入矮牽牛花瓣葉脈，作品獲紐約 MoMA 與倫敦 Tate Modern 典藏。"
+        }
+      ],
+      "image": null,
+      "notes": "Eduardo Kac 早年亦以 1997 年《Time Capsule》體內植入 RFID 晶片推廣 bio art 一詞，並於 1998 年正式提出 transgenic art。"
+    },
+    {
+      "mode": "photo-story-split",
+      "chapter": "生物計算",
+      "kicker": "05 · 無腦生物計算",
+      "title": "沒有大腦的建築師：多頭絨泡菌重繪東京鐵路網",
+      "sub": "多頭絨泡菌（Physarum polycephalum）屬單一巨大多核原生生物，靠局部正回饋完成最佳化運算。",
+      "summary": "無須神經系統，只靠管壁收縮與養分流速調整即可長出高效路網。",
+      "points": [
+        {
+          "num": "01",
+          "title": "單細胞高速原生質流",
+          "stat": "100 秒週期",
+          "desc": "直徑可逾 30 公分，管壁肌動蛋白以每秒 1 毫米流速每百秒反轉方向，藉泰勒擴散傳遞訊號。"
+        },
+        {
+          "num": "02",
+          "title": "重建東京與 36 城鎮路網",
+          "stat": "2010 年實驗",
+          "desc": "依地理座標放置燕麥片後，黏菌長出的營養網在效率、容錯率與成本三指標均媲美真實東京鐵路。"
+        },
+        {
+          "num": "03",
+          "title": "週期記憶與營養平衡",
+          "stat": "60 小時達衡",
+          "desc": "經歷每 60 分鐘冷乾刺激後能準點提前減速（最多連續 7 次），並精準分配攝取蛋白與碳水比例。"
+        }
+      ],
+      "image": "assets/bio-art/physarum-slime-mold.jpg",
+      "notes": "多頭絨泡菌在迷宮、東京鐵路網以及英國與伊比利半島公路網實驗皆展現高度結構最佳化能力。"
+    },
+    {
+      "mode": "photo-story-split",
+      "chapter": "生物計算",
+      "kicker": "06 · 2025–2026 濕體生物電腦",
+      "title": "超越黏菌極限：Cortical Labs CL1 開啟活體神經元運算",
+      "sub": "單細胞黏菌邏輯閘難以擴展成複雜電路，2025 年澳洲 Cortical Labs 發表首款商用生物電腦 CL1。",
+      "summary": "將人類幹細胞神經元結合 **59 電極陣列**與維生系統，支援 **Python API** 並於 2026 年登陸新加坡生物資料中心。",
+      "points": [
+        {
+          "num": "01",
+          "title": "活體神經元晶片",
+          "stat": "800,000 顆",
+          "statLabel": "人類神經元",
+          "desc": "由志願者皮膚或血球幹細胞分化而來，耦合 59 電極陣列與低於 1 毫秒延遲系統，20 萬顆細胞一週內即可學會遊戲。",
+          "action": "2025 年 3 月發表（售價 $35,000），支援 Python 編程"
+        },
+        {
+          "num": "02",
+          "title": "內建維生續航力",
+          "stat": "6 個月",
+          "statLabel": "標稱運作壽命",
+          "desc": "配備微型營養循環與氣體控制系統，標稱運作長達半年（部分培養維持達一年），並推出雲端濕體租用服務。",
+          "action": "2026 年 8 月新加坡與 NUS 啟用 20 台 CL1 資料中心原型"
+        },
+        {
+          "num": "03",
+          "title": "極致低耗能優勢",
+          "stat": "850–1,000 W",
+          "statLabel": "30 台機櫃總耗電",
+          "desc": "藉助生物突觸可塑性進行平行運算，整座 30 台機櫃耗電遠低於傳統矽基 AI 資料中心，並可應用於藥物測試。",
+          "action": "同步引發類器官是否具意識或痛覺之倫理探討"
+        }
+      ],
+      "image": "assets/bio-art/ai-biochip-cl1.jpg",
+      "notes": "資料涵蓋 Cortical Labs 2022 年 DishBrain 論文、2025 年 3 月 CL1 商用生物電腦及 2026 年 8 月新加坡生物資料中心原型；配圖為 AI 依植物線稿風格生成之活體神經元晶片視覺。"
+    },
+    {
+      "mode": "photo-story-split",
+      "chapter": "微生物與組織",
+      "kicker": "07 · 培養皿上的活體油畫",
+      "title": "微生物瓊脂繪畫：會自行繁殖浮現的活體顏料",
+      "sub": "下筆時瓊脂表面幾乎透明，經培養箱孵育分裂為億萬菌落後，畫作才真正浮現。",
+      "summary": "結合天然色素菌、pH 顯色培養基與樹脂封存，讓微觀生態成為藝術舞台。",
+      "points": [
+        {
+          "num": "01",
+          "title": "天然色素與發光菌",
+          "stat": "紫 / 粉 / 黃",
+          "desc": "紫色桿菌、黏質沙雷氏菌與費氏弧菌提供天然色票，或結合 GFP 螢光改造菌繪製海灘風景。"
+        },
+        {
+          "num": "02",
+          "title": "差異培養基變色",
+          "stat": "pH 顯色",
+          "desc": "在 TCBS 培養基中，細菌分解蔗糖降低 pH 值，使 Bromothymol Blue 指示劑將深綠背景轉為淺黃。"
+        },
+        {
+          "num": "03",
+          "title": "細菌攝影術與封存",
+          "stat": "環氧樹脂",
+          "desc": "以放射線局部殺菌印出黑白階調，待菌落達到理想狀態後用環氧樹脂或壓克力永久定格。"
+        },
+        {
+          "num": "04",
+          "title": "弗萊明至 ASM 大賽",
+          "stat": "200+ 件參賽",
+          "desc": "盤尼西林發現者弗萊明早年便創作菌畫；2020 年美國微生物學會瓊脂藝術大賽已破兩百件參賽。"
+        }
+      ],
+      "image": "assets/bio-art/agar-art-microbial.jpg",
+      "notes": "圖為錢永健實驗室使用螢光蛋白改造菌在培養皿繪製之作品；ASM 自 2015 年起舉辦年度 Agar Art Contest。"
+    },
+    {
+      "mode": "three-col-defense",
+      "chapter": "微生物與組織",
+      "kicker": "08 · 組織工程與半活體",
+      "title": "SymbioticA 與半活體雕塑：游走於器物與生命之間",
+      "sub": "西澳大學 SymbioticA（2000–2024）曾接待逾 120 位駐村創作者並奪金尼卡獎，2024 年雖有 1.3 萬人連署仍關閉。",
+      "summary": "以生物支架培養**半活體（Semi-Living）**組織，迫使人類直面照護與終結活體展品的責任。",
+      "points": [
+        {
+          "num": "01",
+          "title": "《無受害者皮革》",
+          "stat": "Victimless Leather",
+          "desc": "TC&A 以活細胞在生物反應器長出迷你無殺生皮革外套；展中因細胞生長過快失控，策展方被迫切斷養分處死展品。",
+          "action": "揭露人類無法逃避對人造生命的照護責任"
+        },
+        {
+          "num": "02",
+          "title": "《Extra Ear》手臂人耳",
+          "stat": "歷時 12 年",
+          "desc": "2003 年於 SymbioticA 培養 1/4 比例人耳；Stelarc 2006 年起將人造耳植入前臂並加裝連網麥克風共享聽覺。",
+          "action": "挑戰身體擴增與聯網感官的自主邊界"
+        },
+        {
+          "num": "03",
+          "title": "《防彈皮膚》蜘蛛絲組織",
+          "stat": "Bulletproof Skin",
+          "desc": "Jalila Essaïdi（2009）將基改山羊所產蜘蛛絲整合進人類皮膚組織，引發全球軍事倫理辯論並催生荷蘭 BAD Award。",
+          "action": "十餘年累計發放逾 82.5 萬歐元生藝獎助金"
+        }
+      ],
+      "image": null,
+      "notes": "SymbioticA 由 Oron Catts、Ionat Zurr、Miranda Grounds 與 Stuart Bunt 於 2000 年創立，2024 年 6 月 30 日關閉；亦涵蓋 Amy Karle 幹細胞骨雕等組織工程脈絡。"
+    },
+    {
+      "mode": "photo-story-split",
+      "chapter": "DNA 與倫理",
+      "kicker": "09 · DNA 編碼與基因肖像",
+      "title": "當基因成為終極硬碟與隱私警鐘",
+      "sub": "從把維基百科寫入活體基因組，到從紐約街頭撿拾毛髮 3D 列印陌生人容貌。",
+      "summary": "DNA 既是跨越數億年的文化保存庫，也成為檢視監控社會的鏡子。",
+      "points": [
+        {
+          "num": "01",
+          "title": "Joe Davis DNA 硬碟",
+          "stat": "90% 沉默區",
+          "desc": "MIT 與哈佛學者將符號《Microvenus》與英文維基百科編碼寫進細菌和蘋果樹，打造能自我複製的知識之樹。"
+        },
+        {
+          "num": "02",
+          "title": "《Stranger Visions》五步驟",
+          "stat": "50 項性狀",
+          "desc": "Heather Dewey-Hagborg 拾取街頭毛髮與菸蒂，經萃取、PCR、23andMe 定序與演算法推估後 3D 列印立體肖像。"
+        },
+        {
+          "num": "03",
+          "title": "科學限制與《Probably Chelsea》",
+          "stat": "30 張不同臉",
+          "desc": "學界指出現今無法靠 DNA 精準重建人臉；她更用 Chelsea Manning 同一份 DNA 印出 30 張迥異臉孔揭露解讀主觀性。"
+        }
+      ],
+      "image": "assets/bio-art/dna-structure.png",
+      "notes": "Dewey-Hagborg 亦推出反基因監控噴霧《Invisible》（含 Erase 與 Replace），並於 2024 年首演結合活體心肌細胞的歌劇《Xeno in Vivo》。"
+    },
+    {
+      "mode": "matrix-table-split",
+      "chapter": "DNA 與倫理",
+      "kicker": "10 · 五大創作媒材總覽",
+      "title": "五大生物藝術媒材與關鍵技術矩陣",
+      "sub": "並列比較基因轉殖、生物計算、微生物繪畫、組織工程與 DNA 隱私五大領域。",
+      "summary": "從二維培養皿走向三維組織與活體運算，媒材選擇決定了作品的倫理張力。",
+      "matrixTable": {
+        "headers": [
+          "媒材類別",
+          "代表人物／作品",
+          "關鍵生物技術",
+          "核心探索命題"
+        ],
+        "rows": [
+          [
+            "基因轉殖",
+            "Eduardo Kac《Alba》",
+            "GFP 水母基因植入",
+            "跨物種與生命倫理"
+          ],
+          [
+            "生物計算",
+            "黏菌路網／Cortical CL1",
+            "原生質流／電極陣列",
+            "去中心化與濕體智能"
+          ],
+          [
+            "微生物繪畫",
+            "錢永健團隊／ASM 大賽",
+            "色素菌與差異培養基",
+            "微觀生態與封存定格"
+          ],
+          [
+            "組織工程",
+            "TC&A《無受害者皮革》",
+            "3D 生物支架培養",
+            "半活體照護與處死"
+          ],
+          [
+            "DNA 與隱私",
+            "Joe Davis／Dewey-Hagborg",
+            "鹼基編碼與 PCR 定序",
+            "文化永存與基因監控"
+          ]
+        ],
+        "highlightRow": 1,
+        "highlightCol": 2,
+        "thresholdTitle": "跨世紀演進趨勢",
+        "thresholdStat": "5 大媒材",
+        "thresholdNote": "從 2D 培養皿菌畫走向 3D 組織支架與活體神經網路運算。",
+        "conclusionTitle": "藝術作為生技社會預演",
+        "conclusionBody": "藝術家在基因編輯、培養肉與生物監控全面普及前，率先將實驗室裡的倫理矛盾搬進美術館大廳。"
+      },
+      "points": [
+        {
+          "num": "01",
+          "title": "基因轉殖",
+          "stat": "GFP 顯影",
+          "desc": "以重組基因改變物種表現，探討人類改寫生命的權力。"
+        },
+        {
+          "num": "02",
+          "title": "生物計算",
+          "stat": "濕體運算",
+          "desc": "利用黏菌或人類神經元培養物完成路徑最佳化與低功耗學習。"
+        },
+        {
+          "num": "03",
+          "title": "微生物繪畫",
+          "stat": "瓊脂畫布",
+          "desc": "以天然色素與發光菌落作畫，經樹脂封存記錄微觀生命。"
+        },
+        {
+          "num": "04",
+          "title": "組織工程",
+          "stat": "半活體雕塑",
+          "desc": "在生物支架培養活細胞組織，挑戰物品與生命的定義邊界。"
+        },
+        {
+          "num": "05",
+          "title": "DNA 與隱私",
+          "stat": "編碼與採樣",
+          "desc": "將文化寫入沉默基因組，並揭露公共場域遺落 DNA 的隱私風險。"
+        }
+      ],
+      "image": null,
+      "notes": "五大生物藝術核心媒材橫跨分子生物學、組織工程與合成神經運算。"
+    },
+    {
+      "mode": "banner-3-rows",
+      "chapter": "DNA 與倫理",
+      "kicker": "11 · 生物倫理與法律邊界",
+      "title": "當生命成為藝術品：四大倫理、安全與法律爭議",
+      "sub": "生物藝術猶如生技時代的金絲雀，在規範尚未完備前提前拉響警報。",
+      "bannerPill": "四大紅線",
+      "summary": "在創作自由與生命尊嚴、生物安全及基因隱私之間，社會必須建立清晰共識。",
+      "points": [
+        {
+          "num": "01",
+          "title": "動物權與工具化",
+          "stat": "PETA 批判",
+          "statLabel": "基因改造動物爭議",
+          "desc": "動保組織直言為藝術改造動物與皮草消費無異，對動物造成的壓力與痛苦同樣具高度爭議。",
+          "action": "質疑以批判之名工具化受苦生命"
+        },
+        {
+          "num": "02",
+          "title": "活體展品處死兩難",
+          "stat": "切斷營養液",
+          "statLabel": "半活體照護責任",
+          "desc": "《無受害者皮革》因細胞在展場過度增生失控，策展單位最終被迫切斷養分將展品「殺死」。",
+          "action": "創造半活體即無法逃避終結之責"
+        },
+        {
+          "num": "03",
+          "title": "生安與 FBI 恐慌",
+          "stat": "追查長達 4 年",
+          "statLabel": "Steve Kurtz 事件",
+          "desc": "2004 年藝術家 Steve Kurtz 持有學校常見無害菌株創作，卻遭 FBI 依疑似生物恐怖主義調查四年。",
+          "action": "凸顯民間生技創作與執法認知落差"
+        },
+        {
+          "num": "04",
+          "title": "基因隱私法規空白",
+          "stat": "英禁美寬",
+          "statLabel": "遺落 DNA 採集",
+          "desc": "英國《2004 人體組織法》禁止未授權採樣分析；美國多數州仍缺規範，恐引發醫療保險與監控危機。",
+          "action": "公共場所遺落毛髮不等於放棄隱私權"
+        }
+      ],
+      "image": null,
+      "notes": "彙整 PETA 對《GFP Bunny》之立場、TC&A《Victimless Leather》斷液處置、Critical Art Ensemble 創辦人 Steve Kurtz 案及英美 DNA 隱私法規差異。"
+    }
+  ]
+}

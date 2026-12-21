@@ -1,20 +1,190 @@
 <!doctype html>
 <html lang="zh-Hant">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Slide Atelier｜專案與擴充規則</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slide Atelier｜期末專案完整架構與擴充規則</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f3efe7;color:#1d2626;font:17px/1.8 system-ui,'Microsoft JhengHei',sans-serif}main{max-width:960px;margin:auto;padding:48px 24px 64px}nav{display:flex;gap:24px;flex-wrap:wrap}a{color:#0d4f4f;text-underline-offset:5px}h1{font-size:clamp(36px,6vw,60px);line-height:1.2;margin:56px 0 24px}h2{font-size:24px;margin:0 0 16px}p{max-width:720px}section{border-top:1px solid #c8c2b7;margin-top:40px;padding-top:32px}li{margin:12px 0}footer{margin-top:40px;color:#5d6a6a;font-size:14px}
-</style></head>
-<body><main>
-<nav aria-label="專案導覽"><a href="index.html">開啟簡報工作室 →</a><a href="AGENTS.md">閱讀 AGENTS.md</a><a href="examples/rules-demo.json" download>下載範例 JSON</a><a href="https://github.com/estrella123456789/S">GitHub 專案</a></nav>
-<h1>一套規則，<br>延伸下一份簡報。</h1>
-<p>Slide Atelier 將設計規範寫成 AI 能沿用的文件，將內容整理成可重複套用的標準資料。</p>
-<section><h2>這個專案做什麼</h2><p>純前端簡報工作室，提供風格切換、版面選擇、文字編修、放映與匯出。專案將內容、渲染、舞台和匯出分開，新增主題時可以沿用既有引擎。</p></section>
-<section><h2>規則如何對應到網站</h2><ul><li>四套鎖定風格；工作室以十種核心版面為主，放映頁可使用引擎支援的三十種版面。</li><li>保留 AI 資安、興波咖啡與智慧戒三份原有完整範例，各二十頁。</li><li>新增內容時，沒有來源的數字與圖片留空；原有範例的數據需自行查證後才能作為正式報告使用。</li><li>所有簡報使用 1280 × 720 等比舞台。</li></ul><p>完整資料契約與驗收流程收錄於 <a href="AGENTS.md">AGENTS.md</a>，視覺規格另見 <a href="DESIGN_CATALOG.md">Design Catalog</a>。</p></section>
-<section><h2>獨立 AI 依 MD 執行的測試</h2><p>只交付規則與 NASA 原始資料網址，由另一個未繼承先前對話的 AI 自行規劃、製作並接入月球簡報，主代理負責獨立驗收與發布。</p><p><a href="decks/moon-md-trial-review.html">看獨立AI成果及PowerPoint對照</a> · <a href="examples/moon-md-trial-process.md">閱讀條款與決策紀錄</a></p></section><section><h2>依 AGENTS.md 完成的新主題</h2><p>選用 NASA 太陽系公開資料，先規劃七頁大綱，再依標準內容格式整理為可切換設計的簡報。真實比例圖呈現八顆行星的分類顆數；流程圖說明形成順序，矩陣表比較三類行星。</p><p><a href="index.html?topic=solar-system&amp;style=keynote-dark">開啟 NASA 七頁簡報</a> · <a href="decks/studio-deck.html?topic=solar-system&amp;style=keynote-dark">直接放映</a> · <a href="examples/solar-system.json" download>內容與來源 JSON</a> · <a href="exports/solar-system.pptx" download>實際下載驗證的 PowerPoint</a> · <a href="decks/solar-system-review.html">逐頁比較網頁與 PowerPoint 效果</a></p><p>資料來源：<a href="https://science.nasa.gov/solar-system/solar-system-facts/">NASA Solar System Facts</a>、<a href="https://science.nasa.gov/solar-system/planets/">About Planets</a>、<a href="https://ssd.jpl.nasa.gov/planets/">JPL Planets</a>。每頁備註保留來源；50%、25%、25% 由 4、2、2 顆除以 8 計算，不代表質量或體積。</p></section><section><h2>原有完整範例</h2><p><a href="decks/studio-deck.html?topic=cafe-brand">興波咖啡二十頁</a> · <a href="decks/showcase-20.html">AI 資安二十頁</a> · <a href="decks/01-design-atlas-20.html">智慧戒二十頁</a></p><p>另保留 <a href="decks/editorial-proof.html">編輯風排版展示</a> 與 <a href="decks/thesis-ct-mambarec.html">技術報告完整示例</a>。這些完整示範與下方的 JSON 格式範例分開保留。</p></section>
-<section><h2>實際新增一份內容</h2><ol><li>下載 <a href="examples/rules-demo.json" download>範例資料</a>，或請 AI 先讀取 AGENTS.md，依契約建立新的簡報資料檔（如 <code>examples/新主題.json</code> 與 <code>engine/新主題-deck.js</code>）。</li><li>在 <code>index.html</code> 與 <code>decks/studio-deck.html</code> 掛載該資料並註冊到 <code>SlideRenderer.TOPICS</code>。</li><li>選擇整份簡報的風格，逐頁確認內容完整、留白和對齊。</li></ol><p>範例的兩張內頁刻意沿用同一版面，展示一致的閱讀節奏；舞台上的直接修改會保存在目前瀏覽器。</p></section>
-<section><h2>交給 AI 的下一個任務</h2><p>「請先閱讀 AGENTS.md 與 examples/rules-demo.json，根據我提供的資料建立新的主題簡報並註冊到工作室。不要編造數據或圖片；每頁最多四個要點，同類內容沿用相同版面。」</p></section>
-<section><h2>AGENTS.md 實際負責什麼</h2><p>它是給協助開發的 AI 閱讀的專案規則，定義內容格式、檔案分工、設計限制與驗收方式。所有新主題皆由 AI 依此規範整理內容並接入既有渲染引擎，不需重寫舞台或匯出程式。</p><p><a href="examples/rules-demo.json" download>標準資料範例</a> 與 <a href="examples/review-checklist.json" download>四頁擴充範例</a> 可供 AI 參考資料格式，不會取代原有六十頁示範。</p></section>
-<footer>Slide Atelier · 規則、內容與呈現分工，讓專案持續延伸。</footer>
-</main></body></html>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #f3efe7;
+    color: #1d2626;
+    font: 16.5px/1.8 "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  }
+  main { max-width: 980px; margin: auto; padding: 44px 24px 72px; }
+  nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+  a { color: #0d4f4f; text-underline-offset: 4px; font-weight: 600; }
+  h1 { font-size: clamp(34px, 5.5vw, 54px); line-height: 1.22; margin: 44px 0 18px; letter-spacing: -0.02em; }
+  h2 { font-size: 23px; margin: 0 0 14px; color: #0d4f4f; }
+  h3 { font-size: 17px; margin: 0 0 8px; color: #1d2626; }
+  p { max-width: 760px; margin: 0 0 14px; }
+  section { border-top: 1px solid #c8c2b7; margin-top: 40px; padding-top: 32px; }
+  li { margin: 8px 0; }
+  code {
+    background: #e8e1d3;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: "JetBrains Mono", Consolas, monospace;
+    font-size: 0.9em;
+  }
+  .arch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 18px;
+    margin: 20px 0 8px;
+  }
+  .arch-card {
+    background: #ffffff;
+    border: 1px solid #d7cebc;
+    border-radius: 12px;
+    padding: 20px 22px;
+  }
+  .arch-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+    background: #e3eded;
+    color: #0d4f4f;
+  }
+  .arch-badge.is-studio {
+    background: #f5e8df;
+    color: #9e5a38;
+  }
+  .arch-card ul {
+    margin: 10px 0 0;
+    padding-left: 20px;
+  }
+  .flow-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin: 18px 0;
+    padding: 14px 16px;
+    background: #ffffff;
+    border: 1px solid #d7cebc;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .flow-arrow { color: #9e5a38; }
+  footer { margin-top: 48px; color: #5d6a6a; font-size: 14px; border-top: 1px solid #c8c2b7; padding-top: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <nav aria-label="專案導覽">
+    <a href="index.html">開啟簡報工作室 →</a>
+    <a href="AGENTS.md">閱讀 AGENTS.md</a>
+    <a href="DESIGN_CATALOG.md">視覺規格書</a>
+    <a href="examples/rules-demo.json" download>下載範例 JSON</a>
+    <a href="https://github.com/estrella123456789/S">GitHub 專案</a>
+  </nav>
+
+  <h1>前段 AI 策展，<br>後段工作室即時編排與匯出。</h1>
+  <p>Slide Atelier 是一套「內容與呈現分離」的互動式簡報系統：由前段 AI Agent 依據完整來源與規範產出標準 Canonical Slide JSON，再交由後段純前端工作室即時切換風格、單頁版面、直接編修，並匯出原生可編輯 PowerPoint。</p>
+
+  <section>
+    <h2>期末專案雙段完整架構</h2>
+    <div class="flow-strip" aria-label="端對端資料流程">
+      <span>1. 原始文件 / 公開資料</span>
+      <span class="flow-arrow">→</span>
+      <span>2. AI Agent 規劃與產圖</span>
+      <span class="flow-arrow">→</span>
+      <span>3. Canonical Slide JSON</span>
+      <span class="flow-arrow">→</span>
+      <span>4. Slide Atelier 工作室</span>
+      <span class="flow-arrow">→</span>
+      <span>5. 自動化稽核 &amp; 原生 .pptx / PDF</span>
+    </div>
+
+    <div class="arch-grid">
+      <article class="arch-card">
+        <span class="arch-badge">FRONT-END · AI AGENT WORKFLOW</span>
+        <h3>前段 AI Agent 策展與內容生成</h3>
+        <p>由 Antigravity 或任意支援規範閱讀的 LLM Agent 依據 <code>AGENTS.md</code> 執行，確保資料真實、結構一致、零幻覺。</p>
+        <ul>
+          <li><strong>完整來源判讀</strong>：讀取 PDF、網頁或官方公開報告全文，每頁於 <code>notes</code> 保留出處，不編造未查證數據。</li>
+          <li><strong>風格與版型規劃</strong>：依主題語氣決定建議風格（<code>preferredStyle</code>）、章節節奏與每頁最適合的版面模式。</li>
+          <li><strong>視覺素材準備</strong>：檢索合法公開影像或生成主題配圖，依規範寫入圖片路徑或留空待補。</li>
+          <li><strong>標準資料輸出</strong>：產出符合契約的 <strong>Canonical Slide JSON</strong>（含 <code>id</code>、<code>title</code>、<code>pages</code>），可直接匯入工作室。</li>
+        </ul>
+      </article>
+
+      <article class="arch-card">
+        <span class="arch-badge is-studio">BACK-END · SLIDE ATELIER STUDIO</span>
+        <h3>後段 Slide Atelier 互動式簡報工作室</h3>
+        <p>零伺服器依賴的純前端 1280 × 720 舞台引擎，將簡報內容狀態與視覺渲染完全解耦，確保編修不遺失。</p>
+        <ul>
+          <li><strong>JSON 雙向匯入／匯出</strong>：工作室頂部可直接「匯入 JSON」即時載入 AI 產出（並於 <code>localStorage</code> 跨重整保存），編修完成後亦可「匯出 JSON」分享與複用。</li>
+          <li><strong>4 套精選風格 × 6 套結構母版</strong>：一鍵切換整份簡報的視覺語氣、色彩對比與字型搭配。</li>
+          <li><strong>30 種單頁可切換版面（零資料遺失）</strong>：核心 10 種 + 延伸 20 種版面可於舞台即時切換；透過 <code>SlideContent</code> 與 <code>pageOverrides</code> 綁定文字路徑，切換版面或風格時保留所有舞台編修內容。</li>
+          <li><strong>自動化稽核與原生 <code>.pptx</code> 匯出</strong>：內建版面溢位與結構稽核工具，並可逐元素輸出原生可編輯 PowerPoint（<code>.pptx</code>）與全螢幕放映／PDF 列印。</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>規則如何對應到系統</h2>
+    <ul>
+      <li><strong>統一舞台比例</strong>：所有投影片採用 <code>1280 × 720</code>（16:9）等比舞台，網頁預覽、全螢幕放映與 <code>.pptx</code> 座標一致。</li>
+      <li><strong>4 套鎖定風格與 6 套結構母版</strong>：兼顧學術論文、品牌提案、產品發表與深色主題發表需求。</li>
+      <li><strong>30 種單頁版面引擎</strong>：工作室側欄完整提供核心與延伸版面，支援封面、時間軸、多欄卡片、對照矩陣、數據視覺化與圖文混排。</li>
+      <li><strong>誠實資料原則</strong>：新增內容時，沒有來源的數字與圖片一律留空；既有範例的示範數據不作為已查證事實。</li>
+    </ul>
+    <p>完整資料契約與驗收標準收錄於 <a href="AGENTS.md">AGENTS.md</a>，視覺規格與版面目錄詳見 <a href="DESIGN_CATALOG.md">DESIGN_CATALOG.md</a>。</p>
+  </section>
+
+  <section>
+    <h2>獨立 AI 依 MD 執行的測試</h2>
+    <p>只交付規則與 NASA 原始資料網址，由另一個未繼承先前對話的 AI 自行規劃、製作並接入月球簡報，主代理負責獨立驗收與發布。</p>
+    <p><a href="decks/moon-md-trial-review.html">看獨立 AI 成果及 PowerPoint 對照</a> · <a href="examples/moon-md-trial-process.md">閱讀條款與決策紀錄</a></p>
+  </section>
+
+  <section>
+    <h2>依 AGENTS.md 完成的新主題</h2>
+    <p>選用 NASA 太陽系公開資料，先規劃七頁大綱，再依標準內容格式整理為可切換設計的簡報。真實比例圖呈現八顆行星的分類顆數；流程圖說明形成順序，矩陣表比較三類行星。</p>
+    <p>
+      <a href="index.html?topic=solar-system&amp;style=keynote-dark">開啟 NASA 七頁簡報</a> ·
+      <a href="decks/studio-deck.html?topic=solar-system&amp;style=keynote-dark">直接放映</a> ·
+      <a href="examples/solar-system.json" download>內容與來源 JSON</a> ·
+      <a href="exports/solar-system.pptx" download>實際下載驗證的 PowerPoint</a> ·
+      <a href="decks/solar-system-review.html">逐頁比較網頁與 PowerPoint 效果</a>
+    </p>
+    <p>資料來源：<a href="https://science.nasa.gov/solar-system/solar-system-facts/">NASA Solar System Facts</a>、<a href="https://science.nasa.gov/solar-system/planets/">About Planets</a>、<a href="https://ssd.jpl.nasa.gov/planets/">JPL Planets</a>。每頁備註保留來源；50%、25%、25% 由 4、2、2 顆除以 8 計算，不代表質量或體積。</p>
+  </section>
+
+  <section>
+    <h2>原有完整範例</h2>
+    <p>
+      <a href="decks/studio-deck.html?topic=cafe-brand">興波咖啡二十頁</a> ·
+      <a href="decks/showcase-20.html">AI 資安二十頁</a> ·
+      <a href="decks/01-design-atlas-20.html">智慧戒二十頁</a>
+    </p>
+    <p>另保留 <a href="decks/editorial-proof.html">編輯風排版展示</a> 與 <a href="decks/thesis-ct-mambarec.html">技術報告完整示例</a>。這些完整示範與標準 JSON 範例分開保留。</p>
+  </section>
+
+  <section>
+    <h2>快速上手：匯入你的第一份 AI 簡報</h2>
+    <ol>
+      <li>請 AI 先閱讀 <code>AGENTS.md</code> 與 <a href="examples/rules-demo.json" download>範例 JSON</a>，依據你的來源資料產出新的 Canonical Slide JSON 檔案。</li>
+      <li>開啟 <a href="index.html">Slide Atelier 工作室</a>，點擊頂部 <strong>⬆ 匯入 JSON</strong> 上傳檔案，工作室將自動驗證、註冊並切換至該簡報（重整頁面亦會保留）。</li>
+      <li>在工作室切換風格、調整 30 種單頁版面或直接於舞台修改文字；完成後可點擊 <strong>⬇ 匯出 JSON</strong> 備份，或點擊 <strong>⬇ 下載可編輯 PPT (.pptx)</strong> 輸出簡報。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>交給 AI 的標準提示詞</h2>
+    <p>「請先閱讀 AGENTS.md 與 examples/rules-demo.json，根據我提供的來源資料規劃大綱、選擇適合的風格與版面，並輸出標準 Canonical Slide JSON。不要編造數據或圖片；每頁保留來源備註，同類內容沿用一致版面。」</p>
+  </section>
+
+  <footer>Slide Atelier · 前段 AI 策展與後段工作室分工，讓每一份簡報都能快速延伸與交付。</footer>
+</main>
+</body>
+</html>

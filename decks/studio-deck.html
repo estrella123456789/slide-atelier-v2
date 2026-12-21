@@ -17,17 +17,35 @@
   <script src="../engine/renderer.js?v=adaptive-prose-1"></script>
   <script src="../engine/pptx-exporter.js?v=stage-units-1"></script>
   <script src="../engine/topics.js?v=independent-md-1"></script>
+  <script src="../engine/universal-layouts.js"></script>
+  <script src="../engine/real-pptx-renderer.js"></script>
+  <script src="../engine/template-library.js"></script>
   <script>
     (async () => {
       await window.SlideTopicsReady;
       const SR = window.SlideRenderer;
+      const TplLib = window.TemplateLibrary;
+      if (TplLib && typeof TplLib.load === "function") {
+        await TplLib.load("../");
+      }
+      if (TplLib && typeof TplLib.preloadScenes === "function") {
+        try { await TplLib.preloadScenes("../"); } catch {}
+      }
+      try {
+        const importedRaw = localStorage.getItem("slide-atelier-imported-topics-v1");
+        if (importedRaw) {
+          const list = JSON.parse(importedRaw);
+          if (Array.isArray(list)) list.forEach((t) => { if (t && t.id && Array.isArray(t.pages)) SR.registerCustomTopic(t); });
+        }
+      } catch {}
       const KEY = "slide_atelier_v6_state";
       const read = (raw) => { try { return JSON.parse(raw || "{}"); } catch { return {}; } };
       const saved = read(localStorage.getItem(KEY));
       const match = location.hash.match(/state=([^&]+)/);
       let fromHash = {};
       try { if (match) fromHash = read(decodeURIComponent(match[1])); } catch {}
-      const state = {topic:"cafe-brand",template:"editorial-magazine",page:0,pageOverrides:{},customHtmlByPage:{},...saved,...fromHash};
+      const state = {topic:"cafe-brand",template:"editorial-magazine",designTemplate:null,page:0,pageOverrides:{},customHtmlByPage:{},...saved,...fromHash};
+      const activeDesignTpl = state.designTemplate && TplLib ? await TplLib.get(state.designTemplate, "../") : null;
       const topicParam = new URLSearchParams(location.search).get("topic");
       let overridesByTopic={};try{overridesByTopic=read(localStorage.getItem("slide_atelier_content_by_topic"));}catch{}
       if (topicParam) { state.topic = topicParam; state.page = 0; state.pageOverrides = overridesByTopic[state.topic]||{}; }
@@ -46,10 +64,29 @@
       history.replaceState(null,"",`${location.pathname}#${state.page+1}`);
       const top=SR.TOPICS.find(t=>t.id===state.topic);
       deck.dataset.deckTitle=`${top.shortLabel} · ${tpl.name}（${plan.length}頁）`;
+      const autoSlides = activeDesignTpl ? TplLib.autoAssign(plan, activeDesignTpl) : [];
+      if (TplLib && typeof TplLib.get === "function") {
+        const neededIds = new Set();
+        Object.values(state.pageOverrides || {}).forEach((ov) => {
+          const ts = ov && typeof ov === "object" ? ov.tplSlide : "";
+          const m = typeof ts === "string" ? ts.match(/^(sc\d+)::(\d+)$/) : null;
+          if (m && !TplLib.getCached(m[1])) neededIds.add(m[1]);
+        });
+        await Promise.all(Array.from(neededIds).map((id) => TplLib.get(id, "../").catch(() => null)));
+      }
       plan.forEach((data,i)=>{
         const slide=document.createElement("section"); slide.className="slide";
         const cached=state.customHtmlByPage[`${state.topic}_${i}`];
-        slide.innerHTML=cached || SR.renderSlideInner(recipe,data);
+        const ov=state.pageOverrides[i];
+        const tplIdx=activeDesignTpl ? (ov && typeof ov==="object" && "tplSlide" in ov ? ov.tplSlide : autoSlides[i]) : null;
+        if(cached){
+          slide.innerHTML=cached;
+        } else if(activeDesignTpl && typeof tplIdx==="string"){
+          slide.innerHTML=TplLib.render(activeDesignTpl,tplIdx,data,{basePrefix:"../",assetBase:"../assets/"});
+          requestAnimationFrame(()=>TplLib.fit(slide.firstElementChild));
+        } else {
+          slide.innerHTML=SR.renderSlideInner(recipe,data);
+        }
         window.SlideContent.bind(slide,data);
         const notes=document.createElement("aside");notes.className="notes";notes.textContent=data.notes || "";slide.append(notes);deck.append(slide);
       });

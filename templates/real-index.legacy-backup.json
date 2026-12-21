@@ -1,0 +1,6026 @@
+[
+  {
+    "id": "cv001",
+    "name": "Black & White Modern Editorial",
+    "category": "極簡",
+    "source": "Canva (使用者提供)",
+    "cover": "templates/cv001/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F4F4F4",
+      "text": "#111111",
+      "muted": "#525252",
+      "primary": "#111111",
+      "accent": "#404040",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "TAN Pearl",
+      "minorFont": "Montserrat",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F4F4F4",
+        "#111111",
+        "#111111",
+        "#404040"
+      ]
+    },
+    "slideCount": 10,
+    "kinds": {
+      "cover": 1,
+      "image": 7,
+      "cards": 1,
+      "list": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-title-0",
+          "pt-title-1",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-title-0",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "sub",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-title-0",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      }
+    ]
+  },
+  {
+    "id": "cv002",
+    "name": "Brown & Beige Minimalist",
+    "category": "編輯",
+    "source": "Canva (使用者提供)",
+    "cover": "templates/cv002/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#692901"
+    ],
+    "theme": {
+      "bg": "#F6F1EA",
+      "surface": "#FFFFFF",
+      "text": "#3B2314",
+      "muted": "#70513D",
+      "primary": "#692901",
+      "accent": "#8F5B3C",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Perandory",
+      "minorFont": "Aileron",
+      "dark": false,
+      "palette": [
+        "#F6F1EA",
+        "#FFFFFF",
+        "#3B2314",
+        "#692901",
+        "#8F5B3C"
+      ]
+    },
+    "slideCount": 10,
+    "kinds": {
+      "cover": 2,
+      "cards": 1,
+      "image": 6,
+      "list": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "sub",
+          "title"
+        ],
+        "label": "卡片 · 4欄並列"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "title"
+        ],
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-title-0",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      }
+    ]
+  },
+  {
+    "id": "cv003",
+    "name": "Brown & Beige Modern Editorial",
+    "category": "編輯",
+    "source": "Canva (使用者提供)",
+    "cover": "templates/cv003/preview.jpg",
+    "palette": [
+      "#24201D",
+      "#1E293B",
+      "#FFFFFF",
+      "#FFD67A",
+      "#494036"
+    ],
+    "theme": {
+      "bg": "#24201D",
+      "surface": "#322C27",
+      "text": "#F7F3ED",
+      "muted": "#CFC6BA",
+      "primary": "#E6BE72",
+      "accent": "#B59B78",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Perandory Condensed",
+      "minorFont": "Arimo",
+      "dark": true,
+      "palette": [
+        "#24201D",
+        "#322C27",
+        "#F7F3ED",
+        "#E6BE72",
+        "#B59B78"
+      ]
+    },
+    "slideCount": 10,
+    "kinds": {
+      "cover": 1,
+      "image": 2,
+      "cards": 5,
+      "list": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-title-0",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "cards",
+        "maxPoints": 6,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-desc-4",
+          "pt-desc-5",
+          "pt-title-1",
+          "title"
+        ],
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "list",
+        "maxPoints": 5,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-4",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "pt-title-4",
+          "sub",
+          "title"
+        ],
+        "label": "清單 · 5項條列"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "list",
+        "maxPoints": 2,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-1",
+          "pt-title-0",
+          "pt-title-1",
+          "sub",
+          "title"
+        ],
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "sub",
+          "title"
+        ],
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "cards",
+        "maxPoints": 6,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-4",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "pt-title-4",
+          "pt-title-5",
+          "sub",
+          "title"
+        ],
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      }
+    ]
+  },
+  {
+    "id": "cv004",
+    "name": "Beige & Brown Elegant",
+    "category": "極簡",
+    "source": "Canva (使用者提供)",
+    "cover": "templates/cv004/preview.jpg",
+    "palette": [
+      "#EBDED4",
+      "#F8FAFC",
+      "#624725"
+    ],
+    "theme": {
+      "bg": "#EBDED4",
+      "surface": "#FAF6F2",
+      "text": "#4A351B",
+      "muted": "#6F583B",
+      "primary": "#624725",
+      "accent": "#8A6B44",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Sloop Script Pro",
+      "minorFont": "TT Hazelnuts",
+      "dark": false,
+      "palette": [
+        "#EBDED4",
+        "#FAF6F2",
+        "#4A351B",
+        "#624725",
+        "#8A6B44"
+      ]
+    },
+    "slideCount": 10,
+    "kinds": {
+      "cover": 2,
+      "image": 6,
+      "cards": 1,
+      "list": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-title-0",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-title-0",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      }
+    ]
+  },
+  {
+    "id": "cv005",
+    "name": "Black & Brown Modern Catalogue",
+    "category": "商務",
+    "source": "Canva (使用者提供)",
+    "cover": "templates/cv005/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F6F3EE",
+      "text": "#1A1410",
+      "muted": "#5E534A",
+      "primary": "#3B2B1F",
+      "accent": "#7C5E44",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Poppins",
+      "minorFont": "Lato",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F6F3EE",
+        "#1A1410",
+        "#3B2B1F",
+        "#7C5E44"
+      ]
+    },
+    "slideCount": 15,
+    "kinds": {
+      "cover": 1,
+      "image": 10,
+      "section": 2,
+      "compare": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 4,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "compare",
+        "maxPoints": 2,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-title-0",
+          "title"
+        ],
+        "label": "對比 · 雙欄比較"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-1",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 6,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-1",
+          "pt-desc-3",
+          "pt-desc-5",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "pt-title-4",
+          "pt-title-5",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "compare",
+        "maxPoints": 2,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "sub",
+          "title"
+        ],
+        "label": "對比 · 雙欄比較"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "pg005",
+    "name": "Particle Wave",
+    "category": "極簡",
+    "source": "PresentationGO",
+    "cover": "templates/pg005/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#144762",
+      "#2271B3",
+      "#7DB7D7",
+      "#499ACD"
+    ],
+    "theme": {
+      "bg": "#F9FBFC",
+      "surface": "#F8FAFC",
+      "text": "#144762",
+      "muted": "#4B5563",
+      "primary": "#144762",
+      "accent": "#2271B3",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Montserrat",
+      "minorFont": "Lato",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#144762",
+        "#2271B3",
+        "#7DB7D7",
+        "#499ACD"
+      ]
+    },
+    "slideCount": 5,
+    "kinds": {
+      "cover": 2,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "pg006",
+    "name": "Blue Business District",
+    "category": "商務",
+    "source": "PresentationGO",
+    "cover": "templates/pg006/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#0E3348",
+      "#2A6F97",
+      "#C08A55",
+      "#0B2E44"
+    ],
+    "theme": {
+      "bg": "#E6EDF3",
+      "surface": "#F8FAFC",
+      "text": "#0E3348",
+      "muted": "#4B5563",
+      "primary": "#2A6F97",
+      "accent": "#C08A55",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Montserrat",
+      "minorFont": "Lato",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#0E3348",
+        "#2A6F97",
+        "#C08A55",
+        "#0B2E44"
+      ]
+    },
+    "slideCount": 5,
+    "kinds": {
+      "cover": 2,
+      "kpi": 1,
+      "section": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "kpi",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-stat-0",
+          "pt-stat-1",
+          "pt-stat-2",
+          "pt-stat-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "sub",
+          "title"
+        ],
+        "label": "數據 · 4項KPI"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "pg007",
+    "name": "Creative Spark",
+    "category": "商務",
+    "source": "PresentationGO",
+    "cover": "templates/pg007/preview.jpg",
+    "palette": [
+      "#FFF7EE",
+      "#F8FAFC",
+      "#111827",
+      "#FFC94D",
+      "#F5A623",
+      "#A84A62"
+    ],
+    "theme": {
+      "bg": "#460F28",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#FFC94D",
+      "accent": "#F5A623",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Oswald",
+      "minorFont": "Roboto",
+      "dark": true,
+      "palette": [
+        "#FFF7EE",
+        "#F8FAFC",
+        "#111827",
+        "#FFC94D",
+        "#F5A623",
+        "#A84A62"
+      ]
+    },
+    "slideCount": 5,
+    "kinds": {
+      "cover": 2,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "pg008",
+    "name": "Digital Health Pulse",
+    "category": "科技",
+    "source": "PresentationGO",
+    "cover": "templates/pg008/preview.jpg",
+    "palette": [
+      "#F4FBFF",
+      "#F8FAFC",
+      "#111827",
+      "#00C8FF",
+      "#2E9FEF",
+      "#5BE7F2"
+    ],
+    "theme": {
+      "bg": "#084C93",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#00C8FF",
+      "accent": "#2E9FEF",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Montserrat",
+      "minorFont": "Open Sans",
+      "dark": true,
+      "palette": [
+        "#F4FBFF",
+        "#F8FAFC",
+        "#111827",
+        "#00C8FF",
+        "#2E9FEF",
+        "#5BE7F2"
+      ]
+    },
+    "slideCount": 5,
+    "kinds": {
+      "cover": 2,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "pg009",
+    "name": "Neon Data Waves",
+    "category": "深色",
+    "source": "PresentationGO",
+    "cover": "templates/pg009/preview.jpg",
+    "palette": [
+      "#F2F9FF",
+      "#F8FAFC",
+      "#111827",
+      "#23B7C6",
+      "#00E0D0",
+      "#00AEEF"
+    ],
+    "theme": {
+      "bg": "#011F47",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#23B7C6",
+      "accent": "#00E0D0",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Calibri",
+      "minorFont": "Calibri",
+      "dark": true,
+      "palette": [
+        "#F2F9FF",
+        "#F8FAFC",
+        "#111827",
+        "#23B7C6",
+        "#00E0D0",
+        "#00AEEF"
+      ]
+    },
+    "slideCount": 5,
+    "kinds": {
+      "cover": 2,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "pg010",
+    "name": "Abstract Teal Flow",
+    "category": "極簡",
+    "source": "PresentationGO",
+    "cover": "templates/pg010/preview.jpg",
+    "palette": [
+      "#F7F9F9",
+      "#F8FAFC",
+      "#07323A",
+      "#008A8B",
+      "#00B7A7",
+      "#25D0C2"
+    ],
+    "theme": {
+      "bg": "#CDE4E4",
+      "surface": "#F8FAFC",
+      "text": "#07323A",
+      "muted": "#4B5563",
+      "primary": "#008A8B",
+      "accent": "#00B7A7",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Calibri",
+      "minorFont": "Calibri",
+      "dark": false,
+      "palette": [
+        "#F7F9F9",
+        "#F8FAFC",
+        "#07323A",
+        "#008A8B",
+        "#00B7A7",
+        "#25D0C2"
+      ]
+    },
+    "slideCount": 5,
+    "kinds": {
+      "cover": 2,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "pg011",
+    "name": "Academic Prestige",
+    "category": "學術",
+    "source": "PresentationGO",
+    "cover": "templates/pg011/preview.jpg",
+    "palette": [
+      "#F8F9FC",
+      "#F8FAFC",
+      "#071C33",
+      "#344558",
+      "#0B3A6F",
+      "#C99B43"
+    ],
+    "theme": {
+      "bg": "#E2E5E9",
+      "surface": "#F8FAFC",
+      "text": "#071C33",
+      "muted": "#4B5563",
+      "primary": "#344558",
+      "accent": "#0B3A6F",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Calibri",
+      "minorFont": "Calibri",
+      "dark": false,
+      "palette": [
+        "#F8F9FC",
+        "#F8FAFC",
+        "#071C33",
+        "#344558",
+        "#0B3A6F",
+        "#C99B43"
+      ]
+    },
+    "slideCount": 5,
+    "kinds": {
+      "cover": 2,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "pg012",
+    "name": "Spa Serenity",
+    "category": "極簡",
+    "source": "PresentationGO",
+    "cover": "templates/pg012/preview.jpg",
+    "palette": [
+      "#F8FCF9",
+      "#F8FAFC",
+      "#2E4A35",
+      "#4F7B4E",
+      "#BFEADF",
+      "#8FD4C2"
+    ],
+    "theme": {
+      "bg": "#BEDCCD",
+      "surface": "#F8FAFC",
+      "text": "#2E4A35",
+      "muted": "#4B5563",
+      "primary": "#2E4A35",
+      "accent": "#4F7B4E",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Montserrat",
+      "minorFont": "Open Sans",
+      "dark": false,
+      "palette": [
+        "#F8FCF9",
+        "#F8FAFC",
+        "#2E4A35",
+        "#4F7B4E",
+        "#BFEADF",
+        "#8FD4C2"
+      ]
+    },
+    "slideCount": 5,
+    "kinds": {
+      "cover": 2,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "pg013",
+    "name": "Golden Bloom",
+    "category": "編輯",
+    "source": "PresentationGO",
+    "cover": "templates/pg013/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#111827",
+      "#F0A22E",
+      "#A5644E",
+      "#B58B80"
+    ],
+    "theme": {
+      "bg": "#787874",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#F0A22E",
+      "accent": "#A5644E",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Calibri",
+      "minorFont": "Calibri",
+      "dark": true,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#111827",
+        "#F0A22E",
+        "#A5644E",
+        "#B58B80"
+      ]
+    },
+    "slideCount": 5,
+    "kinds": {
+      "cover": 2,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "pg014",
+    "name": "Teal Geometry",
+    "category": "科技",
+    "source": "PresentationGO",
+    "cover": "templates/pg014/preview.jpg",
+    "palette": [
+      "#F6F8FA",
+      "#F8FAFC",
+      "#062A44",
+      "#16A6AE",
+      "#58C6D3",
+      "#8CC63F"
+    ],
+    "theme": {
+      "bg": "#C3D3D9",
+      "surface": "#F8FAFC",
+      "text": "#062A44",
+      "muted": "#4B5563",
+      "primary": "#16A6AE",
+      "accent": "#58C6D3",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Calibri",
+      "minorFont": "Calibri",
+      "dark": false,
+      "palette": [
+        "#F6F8FA",
+        "#F8FAFC",
+        "#062A44",
+        "#16A6AE",
+        "#58C6D3",
+        "#8CC63F"
+      ]
+    },
+    "slideCount": 5,
+    "kinds": {
+      "cover": 2,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "sc00322",
+    "name": "Biotech Startup Pitch Deck",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00322/preview.jpg",
+    "palette": [
+      "#0A3972",
+      "#1E293B",
+      "#FFFFFF",
+      "#4F97ED",
+      "#1F5BA2",
+      "#4F81BD"
+    ],
+    "theme": {
+      "bg": "#0A3972",
+      "surface": "#1E293B",
+      "text": "#FFFFFF",
+      "muted": "#CBD5E1",
+      "primary": "#4F97ED",
+      "accent": "#1F5BA2",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Mukta Mahee ExtraLight",
+      "minorFont": "Mukta Mahee",
+      "dark": true,
+      "palette": [
+        "#0A3972",
+        "#1E293B",
+        "#FFFFFF",
+        "#4F97ED",
+        "#1F5BA2",
+        "#4F81BD"
+      ]
+    },
+    "slideCount": 14,
+    "kinds": {
+      "cover": 1,
+      "list": 5,
+      "timeline": 1,
+      "image": 9,
+      "cards": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-title-0",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-num-0",
+          "pt-num-1",
+          "pt-num-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-num-0",
+          "sub",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-title-0",
+          "pt-title-1",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-title-0",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-num-0",
+          "sub",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 4,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-num-0",
+          "sub",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 16,
+        "kind": "image",
+        "maxPoints": 4,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00397",
+    "name": "Illustrative Technology Thesis",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00397/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#111827",
+      "#60B3DD",
+      "#6CE5E8",
+      "#1B89DA"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#60B3DD",
+      "accent": "#6CE5E8",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Teko Medium",
+      "minorFont": "Montserrat",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#111827",
+        "#60B3DD",
+        "#6CE5E8",
+        "#1B89DA"
+      ]
+    },
+    "slideCount": 16,
+    "kinds": {
+      "cover": 1,
+      "image": 9,
+      "section": 4,
+      "list": 3,
+      "timeline": 2,
+      "kpi": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 2,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-title-0",
+          "pt-title-1",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-title-0",
+          "pt-title-1",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 4,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "sub",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 16,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-stat-0",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 17,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-stat-0",
+          "pt-title-0",
+          "sub",
+          "summary",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 19,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "sc01006",
+    "name": "Glassmorphism Style Proposal",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc01006/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#FDBD53",
+      "#FFEA5F",
+      "#FFF4AB"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#FDBD53",
+      "accent": "#FFEA5F",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Bebas Neue",
+      "minorFont": "Fira Code",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#FDBD53",
+        "#FFEA5F",
+        "#FFF4AB"
+      ]
+    },
+    "slideCount": 15,
+    "kinds": {
+      "cover": 1,
+      "section": 4,
+      "image": 9,
+      "cards": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-title-0",
+          "pt-title-1",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 4,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 4,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "圖文 · 6圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00332",
+    "name": "Minimalist Thesis Defense",
+    "category": "學術",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00332/preview.jpg",
+    "palette": [
+      "#EFEFEF",
+      "#F8FAFC",
+      "#000000",
+      "#1649FF",
+      "#4F81BD",
+      "#C0504D"
+    ],
+    "theme": {
+      "bg": "#EFEFEF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#1649FF",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Archivo Black",
+      "minorFont": "Roboto",
+      "dark": false,
+      "palette": [
+        "#EFEFEF",
+        "#F8FAFC",
+        "#000000",
+        "#1649FF",
+        "#4F81BD",
+        "#C0504D"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "cover": 1,
+      "image": 3,
+      "timeline": 2,
+      "cards": 1,
+      "list": 2,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "list",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-num-0",
+          "pt-num-1",
+          "pt-num-2",
+          "pt-title-1",
+          "sub",
+          "summary",
+          "title"
+        ],
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "sc00346",
+    "name": "3D Modern Background Pitch Deck",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00346/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#111827",
+      "#31479D",
+      "#D94334",
+      "#EF529C"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#31479D",
+      "accent": "#D94334",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Chakra Petch",
+      "minorFont": "Montserrat",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#111827",
+        "#31479D",
+        "#D94334",
+        "#EF529C"
+      ]
+    },
+    "slideCount": 12,
+    "kinds": {
+      "cover": 1,
+      "image": 12
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-num-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-title-0",
+          "pt-title-1",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-num-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 4,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 4,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-num-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00333",
+    "name": "Minimalist Phd Dissertation",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00333/preview.jpg",
+    "palette": [
+      "#F3F6FA",
+      "#F8FAFC",
+      "#0B1320",
+      "#6874E8",
+      "#FF9F1C",
+      "#4DA1A9"
+    ],
+    "theme": {
+      "bg": "#F3F6FA",
+      "surface": "#F8FAFC",
+      "text": "#0B1320",
+      "muted": "#4B5563",
+      "primary": "#6874E8",
+      "accent": "#FF9F1C",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Playfair Display Black",
+      "minorFont": "Roboto",
+      "dark": false,
+      "palette": [
+        "#F3F6FA",
+        "#F8FAFC",
+        "#0B1320",
+        "#6874E8",
+        "#FF9F1C",
+        "#4DA1A9"
+      ]
+    },
+    "slideCount": 13,
+    "kinds": {
+      "cover": 1,
+      "cards": 2,
+      "image": 3,
+      "list": 5,
+      "section": 3,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-title-0",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-title-0",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-title-0",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-title-0",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-title-0",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "cards",
+        "maxPoints": 6,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-desc-4",
+          "pt-desc-5",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "pt-title-4",
+          "pt-title-5",
+          "title"
+        ],
+        "label": "卡片 · 6格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc00335",
+    "name": "Biology Thesis",
+    "category": "學術",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00335/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#403F3F",
+      "#9DD193",
+      "#2C6E49",
+      "#65BB8B"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#403F3F",
+      "muted": "#4B5563",
+      "primary": "#9DD193",
+      "accent": "#2C6E49",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Libre Baskerville",
+      "minorFont": "Libre Baskerville",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#403F3F",
+        "#9DD193",
+        "#2C6E49",
+        "#65BB8B"
+      ]
+    },
+    "slideCount": 11,
+    "kinds": {
+      "cover": 1,
+      "image": 10,
+      "section": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 4,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00394",
+    "name": "Blockchain Company Pitch Deck",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00394/preview.jpg",
+    "palette": [
+      "#D9D9D9",
+      "#F8FAFC",
+      "#2D2D2D",
+      "#EBFF45",
+      "#4F81BD",
+      "#C0504D"
+    ],
+    "theme": {
+      "bg": "#D9D9D9",
+      "surface": "#F8FAFC",
+      "text": "#2D2D2D",
+      "muted": "#4B5563",
+      "primary": "#EBFF45",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Staatliches",
+      "minorFont": "Quicksand",
+      "dark": false,
+      "palette": [
+        "#D9D9D9",
+        "#F8FAFC",
+        "#2D2D2D",
+        "#EBFF45",
+        "#4F81BD",
+        "#C0504D"
+      ]
+    },
+    "slideCount": 11,
+    "kinds": {
+      "cover": 1,
+      "image": 3,
+      "list": 4,
+      "cards": 2,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-num-0",
+          "pt-title-1",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-num-0",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-num-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-num-0",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-num-0",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-num-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-num-0",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 5,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-desc-4",
+          "pt-num-0",
+          "pt-num-1",
+          "pt-num-2",
+          "pt-num-3",
+          "pt-num-4",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "pt-title-4",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00342",
+    "name": "Minimalist Aesthetic Theme",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00342/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#171616",
+      "#75ACB2",
+      "#B0826F",
+      "#EAA28A"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#171616",
+      "muted": "#4B5563",
+      "primary": "#75ACB2",
+      "accent": "#B0826F",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Nunito Light",
+      "minorFont": "Nunito Light",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#171616",
+        "#75ACB2",
+        "#B0826F",
+        "#EAA28A"
+      ]
+    },
+    "slideCount": 10,
+    "kinds": {
+      "cover": 1,
+      "image": 13
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-stat-0",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 7圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "圖文 · 7圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 8圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-num-0",
+          "pt-num-1",
+          "pt-num-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 4,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00412",
+    "name": "Discover the Green Vintage Notebook Science",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00412/preview.jpg",
+    "palette": [
+      "#7DB898",
+      "#F8FAFC",
+      "#3A7D4D",
+      "#205930",
+      "#649F75",
+      "#4F81BD"
+    ],
+    "theme": {
+      "bg": "#7DB898",
+      "surface": "#F8FAFC",
+      "text": "#3A7D4D",
+      "muted": "#4B5563",
+      "primary": "#3A7D4D",
+      "accent": "#205930",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Sriracha",
+      "minorFont": "Sriracha",
+      "dark": false,
+      "palette": [
+        "#7DB898",
+        "#F8FAFC",
+        "#3A7D4D",
+        "#205930",
+        "#649F75",
+        "#4F81BD"
+      ]
+    },
+    "slideCount": 8,
+    "kinds": {
+      "cover": 1,
+      "image": 6,
+      "cards": 1,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "cv006",
+    "name": "Beige and Black Minimalist Project Deck Presentation",
+    "category": "編輯",
+    "source": "Canva (免費範本)",
+    "cover": "templates/cv006/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#4F81BD",
+      "accent": "#C0504D",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Archivo Black",
+      "minorFont": "Garet Bold",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "cover": 2,
+      "image": 4,
+      "timeline": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-num-0",
+          "pt-num-1",
+          "pt-num-2",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "sub",
+          "title"
+        ],
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "sub",
+          "title"
+        ],
+        "label": "時間軸 · 4節點"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "cv007",
+    "name": "Black Yellow Modern Minimalist Elegant Presentation",
+    "category": "編輯",
+    "source": "Canva (免費範本)",
+    "cover": "templates/cv007/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#FAE7BC"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#FAE7BC",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Century Gothic Paneuropean Bold",
+      "minorFont": "Century Gothic Paneuropean",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#FAE7BC"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "cover": 2,
+      "image": 7
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "cv008",
+    "name": "Blue Doodle Project Presentation",
+    "category": "編輯",
+    "source": "Canva (免費範本)",
+    "cover": "templates/cv008/preview.jpg",
+    "palette": [
+      "#F1F1F1",
+      "#F8FAFC",
+      "#000000",
+      "#8AB7E2"
+    ],
+    "theme": {
+      "bg": "#F1F1F1",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#8AB7E2",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "DM Sans Bold",
+      "minorFont": "DM Sans",
+      "dark": false,
+      "palette": [
+        "#F1F1F1",
+        "#F8FAFC",
+        "#000000",
+        "#8AB7E2"
+      ]
+    },
+    "slideCount": 10,
+    "kinds": {
+      "cover": 2,
+      "image": 7,
+      "cards": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-num-0",
+          "pt-num-1",
+          "pt-num-2",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 4,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-num-0",
+          "pt-num-1",
+          "pt-num-2",
+          "pt-num-3",
+          "title"
+        ],
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "cards",
+        "maxPoints": 6,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-desc-4",
+          "pt-desc-5",
+          "pt-title-1",
+          "title"
+        ],
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 7圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 4,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "cv009",
+    "name": "Brown and Beige Vintage Watercolor Creative Portfolio Presentation",
+    "category": "編輯",
+    "source": "Canva (免費範本)",
+    "cover": "templates/cv009/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#ECE6DB"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#ECE6DB",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Burgues Script",
+      "minorFont": "Forum",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#ECE6DB"
+      ]
+    },
+    "slideCount": 17,
+    "kinds": {
+      "cover": 1,
+      "image": 16
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-title-0",
+          "pt-title-1",
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-title-0",
+          "pt-title-1",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 6,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-stat-1",
+          "pt-stat-4",
+          "pt-title-0",
+          "pt-title-2",
+          "pt-title-3",
+          "pt-title-5",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-title-0",
+          "pt-title-1",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-1",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-num-0",
+          "pt-num-1",
+          "pt-num-2",
+          "pt-title-0",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-title-0",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-title-0",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-1",
+          "pt-title-0",
+          "pt-title-1",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-1",
+          "pt-title-0",
+          "pt-title-1",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 15,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 7圖拼貼"
+      },
+      {
+        "slideIndex": 16,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-title-0",
+          "pt-title-1",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      }
+    ]
+  },
+  {
+    "id": "cv010",
+    "name": "Dark Blue Gradient Modern Professional Presentation",
+    "category": "編輯",
+    "source": "Canva (免費範本)",
+    "cover": "templates/cv010/preview.jpg",
+    "palette": [
+      "#000000",
+      "#1E293B",
+      "#FFFFFF"
+    ],
+    "theme": {
+      "bg": "#000000",
+      "surface": "#1E293B",
+      "text": "#FFFFFF",
+      "muted": "#CBD5E1",
+      "primary": "#4F81BD",
+      "accent": "#C0504D",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Poppins Light",
+      "minorFont": "Poppins Light",
+      "dark": true,
+      "palette": [
+        "#000000",
+        "#1E293B",
+        "#FFFFFF"
+      ]
+    },
+    "slideCount": 14,
+    "kinds": {
+      "cover": 1,
+      "image": 13
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 6,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-1",
+          "pt-desc-3",
+          "pt-desc-4",
+          "pt-desc-5",
+          "pt-num-0",
+          "pt-num-2",
+          "pt-title-1",
+          "pt-title-3",
+          "pt-title-4",
+          "pt-title-5",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 4,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-num-0",
+          "pt-num-1",
+          "pt-num-2",
+          "pt-num-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-1",
+          "pt-num-0",
+          "pt-title-1",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 2,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-1",
+          "pt-num-0",
+          "pt-title-1",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-title-0",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-title-0",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-2",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-2",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 6,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-3",
+          "pt-desc-4",
+          "pt-desc-5",
+          "pt-stat-0",
+          "pt-stat-1",
+          "pt-stat-2",
+          "pt-title-3",
+          "pt-title-4",
+          "pt-title-5",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 6,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "pt-title-4",
+          "pt-title-5",
+          "summary",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      }
+    ]
+  },
+  {
+    "id": "cv011",
+    "name": "Green Monochromatic Simple The Minimalist Presentation Template",
+    "category": "編輯",
+    "source": "Canva (免費範本)",
+    "cover": "templates/cv011/preview.jpg",
+    "palette": [
+      "#DAD7CD",
+      "#F8FAFC",
+      "#344E41",
+      "#A3B18A"
+    ],
+    "theme": {
+      "bg": "#DAD7CD",
+      "surface": "#F8FAFC",
+      "text": "#344E41",
+      "muted": "#4B5563",
+      "primary": "#344E41",
+      "accent": "#A3B18A",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Prata",
+      "minorFont": "Raleway",
+      "dark": false,
+      "palette": [
+        "#DAD7CD",
+        "#F8FAFC",
+        "#344E41",
+        "#A3B18A"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "cover": 2,
+      "image": 5,
+      "cards": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "sub",
+          "title"
+        ],
+        "label": "卡片 · 4欄並列"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      }
+    ]
+  },
+  {
+    "id": "cv012",
+    "name": "Purple White Modern Minimalist Business Portfolio Presentation",
+    "category": "編輯",
+    "source": "Canva (免費範本)",
+    "cover": "templates/cv012/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#255C8C"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#255C8C",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "HK Grotesk Bold",
+      "minorFont": "Open Sans 1 Medium",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#255C8C"
+      ]
+    },
+    "slideCount": 19,
+    "kinds": {
+      "cover": 1,
+      "list": 3,
+      "cards": 2,
+      "image": 8,
+      "timeline": 1,
+      "compare": 2,
+      "section": 1,
+      "kpi": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-num-0",
+          "pt-num-1",
+          "pt-num-2",
+          "pt-num-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-num-0",
+          "pt-num-1",
+          "pt-num-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "sub",
+          "title"
+        ],
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "compare",
+        "maxPoints": 2,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-num-0",
+          "pt-num-1",
+          "pt-title-0",
+          "pt-title-1",
+          "title"
+        ],
+        "label": "對比 · 雙欄比較"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "sub",
+          "title"
+        ],
+        "label": "卡片 · 4欄並列"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "section",
+        "maxPoints": 0,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "kpi",
+        "maxPoints": 2,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-1",
+          "pt-stat-0",
+          "pt-stat-1",
+          "pt-title-0",
+          "pt-title-1",
+          "sub",
+          "title"
+        ],
+        "label": "數據 · 2項KPI"
+      },
+      {
+        "slideIndex": 15,
+        "kind": "list",
+        "maxPoints": 5,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-1",
+          "pt-desc-3",
+          "pt-desc-4",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "pt-title-4",
+          "title"
+        ],
+        "label": "清單 · 5項條列"
+      },
+      {
+        "slideIndex": 16,
+        "kind": "compare",
+        "maxPoints": 2,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-title-0",
+          "pt-title-1",
+          "sub",
+          "title"
+        ],
+        "label": "對比 · 雙欄比較"
+      },
+      {
+        "slideIndex": 17,
+        "kind": "image",
+        "maxPoints": 0,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 18,
+        "kind": "image",
+        "maxPoints": 6,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "pt-title-4",
+          "pt-title-5",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      }
+    ]
+  },
+  {
+    "id": "cv013",
+    "name": "Red and Pink Bold Pitch Deck Presentation",
+    "category": "編輯",
+    "source": "Canva (免費範本)",
+    "cover": "templates/cv013/preview.jpg",
+    "palette": [
+      "#70020F",
+      "#1E293B",
+      "#FEDEE1"
+    ],
+    "theme": {
+      "bg": "#70020F",
+      "surface": "#1E293B",
+      "text": "#FEDEE1",
+      "muted": "#CBD5E1",
+      "primary": "#FEDEE1",
+      "accent": "#4F81BD",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Anton",
+      "minorFont": "Anton",
+      "dark": true,
+      "palette": [
+        "#70020F",
+        "#1E293B",
+        "#FEDEE1"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "cover": 1,
+      "timeline": 1,
+      "list": 3,
+      "cards": 3,
+      "kpi": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-2",
+          "pt-stat-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-num-0",
+          "pt-num-1",
+          "pt-num-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "list",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "sub",
+          "title"
+        ],
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "list",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-2",
+          "pt-stat-1",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "sub",
+          "title"
+        ],
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "kpi",
+        "maxPoints": 5,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-num-0",
+          "pt-stat-2",
+          "pt-stat-3",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-4",
+          "title"
+        ],
+        "label": "數據 · 5項KPI"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "cards",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "卡片 · 4欄並列"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "list",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "清單 · 3項條列"
+      }
+    ]
+  },
+  {
+    "id": "cv014",
+    "name": "White Beige and Brown Simple Minimalist Clean Final Project Presentation",
+    "category": "編輯",
+    "source": "Canva (免費範本)",
+    "cover": "templates/cv014/preview.jpg",
+    "palette": [
+      "#FAF7F0",
+      "#F8FAFC",
+      "#331B0D",
+      "#8C7753"
+    ],
+    "theme": {
+      "bg": "#FAF7F0",
+      "surface": "#F8FAFC",
+      "text": "#331B0D",
+      "muted": "#4B5563",
+      "primary": "#8C7753",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Open Sauce",
+      "minorFont": "Open Sauce",
+      "dark": false,
+      "palette": [
+        "#FAF7F0",
+        "#F8FAFC",
+        "#331B0D",
+        "#8C7753"
+      ]
+    },
+    "slideCount": 13,
+    "kinds": {
+      "cover": 1,
+      "cards": 4,
+      "image": 5,
+      "list": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "list",
+        "maxPoints": 5,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "pt-title-4",
+          "summary",
+          "title"
+        ],
+        "label": "清單 · 5項條列"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "cards",
+        "maxPoints": 6,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-desc-4",
+          "pt-desc-5",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "cards",
+        "maxPoints": 6,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-4",
+          "pt-desc-5",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "pt-title-4",
+          "pt-title-5",
+          "title"
+        ],
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "cards",
+        "maxPoints": 4,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "list",
+        "maxPoints": 3,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "list",
+        "maxPoints": 1,
+        "hasContentPhoto": false,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-title-0",
+          "title"
+        ],
+        "label": "清單 · 1項條列"
+      }
+    ]
+  },
+  {
+    "id": "cv015",
+    "name": "White Blue and Grey Modern Startup Pitch Deck Presentation",
+    "category": "編輯",
+    "source": "Canva (免費範本)",
+    "cover": "templates/cv015/preview.jpg",
+    "palette": [
+      "#D0D7DD",
+      "#F8FAFC",
+      "#424242",
+      "#A0CEFD"
+    ],
+    "theme": {
+      "bg": "#D0D7DD",
+      "surface": "#F8FAFC",
+      "text": "#424242",
+      "muted": "#4B5563",
+      "primary": "#A0CEFD",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Open Sauce Heavy",
+      "minorFont": "Open Sauce Light",
+      "dark": false,
+      "palette": [
+        "#D0D7DD",
+        "#F8FAFC",
+        "#424242",
+        "#A0CEFD"
+      ]
+    },
+    "slideCount": 12,
+    "kinds": {
+      "cover": 1,
+      "image": 11
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 4,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-num-0",
+          "pt-num-1",
+          "pt-num-2",
+          "pt-num-3",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "title"
+        ],
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-desc-1",
+          "pt-stat-0",
+          "pt-stat-2",
+          "pt-title-0",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 3,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 6,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-1",
+          "pt-desc-2",
+          "pt-desc-3",
+          "pt-desc-4",
+          "pt-desc-5",
+          "pt-stat-0",
+          "pt-stat-2",
+          "pt-stat-3",
+          "title"
+        ],
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 1,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "pt-desc-0",
+          "pt-title-0",
+          "sub",
+          "title"
+        ],
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 5,
+        "hasContentPhoto": true,
+        "slotRoles": [
+          "kicker",
+          "pt-title-0",
+          "pt-title-1",
+          "pt-title-2",
+          "pt-title-3",
+          "pt-title-4",
+          "title"
+        ],
+        "label": "圖文 · 3圖拼貼"
+      }
+    ]
+  }
+]

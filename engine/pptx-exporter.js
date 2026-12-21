@@ -46,19 +46,39 @@ window.SlidePptxExporter = (() => {
     return m && m[1] !== undefined ? parseFloat(m[1]) : 1;
   }
 
-  async function ensurePptxGen() {
-    if (window.PptxGenJS) return window.PptxGenJS;
-    await new Promise((resolve, reject) => {
-      const s = document.createElement("script");
-      s.src = "https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js";
-      s.onload = resolve;
-      s.onerror = () => reject(new Error("無法載入 PptxGenJS（請確認網路連線）"));
-      document.head.appendChild(s);
-    });
-    return window.PptxGenJS;
+  function extractFirstGradientColorHex(bgImage) {
+    if (!bgImage || typeof bgImage !== "string" || !bgImage.includes("linear-gradient(")) return null;
+    const matches = bgImage.match(/rgba?\([^)]+\)|#[0-9a-f]{3,8}\b/gi);
+    if (!matches) return null;
+    for (const token of matches) {
+      const hex = parseColorToHex(token);
+      if (hex && parseAlpha(token) >= 0.15) return hex;
+    }
+    return null;
   }
 
-  async function svgElementToPngData(svgEl, targetW, targetH) {
+  async function ensurePptxGen() {
+    if (window.PptxGenJS) return window.PptxGenJS;
+    const sources = [
+      "engine/vendor/pptxgen.bundle.js",
+      "https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"
+    ];
+    for (const src of sources) {
+      try {
+        await new Promise((resolve, reject) => {
+          const s = document.createElement("script");
+          s.src = src;
+          s.onload = resolve;
+          s.onerror = reject;
+          document.head.appendChild(s);
+        });
+        if (window.PptxGenJS) return window.PptxGenJS;
+      } catch {}
+    }
+    throw new Error("無法載入 PptxGenJS（請確認本地套件或網路連線）");
+  }
+
+  async function svgElementToPngData(svgEl, targetW, targetH, opacityOverride = null) {
     try {
       const clone = svgEl.cloneNode(true);
       clone.setAttribute("xmlns", "http://www.w3.org/2000/svg");
@@ -80,7 +100,9 @@ window.SlidePptxExporter = (() => {
       canvas.width = Math.max(20, Math.round(targetW * scale));
       canvas.height = Math.max(20, Math.round(targetH * scale));
       const ctx = canvas.getContext("2d");
-      const opacity = parseFloat(getComputedStyle(svgEl).opacity || "1");
+      const opacity = opacityOverride !== null && !Number.isNaN(opacityOverride)
+        ? opacityOverride
+        : parseFloat(getComputedStyle(svgEl).opacity || "1");
       ctx.globalAlpha = Number.isNaN(opacity) ? 1 : opacity;
       ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
       return canvas.toDataURL("image/png");
@@ -89,10 +111,27 @@ window.SlidePptxExporter = (() => {
     }
   }
 
-  function imgElementToPngData(imgEl, targetW, targetH) {
+  async function waitForImages(rootEl) {
+    const imgs = Array.from(rootEl.querySelectorAll("img"));
+    await Promise.all(imgs.map((im) => {
+      if (im.complete && im.naturalWidth > 0) return Promise.resolve();
+      return new Promise((res) => {
+        const done = () => {
+          im.removeEventListener("load", done);
+          im.removeEventListener("error", done);
+          res();
+        };
+        im.addEventListener("load", done);
+        im.addEventListener("error", done);
+        setTimeout(done, 4000);
+      });
+    }));
+  }
+
+  function imgElementToPngData(imgEl, targetW, targetH, objectFit = "cover", useJpeg = false) {
     try {
       if (!imgEl.complete || !imgEl.naturalWidth || !imgEl.naturalHeight) return null;
-      const scale = 1.5;
+      const scale = useJpeg ? 1.25 : 1.5;
       const cw = Math.max(20, Math.round(targetW * scale));
       const ch = Math.max(20, Math.round(targetH * scale));
       const canvas = document.createElement("canvas");
@@ -100,24 +139,153 @@ window.SlidePptxExporter = (() => {
       canvas.height = ch;
       const ctx = canvas.getContext("2d");
 
-      // Simulate object-fit: cover
       const iw = imgEl.naturalWidth;
       const ih = imgEl.naturalHeight;
       const ir = iw / ih;
       const cr = cw / ch;
-      let sx = 0, sy = 0, sw = iw, sh = ih;
-      if (ir > cr) {
-        sw = ih * cr;
-        sx = (iw - sw) / 2;
+
+      if (objectFit === "contain") {
+        let dw = cw, dh = ch, dx = 0, dy = 0;
+        if (ir > cr) {
+          dh = cw / ir;
+          dy = (ch - dh) / 2;
+        } else {
+          dw = ch * ir;
+          dx = (cw - dw) / 2;
+        }
+        ctx.drawImage(imgEl, 0, 0, iw, ih, dx, dy, dw, dh);
       } else {
-        sh = iw / cr;
-        sy = (ih - sh) / 2;
+        // Simulate object-fit: cover
+        let sx = 0, sy = 0, sw = iw, sh = ih;
+        if (ir > cr) {
+          sw = ih * cr;
+          sx = (iw - sw) / 2;
+        } else {
+          sh = iw / cr;
+          sy = (ih - sh) / 2;
+        }
+        ctx.drawImage(imgEl, sx, sy, sw, sh, 0, 0, cw, ch);
       }
-      ctx.drawImage(imgEl, sx, sy, sw, sh, 0, 0, cw, ch);
-      return canvas.toDataURL("image/png");
+      return useJpeg ? canvas.toDataURL("image/jpeg", 0.88) : canvas.toDataURL("image/png");
     } catch {
       return null;
     }
+  }
+
+  // Exact rotated bounding box in stage px (1280x720)
+  function rotatedBounds(x, y, w, h, rotDeg = 0) {
+    if (!rotDeg || Math.abs(rotDeg) < 0.01) {
+      return { minX: x, minY: y, maxX: x + w, maxY: y + h };
+    }
+    const rad = rotDeg * Math.PI / 180;
+    const cos = Math.cos(rad), sin = Math.sin(rad);
+    const cx = x + w / 2, cy = y + h / 2;
+    const hw = w / 2, hh = h / 2;
+    const xs = [], ys = [];
+    for (const [dx, dy] of [[-hw, -hh], [hw, -hh], [hw, hh], [-hw, hh]]) {
+      xs.push(cx + dx * cos - dy * sin);
+      ys.push(cy + dx * sin + dy * cos);
+    }
+    return { minX: Math.min(...xs), minY: Math.min(...ys), maxX: Math.max(...xs), maxY: Math.max(...ys) };
+  }
+
+  // Crop any overflowing / rotated image or SVG cleanly to the 1280x720 slide frame (matches browser overflow:hidden!)
+  function renderClippedMediaToDataUrl(drawable, x, y, w, h, rotDeg, objectFit = "contain", opacity = 1, srcW = 0, srcH = 0) {
+    try {
+      const b = rotatedBounds(x, y, w, h, rotDeg);
+      const cx0 = Math.max(0, Math.floor(b.minX));
+      const cy0 = Math.max(0, Math.floor(b.minY));
+      const cx1 = Math.min(SLIDE_W_PX, Math.ceil(b.maxX));
+      const cy1 = Math.min(SLIDE_H_PX, Math.ceil(b.maxY));
+      const cwPx = cx1 - cx0;
+      const chPx = cy1 - cy0;
+      if (cwPx < 2 || chPx < 2) return null;
+
+      const scale = 1.5;
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.max(2, Math.round(cwPx * scale));
+      canvas.height = Math.max(2, Math.round(chPx * scale));
+      const ctx = canvas.getContext("2d");
+      ctx.scale(scale, scale);
+      ctx.translate(-cx0, -cy0);
+      ctx.globalAlpha = Number.isFinite(opacity) ? Math.max(0, Math.min(1, opacity)) : 1;
+
+      const centerX = x + w / 2, centerY = y + h / 2;
+      ctx.translate(centerX, centerY);
+      if (rotDeg && Math.abs(rotDeg) >= 0.01) ctx.rotate(rotDeg * Math.PI / 180);
+
+      const iw = srcW || drawable.naturalWidth || w;
+      const ih = srcH || drawable.naturalHeight || h;
+      const ir = iw / Math.max(1, ih);
+      const br = w / Math.max(1, h);
+
+      if (objectFit === "contain") {
+        let dw = w, dh = h, dx = -w / 2, dy = -h / 2;
+        if (ir > br) {
+          dh = w / ir;
+          dy = -dh / 2;
+        } else {
+          dw = h * ir;
+          dx = -dw / 2;
+        }
+        ctx.drawImage(drawable, 0, 0, iw, ih, dx, dy, dw, dh);
+      } else if (objectFit === "fill") {
+        ctx.drawImage(drawable, 0, 0, iw, ih, -w / 2, -h / 2, w, h);
+      } else {
+        let sx = 0, sy = 0, sw = iw, sh = ih;
+        if (ir > br) {
+          sw = ih * br;
+          sx = (iw - sw) / 2;
+        } else {
+          sh = iw / br;
+          sy = (ih - sh) / 2;
+        }
+        ctx.drawImage(drawable, sx, sy, sw, sh, -w / 2, -h / 2, w, h);
+      }
+      return { data: canvas.toDataURL("image/png"), xPx: cx0, yPx: cy0, wPx: cwPx, hPx: chPx };
+    } catch {
+      return null;
+    }
+  }
+
+  function addClippedImage(s, imgEl, xPx, yPx, wPx, hPx, rot, objectFit = "contain") {
+    const b = rotatedBounds(xPx, yPx, wPx, hPx, rot);
+    const bleeds = b.minX < -0.5 || b.minY < -0.5 || b.maxX > SLIDE_W_PX + 0.5 || b.maxY > SLIDE_H_PX + 0.5;
+    if (bleeds) {
+      const clipped = renderClippedMediaToDataUrl(imgEl, xPx, yPx, wPx, hPx, rot, objectFit, 1);
+      if (clipped) {
+        s.addImage({
+          data: clipped.data,
+          x: toInX(clipped.xPx),
+          y: toInY(clipped.yPx),
+          w: toInX(clipped.wPx),
+          h: toInY(clipped.hPx)
+        });
+      }
+      return;
+    }
+    const png = imgElementToPngData(imgEl, wPx, hPx, objectFit);
+    if (png) {
+      const imgOpts = { data: png, x: toInX(xPx), y: toInY(yPx), w: toInX(wPx), h: toInY(hPx) };
+      if (rot) imgOpts.rotate = rot;
+      s.addImage(imgOpts);
+    }
+  }
+
+  function clampRectToSlide(xPx, yPx, wPx, hPx) {
+    const x0 = Math.max(0, xPx);
+    const y0 = Math.max(0, yPx);
+    const x1 = Math.min(SLIDE_W_PX, xPx + wPx);
+    const y1 = Math.min(SLIDE_H_PX, yPx + hPx);
+    return { xPx: x0, yPx: y0, wPx: Math.max(0, x1 - x0), hPx: Math.max(0, y1 - y0) };
+  }
+
+  function parseRotateDeg(el) {
+    if (!el || !el.style || !el.style.transform) return 0;
+    const m = el.style.transform.match(/rotate\(\s*(-?[\d.]+)deg\s*\)/i);
+    if (!m) return 0;
+    const deg = parseFloat(m[1]);
+    return Number.isFinite(deg) ? deg : 0;
   }
 
   function isBlockLike(el) {
@@ -165,11 +333,13 @@ window.SlidePptxExporter = (() => {
     return runs;
   }
 
-  async function renderSlideDomToPptxSlide(pptx, slideRoot, fallbackBgHex = "FAF8F3") {
+  async function renderRealPptxSlideToPptx(pptx, slideRoot, fallbackBgHex = "FFFFFF") {
     const s = pptx.addSlide();
     const rootRect = slideRoot.getBoundingClientRect();
     const rootCs = getComputedStyle(slideRoot);
-    const bgHex = parseColorToHex(rootCs.backgroundColor) || fallbackBgHex.replace("#", "").toUpperCase();
+    const bgHex = parseColorToHex(rootCs.backgroundColor)
+      || extractFirstGradientColorHex(rootCs.backgroundImage)
+      || fallbackBgHex.replace("#", "").toUpperCase();
     s.background = { color: bgHex };
 
     const relRect = (el) => {
@@ -181,6 +351,217 @@ window.SlidePptxExporter = (() => {
         hPx: r.height
       };
     };
+
+    // Background image layer (full-bleed, JPEG for crisp compact size)
+    const bgImg = slideRoot.querySelector('img[data-real-bg="true"]');
+    if (bgImg && bgImg.complete && bgImg.naturalWidth > 0) {
+      const jpg = imgElementToPngData(bgImg, SLIDE_W_PX, SLIDE_H_PX, "cover", true);
+      if (jpg) {
+        s.addImage({ data: jpg, x: 0, y: 0, w: PPT_W_IN, h: PPT_H_IN });
+      }
+    }
+
+    // Collect direct children excluding background layer, sorted strictly by z-index then DOM order
+    const items = Array.from(slideRoot.children)
+      .filter((el) => el.getAttribute("data-real-bg") !== "true")
+      .map((el, idx) => ({
+        el,
+        idx,
+        z: parseInt(getComputedStyle(el).zIndex, 10) || 0
+      }))
+      .sort((a, b) => (a.z - b.z) || (a.idx - b.idx));
+
+    for (const { el } of items) {
+      const cs = getComputedStyle(el);
+      if (cs.display === "none" || cs.visibility === "hidden") continue;
+
+      const rr = relRect(el);
+      const sx = parseFloat(el.style.left);
+      const sy = parseFloat(el.style.top);
+      const sw = parseFloat(el.style.width);
+      const sh = parseFloat(el.style.height);
+      const xPx = Number.isFinite(sx) ? sx : rr.xPx;
+      const yPx = Number.isFinite(sy) ? sy : rr.yPx;
+      const wPx = Number.isFinite(sw) ? sw : rr.wPx;
+      const hPx = Number.isFinite(sh) ? sh : rr.hPx;
+      const rot = parseRotateDeg(el);
+
+      if (el.hasAttribute("data-real-shape")) {
+        if (wPx < 0.5 || hPx < 0.5) continue;
+        const opacityRaw = parseFloat(cs.opacity);
+        const opacity = Number.isNaN(opacityRaw) ? 1 : Math.max(0, Math.min(1, opacityRaw));
+        if (opacity <= 0.001) continue;
+
+        const svg = el.querySelector("svg");
+        if (svg) {
+          const b = rotatedBounds(xPx, yPx, wPx, hPx, rot);
+          const bleeds = b.minX < -0.5 || b.minY < -0.5 || b.maxX > SLIDE_W_PX + 0.5 || b.maxY > SLIDE_H_PX + 0.5;
+          const png = await svgElementToPngData(svg, wPx, hPx, bleeds ? 1 : opacity);
+          if (png) {
+            if (bleeds) {
+              const svgImg = await new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = rej; im.src = png; }).catch(() => null);
+              const clipped = svgImg ? renderClippedMediaToDataUrl(svgImg, xPx, yPx, wPx, hPx, rot, "fill", opacity) : null;
+              if (clipped) {
+                s.addImage({ data: clipped.data, x: toInX(clipped.xPx), y: toInY(clipped.yPx), w: toInX(clipped.wPx), h: toInY(clipped.hPx) });
+              }
+            } else {
+              const imgOpts = {
+                data: png,
+                x: toInX(xPx),
+                y: toInY(yPx),
+                w: toInX(wPx),
+                h: toInY(hPx)
+              };
+              if (rot) imgOpts.rotate = rot;
+              s.addImage(imgOpts);
+            }
+          }
+          continue;
+        }
+
+        const geom = el.getAttribute("data-real-shape") || "rect";
+        const solidFillHex = parseColorToHex(cs.backgroundColor);
+        const fillHex = solidFillHex || extractFirstGradientColorHex(cs.backgroundImage);
+        const fillAlpha = (solidFillHex ? parseAlpha(cs.backgroundColor) : 1) * opacity;
+
+        const borders = ["Top", "Right", "Bottom", "Left"].map((side) => ({
+          side,
+          width: parseFloat(cs[`border${side}Width`]) || 0,
+          color: parseColorToHex(cs[`border${side}Color`]),
+          style: cs[`border${side}Style`]
+        })).filter((b) => b.width > 0 && b.color && b.style !== "none" && b.style !== "hidden");
+        const uniformBorder = borders.length === 4 && borders.every((b) => b.width === borders[0].width && b.color === borders[0].color);
+        const borderHex = uniformBorder ? borders[0].color : null;
+        const bwTop = uniformBorder ? borders[0].width : 0;
+        const radiusPx = parseFloat(cs.borderRadius) || 0;
+
+        if (geom === "line" && (fillHex || borderHex)) {
+          const shapeOpts = {
+            x: toInX(xPx),
+            y: toInY(yPx),
+            w: Math.max(0.014, toInX(wPx)),
+            h: Math.max(0.014, toInY(hPx)),
+            fill: { color: fillHex || borderHex, transparency: fillAlpha < 0.98 ? Math.round((1 - fillAlpha) * 100) : 0 },
+            line: { type: "none" }
+          };
+          if (rot) shapeOpts.rotate = rot;
+          s.addShape(pptx.ShapeType.rect, shapeOpts);
+          continue;
+        }
+
+        if (fillHex || borderHex) {
+          const cr = rot ? { xPx, yPx, wPx, hPx } : clampRectToSlide(xPx, yPx, wPx, hPx);
+          if (cr.wPx < 0.5 || cr.hPx < 0.5) continue;
+          const shapeOpts = {
+            x: toInX(cr.xPx),
+            y: toInY(cr.yPx),
+            w: toInX(cr.wPx),
+            h: toInY(cr.hPx),
+            line: borderHex
+              ? { color: borderHex, width: bwTop * PPT_W_IN / SLIDE_W_PX * 72 }
+              : { type: "none" }
+          };
+          if (fillHex) {
+            shapeOpts.fill = {
+              color: fillHex,
+              transparency: fillAlpha < 0.98 ? Math.round((1 - fillAlpha) * 100) : 0
+            };
+          }
+          if (rot) shapeOpts.rotate = rot;
+          const shapeType = geom === "ellipse"
+            ? pptx.ShapeType.ellipse
+            : ((geom === "roundRect" || radiusPx >= 4) ? pptx.ShapeType.roundRect : pptx.ShapeType.rect);
+          if (shapeType === pptx.ShapeType.roundRect) {
+            const maxRadIn = Math.min(toInX(cr.wPx), toInY(cr.hPx)) / 2;
+            shapeOpts.rectRadius = radiusPx > 0 ? Math.min(maxRadIn, Math.max(0.02, toInX(radiusPx))) : 0.08;
+          }
+          s.addShape(shapeType, shapeOpts);
+        }
+        continue;
+      }
+
+      if (el.hasAttribute("data-real-deco")) {
+        if (wPx < 2 || hPx < 2) continue;
+        if (!el.complete || !el.naturalWidth) continue;
+        addClippedImage(s, el, xPx, yPx, wPx, hPx, rot, cs.objectFit || "contain");
+        continue;
+      }
+
+      if (el.hasAttribute("data-real-photo-frame")) {
+        if (wPx < 2 || hPx < 2) continue;
+        const im = el.querySelector("img[data-real-photo]");
+        if (!im || !im.complete || !im.naturalWidth) continue;
+        addClippedImage(s, im, xPx, yPx, wPx, hPx, rot, getComputedStyle(im).objectFit || "cover");
+        continue;
+      }
+
+      if (el.hasAttribute("data-real-slot")) {
+        const rawText = (el.innerText || "").trim();
+        if (!rawText || wPx < 4 || hPx < 4) continue;
+
+        const colorHex = parseColorToHex(cs.color) || "141413";
+        const weightNum = parseInt(cs.fontWeight, 10);
+        const bold = !Number.isNaN(weightNum) ? weightNum >= 600 : (cs.fontWeight === "bold");
+        const fontSizePt = parseFloat(cs.fontSize) * PPT_W_IN / SLIDE_W_PX * 72;
+        const align = cs.textAlign === "center" ? "center" : (cs.textAlign === "right" ? "right" : (cs.textAlign === "justify" ? "justify" : "left"));
+        const valign = cs.justifyContent === "center" ? "middle" : (cs.justifyContent === "flex-end" ? "bottom" : "top");
+
+        const runs = buildRenderedRuns(el, colorHex, bold);
+        if (!runs.length) continue;
+
+        const textOpts = {
+          x: toInX(xPx),
+          y: toInY(yPx),
+          w: Math.max(toInX(wPx) + 0.04, 0.1),
+          h: Math.max(toInY(hPx), 0.08),
+          fontSize: fontSizePt,
+          bold: runs.length === 1 ? runs[0].options.bold : undefined,
+          color: runs.length === 1 ? runs[0].options.color : undefined,
+          fontFace: "Microsoft JhengHei",
+          align,
+          valign,
+          margin: 0,
+          wrap: false,
+          lineSpacingMultiple: Math.max(1, (parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.2) / parseFloat(cs.fontSize))
+        };
+        if (rot) textOpts.rotate = rot;
+        s.addText(runs, textOpts);
+      }
+    }
+
+    return s;
+  }
+
+  async function renderSlideDomToPptxSlide(pptx, slideRoot, fallbackBgHex = "FAF8F3") {
+    if (slideRoot && slideRoot.getAttribute && slideRoot.getAttribute("data-real-pptx") === "true") {
+      return renderRealPptxSlideToPptx(pptx, slideRoot, fallbackBgHex);
+    }
+    const s = pptx.addSlide();
+    const rootRect = slideRoot.getBoundingClientRect();
+    const rootCs = getComputedStyle(slideRoot);
+    const bgHex = parseColorToHex(rootCs.backgroundColor) || extractFirstGradientColorHex(rootCs.backgroundImage) || fallbackBgHex.replace("#", "").toUpperCase();
+    s.background = { color: bgHex };
+
+    const relRect = (el) => {
+      const r = el.getBoundingClientRect();
+      return {
+        xPx: r.left - rootRect.left,
+        yPx: r.top - rootRect.top,
+        wPx: r.width,
+        hPx: r.height
+      };
+    };
+
+    // 0. Export live WebGL Shader canvas background as full-bleed JPEG so exported PPTX preserves shader artwork
+    const shaderCanvas = slideRoot.querySelector("canvas[data-shader-canvas]");
+    if (shaderCanvas) {
+      try {
+        const shaderData = shaderCanvas.toDataURL("image/jpeg", 0.90);
+        if (shaderData && shaderData.startsWith("data:image/")) {
+          s.addImage({ data: shaderData, x: 0, y: 0, w: PPT_W_IN, h: PPT_H_IN });
+        }
+      } catch {}
+    }
 
     // 1. Export all visible SVGs (backdrop + inline rings/diagrams) as crisp independent PNG objects
     const svgs = Array.from(slideRoot.querySelectorAll("svg"));
@@ -227,21 +608,12 @@ window.SlidePptxExporter = (() => {
       if (cs.display === "none") continue;
       const rr = relRect(im);
       if (rr.wPx < 10 || rr.hPx < 10) continue;
-      const png = imgElementToPngData(im, rr.wPx, rr.hPx);
-      if (png) {
-        s.addImage({
-          data: png,
-          x: toInX(rr.xPx),
-          y: toInY(rr.yPx),
-          w: toInX(rr.wPx),
-          h: toInY(rr.hPx)
-        });
-      }
+      addClippedImage(s, im, rr.xPx, rr.yPx, rr.wPx, rr.hPx, parseRotateDeg(im), cs.objectFit || "cover");
     }
 
     // 4. Export card / badge / bar / border Shapes separately
     const allEls = Array.from(slideRoot.querySelectorAll("*")).filter((el) => {
-      if (el.closest("svg") || el.closest('[data-el="bfa-bg"]') || el.closest('[data-el="noir-bg"]')) return false;
+      if (el.closest("svg") || el.closest('[data-el="bfa-bg"]') || el.closest('[data-el="noir-bg"]') || el.closest("[data-pro-theme-deco]")) return false;
       const tag = el.tagName.toLowerCase();
       return tag !== "svg" && tag !== "img" && tag !== "aside";
     });
@@ -254,8 +626,9 @@ window.SlidePptxExporter = (() => {
       // Avoid emitting an outer full-slide wrapper duplicate
       if (rr.wPx > 1270 && rr.hPx > 700) continue;
 
-      const fillHex = parseColorToHex(cs.backgroundColor);
-      const fillAlpha = parseAlpha(cs.backgroundColor);
+      const solidFillHex = parseColorToHex(cs.backgroundColor);
+      const fillHex = solidFillHex || extractFirstGradientColorHex(cs.backgroundImage);
+      const fillAlpha = solidFillHex ? parseAlpha(cs.backgroundColor) : 1;
       const borders = ["Top", "Right", "Bottom", "Left"].map(side=>({
         side, width:parseFloat(cs[`border${side}Width`]) || 0,
         color:parseColorToHex(cs[`border${side}Color`]),style:cs[`border${side}Style`]
@@ -368,7 +741,11 @@ window.SlidePptxExporter = (() => {
     customHtmlByPage = {},
     assetBase = "./assets/",
     slideElements = null,
-    deckTitle = "Slide Atelier 20 頁簡報"
+    deckTitle = "Slide Atelier 20 頁簡報",
+    fallbackBg: fallbackBgOpt = null,
+    renderPageHtml = null,
+    postRenderSlide = null,
+    returnBuffer = false
   } = {}) {
     const PptxGenJS = await ensurePptxGen();
     const pptx = new PptxGenJS();
@@ -376,8 +753,16 @@ window.SlidePptxExporter = (() => {
     pptx.title = deckTitle;
 
     const SR = window.SlideRenderer;
-    const tpl = SR ? SR.getTemplate(recipe) : { bg: "#FAF8F3" };
-    const fallbackBg = (tpl.bg || "#FAF8F3").replace("#", "").toUpperCase();
+    const proTheme = window.SlideThemesPro?.getTheme?.(recipe?.templateId) || null;
+    const effectiveRecipe = proTheme
+      ? {
+          templateId: proTheme.dark ? "keynote-dark" : "editorial-magazine",
+          colorId: proTheme.dark ? "obsidian-neon" : "cafe-terracotta",
+          fontId: proTheme.dark ? "sans-modern" : "serif-classic"
+        }
+      : recipe;
+    const tpl = SR ? SR.getTemplate(effectiveRecipe) : { bg: "#FAF8F3" };
+    const fallbackBg = String(fallbackBgOpt || (proTheme && proTheme.bg) || tpl.bg || "#FAF8F3").replace("#", "").toUpperCase();
 
     let host = null;
     try {
@@ -394,12 +779,13 @@ window.SlidePptxExporter = (() => {
           const clone = inner.cloneNode(true);
           clone.style.transform = "none";
           host.appendChild(clone);
+          await waitForImages(host);
           const s = await renderSlideDomToPptxSlide(pptx, clone, fallbackBg);
           const note = orig.querySelector(".notes");
           if (note) s.addNotes(note.textContent.trim());
         }
       } else if (SR) {
-        const plan = SR.getDeckPlan(recipe, pageOverrides, topicId, assetBase);
+        const plan = SR.getDeckPlan(effectiveRecipe, pageOverrides, topicId, assetBase);
         host = document.createElement("div");
         host.style.cssText = "position:fixed;left:-5000px;top:0;width:1280px;height:720px;z-index:-1;pointer-events:none;";
         document.body.appendChild(host);
@@ -407,12 +793,17 @@ window.SlidePptxExporter = (() => {
         for (let idx = 0; idx < plan.length; idx++) {
           const data = plan[idx];
           const key = `${topicId}_${idx}`;
-          const html = customHtmlByPage && customHtmlByPage[key]
+          const hasCustom = Boolean(customHtmlByPage && customHtmlByPage[key]);
+          const html = hasCustom
             ? customHtmlByPage[key]
-            : SR.renderSlideInner(recipe, data);
+            : (typeof renderPageHtml === "function" ? renderPageHtml(data, idx) : SR.renderSlideInner(effectiveRecipe, data));
           host.innerHTML = html;
           const slideRoot = host.firstElementChild;
           if (!slideRoot) continue;
+          await waitForImages(host);
+          if (!hasCustom && typeof postRenderSlide === "function") {
+            postRenderSlide(slideRoot, data, idx);
+          }
           const s = await renderSlideDomToPptxSlide(pptx, slideRoot, fallbackBg);
           s.addNotes(data.notes || `第 ${data.num} 頁（版面：${data.mode}）— ${data.title}`);
         }
@@ -422,6 +813,10 @@ window.SlidePptxExporter = (() => {
     }
 
     const fileName = `${(deckTitle || "presentation").replace(/[^\w\u4e00-\u9fff-]+/g, "-")}.pptx`;
+    if (returnBuffer) {
+      const arrayBuffer = await pptx.write({ outputType: "arraybuffer" });
+      return { fileName, arrayBuffer };
+    }
     await pptx.writeFile({ fileName });
     return fileName;
   }

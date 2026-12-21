@@ -289,7 +289,7 @@
   });
 
   window.addEventListener("keydown", (e) => {
-    if (e.target.matches("input, textarea") || e.target.isContentEditable) return;
+    if ((e.target && typeof e.target.matches === "function" && e.target.matches("input, textarea")) || e.target?.isContentEditable) return;
     const key = e.key;
     if (key === "ArrowRight" || key === "PageDown" || key === " ") {
       if (document.body.classList.contains("is-overview")) return;

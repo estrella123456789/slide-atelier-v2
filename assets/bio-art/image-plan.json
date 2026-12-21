@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-21T03:36:51.996Z",
+  "topicId": "bio-art",
+  "deckPath": "examples/bio-art.json",
+  "slidesKey": "pages",
+  "title": "生物藝術（Bio-Art）：當細菌、黏菌與 DNA 成為創作媒材",
+  "preferredStyle": "botanical-line",
+  "styleApplied": {
+    "key": "botanical-line",
+    "en": "delicate botanical ink line-art merged with subtle scientific editorial watercolor wash, warm cream paper texture, fine muted sage, terracotta, and charcoal accents, museum-grade monograph aesthetic",
+    "zh": "細膩植物學鋼筆線稿結合淡雅科學編輯水彩暈染，溫暖米白紙張紋理，低飽和鼠尾草綠、赤陶與炭灰點綴，博物館專刊質感"
+  },
+  "totalSlides": 12,
+  "summary": {
+    "has-image": 6,
+    "hero-bg": 0,
+    "photo-fetch": 3,
+    "illustration": 3
+  },
+  "slides": [
+    {
+      "slide": 0,
+      "slideNumber": 1,
+      "mode": "cover-split-photo",
+      "chapter": "導論與歷史",
+      "title": "生物藝術（Bio-Art）：當細菌、黏菌與 DNA 成為創作媒材",
+      "category": "has-image",
+      "reason": "此頁已有指定圖片欄位（page.image）。",
+      "image": "assets/bio-art/agar-art-microbial.jpg",
+      "imageExists": true
+    },
+    {
+      "slide": 1,
+      "slideNumber": 2,
+      "mode": "before-after-compare",
+      "chapter": "導論與歷史",
+      "title": "從畫布走進實驗室：生物藝術的兩大創作光譜",
+      "category": "illustration",
+      "reason": "此頁屬於結構比較、矩陣總覽或倫理思辨等抽象概念，適合使用與簡報調性一致的社論插畫。",
+      "aiPrompt": {
+        "aspectRatio": "16:9",
+        "composition": "平衡留白，適合作為右側插圖或半版概念配圖",
+        "noText": true,
+        "promptEn": "Editorial conceptual illustration for a slide titled \"從畫布走進實驗室：生物藝術的兩大創作光譜\" within a deck about \"Bio-Art\", abstract visual metaphors inspired by: 導論與歷史, 狹義：濕實驗室活體派, 廣義：社會批判設計派, style: delicate botanical ink line-art merged with subtle scientific editorial watercolor wash, warm cream paper texture, fine muted sage, terracotta, and charcoal accents, museum-grade monograph aesthetic, balanced 16:9 widescreen layout with generous clean margins and cohesive color harmony, subtle tactile depth, poetic yet disciplined visual storytelling suitable for an art-science lecture deck, strictly no text, no labels, no callouts, no letters, no numbers, no watermarks, no charts with words",
+        "promptZh": "社論概念插畫，搭配簡報主題「Bio-Art」之頁面「從畫布走進實驗室：生物藝術的兩大創作光譜」；以抽象視覺隱喻呈現：導論與歷史, 狹義：濕實驗室活體派, 廣義：社會批判設計派；風格設定：細膩植物學鋼筆線稿結合淡雅科學編輯水彩暈染，溫暖米白紙張紋理，低飽和鼠尾草綠、赤陶與炭灰點綴，博物館專刊質感；16:9 寬螢幕平衡構圖，四周保留乾淨留白與統一色調；具細膩層次感與克制優雅的視覺敘事，適合作為專題演講簡報配圖；嚴格禁止出現任何文字、標籤、說明框、字母、數字或浮水印"
+      },
+      "importCommand": "node tools/generate-image-plan.mjs --import examples/bio-art.json --slide 1 --file <generated-image-path>"
+    },
+    {
+      "slide": 2,
+      "slideNumber": 3,
+      "mode": "horizontal-timeline",
+      "chapter": "導論與歷史",
+      "title": "從解剖學先驅到 AI 雷射真菌：百年跨界演進軸",
+      "category": "photo-fetch",
+      "reason": "涉及真實科學、歷史、人物或具體作品，應優先抓取真實照片／典藏影像，不應以 AI 偽造紀實畫面。",
+      "suggestedQueries": [
+        "Leonardo da Vinci anatomy drawing",
+        "Ernst Haeckel Kunstformen der Natur",
+        "Biotechnology and Art"
+      ],
+      "fetchCommand": "python tools/fetch-images.py --topic bio-art --queries \"Leonardo da Vinci anatomy drawing\" \"Ernst Haeckel Kunstformen der Natur\" \"Biotechnology and Art\"",
+      "importCommand": "node tools/generate-image-plan.mjs --import examples/bio-art.json --slide 2 --file <fetched-image-path>"
+    },
+    {
+      "slide": 3,
+      "slideNumber": 4,
+      "mode": "photo-story-split",
+      "chapter": "科學與基因",
+      "title": "綠色螢光蛋白（GFP）：點亮活體藝術的分子手電筒",
+      "category": "has-image",
+      "reason": "此頁已有指定圖片欄位（page.image）。",
+      "image": "assets/bio-art/gfp-jellyfish.jpg",
+      "imageExists": true
+    },
+    {
+      "slide": 4,
+      "slideNumber": 5,
+      "mode": "dual-nested-stat",
+      "chapter": "科學與基因",
+      "title": "Eduardo Kac 的基因詩學：從《Genesis》到螢光兔 Alba",
+      "category": "photo-fetch",
+      "reason": "涉及真實科學、歷史、人物或具體作品，應優先抓取真實照片／典藏影像，不應以 AI 偽造紀實畫面。",
+      "suggestedQueries": [
+        "Eduardo Kac",
+        "Aequorea victoria jellyfish GFP",
+        "green fluorescent protein microscopy"
+      ],
+      "fetchCommand": "python tools/fetch-images.py --topic bio-art --queries \"Eduardo Kac\" \"Aequorea victoria jellyfish GFP\" \"green fluorescent protein microscopy\"",
+      "importCommand": "node tools/generate-image-plan.mjs --import examples/bio-art.json --slide 4 --file <fetched-image-path>"
+    },
+    {
+      "slide": 5,
+      "slideNumber": 6,
+      "mode": "photo-story-split",
+      "chapter": "生物計算",
+      "title": "沒有大腦的建築師：多頭絨泡菌重繪東京鐵路網",
+      "category": "has-image",
+      "reason": "此頁已有指定圖片欄位（page.image）。",
+      "image": "assets/bio-art/physarum-slime-mold.jpg",
+      "imageExists": true
+    },
+    {
+      "slide": 6,
+      "slideNumber": 7,
+      "mode": "photo-story-split",
+      "chapter": "生物計算",
+      "title": "超越黏菌極限：Cortical Labs CL1 開啟活體神經元運算",
+      "category": "has-image",
+      "reason": "此頁已有指定圖片欄位（page.image）。",
+      "image": "assets/bio-art/ai-biochip-cl1.jpg",
+      "imageExists": true
+    },
+    {
+      "slide": 7,
+      "slideNumber": 8,
+      "mode": "photo-story-split",
+      "chapter": "微生物與組織",
+      "title": "微生物瓊脂繪畫：會自行繁殖浮現的活體顏料",
+      "category": "has-image",
+      "reason": "此頁已有指定圖片欄位（page.image）。",
+      "image": "assets/bio-art/agar-art-microbial.jpg",
+      "imageExists": true
+    },
+    {
+      "slide": 8,
+      "slideNumber": 9,
+      "mode": "three-col-defense",
+      "chapter": "微生物與組織",
+      "title": "SymbioticA 與半活體雕塑：游走於器物與生命之間",
+      "category": "photo-fetch",
+      "reason": "涉及真實科學、歷史、人物或具體作品，應優先抓取真實照片／典藏影像，不應以 AI 偽造紀實畫面。",
+      "suggestedQueries": [
+        "SymbioticA",
+        "Extra Ear",
+        "Oron Catts"
+      ],
+      "fetchCommand": "python tools/fetch-images.py --topic bio-art --queries \"SymbioticA\" \"Extra Ear\" \"Oron Catts\"",
+      "importCommand": "node tools/generate-image-plan.mjs --import examples/bio-art.json --slide 8 --file <fetched-image-path>"
+    },
+    {
+      "slide": 9,
+      "slideNumber": 10,
+      "mode": "photo-story-split",
+      "chapter": "DNA 與倫理",
+      "title": "當基因成為終極硬碟與隱私警鐘",
+      "category": "has-image",
+      "reason": "此頁已有指定圖片欄位（page.image）。",
+      "image": "assets/bio-art/dna-structure.png",
+      "imageExists": true
+    },
+    {
+      "slide": 10,
+      "slideNumber": 11,
+      "mode": "matrix-table-split",
+      "chapter": "DNA 與倫理",
+      "title": "五大生物藝術媒材與關鍵技術矩陣",
+      "category": "illustration",
+      "reason": "此頁屬於結構比較、矩陣總覽或倫理思辨等抽象概念，適合使用與簡報調性一致的社論插畫。",
+      "aiPrompt": {
+        "aspectRatio": "16:9",
+        "composition": "平衡留白，適合作為右側插圖或半版概念配圖",
+        "noText": true,
+        "promptEn": "Editorial conceptual illustration for a slide titled \"五大生物藝術媒材與關鍵技術矩陣\" within a deck about \"Bio-Art\", abstract visual metaphors inspired by: DNA 與倫理, 基因轉殖, 生物計算, 微生物繪畫, style: delicate botanical ink line-art merged with subtle scientific editorial watercolor wash, warm cream paper texture, fine muted sage, terracotta, and charcoal accents, museum-grade monograph aesthetic, balanced 16:9 widescreen layout with generous clean margins and cohesive color harmony, subtle tactile depth, poetic yet disciplined visual storytelling suitable for an art-science lecture deck, strictly no text, no labels, no callouts, no letters, no numbers, no watermarks, no charts with words",
+        "promptZh": "社論概念插畫，搭配簡報主題「Bio-Art」之頁面「五大生物藝術媒材與關鍵技術矩陣」；以抽象視覺隱喻呈現：DNA 與倫理, 基因轉殖, 生物計算, 微生物繪畫；風格設定：細膩植物學鋼筆線稿結合淡雅科學編輯水彩暈染，溫暖米白紙張紋理，低飽和鼠尾草綠、赤陶與炭灰點綴，博物館專刊質感；16:9 寬螢幕平衡構圖，四周保留乾淨留白與統一色調；具細膩層次感與克制優雅的視覺敘事，適合作為專題演講簡報配圖；嚴格禁止出現任何文字、標籤、說明框、字母、數字或浮水印"
+      },
+      "importCommand": "node tools/generate-image-plan.mjs --import examples/bio-art.json --slide 10 --file <generated-image-path>"
+    },
+    {
+      "slide": 11,
+      "slideNumber": 12,
+      "mode": "banner-3-rows",
+      "chapter": "DNA 與倫理",
+      "title": "當生命成為藝術品：四大倫理、安全與法律爭議",
+      "category": "illustration",
+      "reason": "此頁屬於結構比較、矩陣總覽或倫理思辨等抽象概念，適合使用與簡報調性一致的社論插畫。",
+      "aiPrompt": {
+        "aspectRatio": "16:9",
+        "composition": "平衡留白，適合作為右側插圖或半版概念配圖",
+        "noText": true,
+        "promptEn": "Editorial conceptual illustration for a slide titled \"當生命成為藝術品：四大倫理、安全與法律爭議\" within a deck about \"Bio-Art\", abstract visual metaphors inspired by: DNA 與倫理, 動物權與工具化, 活體展品處死兩難, 生安與 FBI 恐慌, style: delicate botanical ink line-art merged with subtle scientific editorial watercolor wash, warm cream paper texture, fine muted sage, terracotta, and charcoal accents, museum-grade monograph aesthetic, balanced 16:9 widescreen layout with generous clean margins and cohesive color harmony, subtle tactile depth, poetic yet disciplined visual storytelling suitable for an art-science lecture deck, strictly no text, no labels, no callouts, no letters, no numbers, no watermarks, no charts with words",
+        "promptZh": "社論概念插畫，搭配簡報主題「Bio-Art」之頁面「當生命成為藝術品：四大倫理、安全與法律爭議」；以抽象視覺隱喻呈現：DNA 與倫理, 動物權與工具化, 活體展品處死兩難, 生安與 FBI 恐慌；風格設定：細膩植物學鋼筆線稿結合淡雅科學編輯水彩暈染，溫暖米白紙張紋理，低飽和鼠尾草綠、赤陶與炭灰點綴，博物館專刊質感；16:9 寬螢幕平衡構圖，四周保留乾淨留白與統一色調；具細膩層次感與克制優雅的視覺敘事，適合作為專題演講簡報配圖；嚴格禁止出現任何文字、標籤、說明框、字母、數字或浮水印"
+      },
+      "importCommand": "node tools/generate-image-plan.mjs --import examples/bio-art.json --slide 11 --file <generated-image-path>"
+    }
+  ]
+}

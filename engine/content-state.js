@@ -50,7 +50,10 @@
     let bound=[];try{bound=JSON.parse(host.dataset.contentBound||"[]");}catch{}
     bound.forEach(path=>{if(!groups.has(path))set(result,path,"");});
     result.annotations=Array.from(host.querySelectorAll("[data-atelier-extra]")).map(el=>({tag:el.tagName==="IMG"?"img":"div",text:el.textContent,style:el.style.cssText,src:el.tagName==="IMG"?el.getAttribute("src"):undefined}));
-    return Object.fromEntries(Object.entries(result).filter(([key])=>allowed.has(key)||key==="annotations"));
+    const replacedImg=host.querySelector('img:not([data-atelier-extra])[data-replaced-image="true"]');
+    if(replacedImg&&replacedImg.getAttribute("src"))result.image=replacedImg.getAttribute("src");
+    else if(typeof data?.image==="string"&&data.image.startsWith("data:image/"))result.image=data.image;
+    return Object.fromEntries(Object.entries(result).filter(([key])=>allowed.has(key)||key==="annotations"||key==="image"));
   }
   function renderExtras(items) {
     return (Array.isArray(items)?items:[]).map(item=>{

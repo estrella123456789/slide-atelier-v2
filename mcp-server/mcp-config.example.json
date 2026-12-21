@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "slide-atelier": {
+      "command": "node",
+      "args": [
+        "e:/slide-atelier/mcp-server/slide-atelier-mcp.mjs"
+      ],
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

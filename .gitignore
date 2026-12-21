@@ -5,3 +5,13 @@ submission-upload.zip
 Thumbs.db
 # Legacy exported files are not source content for the public assignment.
 decks/*.pptx
+exports/*.pptx
+# Unused raw/legacy assets excluded to keep repository lightweight
+templates/_raw/
+templates/sc*/
+templates/pg*/
+templates/index.json
+templates/**/*.pptx
+ppt-editor/
+tools/__pycache__/
+

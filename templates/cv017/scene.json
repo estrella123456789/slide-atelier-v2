@@ -1,0 +1,1604 @@
+{
+  "id": "cv017",
+  "name": "Beige Vintage Floral History Project Presentation",
+  "category": "編輯",
+  "source": "Canva (免費範本)",
+  "cover": "templates/cv017/preview.jpg",
+  "theme": {
+    "bg": "#FFFFFF",
+    "surface": "#F8FAFC",
+    "text": "#221F1B",
+    "muted": "#4B5563",
+    "primary": "#4F81BD",
+    "accent": "#C0504D",
+    "border": "rgba(17,24,39,0.14)",
+    "majorFont": "Meteoritika",
+    "minorFont": "Shippori Antique",
+    "dark": false,
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#221F1B"
+    ]
+  },
+  "slides": [
+    {
+      "slideIndex": 0,
+      "kind": "cover",
+      "label": "封面 · 圖文主視覺",
+      "maxPoints": 1,
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "shapes": [],
+      "images": [
+        {
+          "x": -45.5,
+          "y": -94.9,
+          "w": 1371,
+          "h": 909.9,
+          "rot": 0,
+          "z": 1,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 978.2,
+          "y": -35.5,
+          "w": 409,
+          "h": 288,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv017/media/image3-2.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 72,
+          "y": 72,
+          "w": 43.2,
+          "h": 576,
+          "rot": 0,
+          "z": 3,
+          "src": "templates/cv017/media/image4-3.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 0,
+          "y": 432,
+          "w": 277.4,
+          "h": 288,
+          "rot": 0,
+          "z": 4,
+          "src": "templates/cv017/media/image5-4.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 1089.5,
+          "y": 458.4,
+          "w": 236.9,
+          "h": 261.6,
+          "rot": 0,
+          "z": 5,
+          "src": "templates/cv017/media/image7-5.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 239.9,
+          "y": 347.3,
+          "w": 865.2,
+          "h": 53.5,
+          "rot": 0,
+          "z": 7,
+          "src": "templates/cv017/media/image8-6.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 337.4,
+          "y": 213.8,
+          "w": 671.6,
+          "h": 156.2,
+          "z": 6,
+          "fontSize": 92,
+          "bold": false,
+          "color": "#000000",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "History"
+        },
+        {
+          "role": "pt-title-0",
+          "pointIndex": 0,
+          "x": 277.4,
+          "y": 370.8,
+          "w": 790.1,
+          "h": 179.6,
+          "z": 8,
+          "fontSize": 92,
+          "bold": false,
+          "color": "#000000",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "Project"
+        },
+        {
+          "role": "pt-desc-0",
+          "pointIndex": 0,
+          "x": 492.7,
+          "y": 540.6,
+          "w": 359.5,
+          "h": 46.9,
+          "z": 9,
+          "fontSize": 36,
+          "bold": false,
+          "color": "#000000",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "By: Liceria Group"
+        }
+      ],
+      "origSlideIndex": 0
+    },
+    {
+      "slideIndex": 1,
+      "kind": "image",
+      "label": "圖文 · 5圖拼貼",
+      "maxPoints": 1,
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "shapes": [],
+      "images": [
+        {
+          "x": -34.9,
+          "y": -84.3,
+          "w": 1371,
+          "h": 909.9,
+          "rot": 0,
+          "z": 1,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 1001.7,
+          "y": 460,
+          "w": 454.2,
+          "h": 319.8,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv017/media/image3-2.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": -34.9,
+          "y": 404.6,
+          "w": 312,
+          "h": 344.5,
+          "rot": 0,
+          "z": 3,
+          "src": "templates/cv017/media/image7-5.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": -17.6,
+          "y": -42,
+          "w": 277.4,
+          "h": 288,
+          "rot": 0,
+          "z": 5,
+          "src": "templates/cv017/media/image5-4.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 1041.7,
+          "y": -42,
+          "w": 277.4,
+          "h": 288,
+          "rot": 0,
+          "z": 6,
+          "src": "templates/cv017/media/image5-4.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 236.6,
+          "y": 229.6,
+          "w": 828.4,
+          "h": 72.3,
+          "rot": 0,
+          "z": 7,
+          "src": "templates/cv017/media/image10-7.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "pt-title-0",
+          "pointIndex": 0,
+          "x": 412.9,
+          "y": 352.7,
+          "w": 475.7,
+          "h": 259,
+          "z": 4,
+          "fontSize": 47,
+          "bold": false,
+          "color": "#000000",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Aaron Loeb Samira Hadid Ketut Susilo Anna Katrina"
+        },
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 299.7,
+          "y": 143.1,
+          "w": 702.1,
+          "h": 86.5,
+          "z": 8,
+          "fontSize": 64,
+          "bold": false,
+          "color": "#000000",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "Group member"
+        }
+      ],
+      "origSlideIndex": 1
+    },
+    {
+      "slideIndex": 2,
+      "kind": "image",
+      "label": "圖文 · 3圖拼貼",
+      "maxPoints": 0,
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "shapes": [],
+      "images": [
+        {
+          "x": 1081.7,
+          "y": 98.1,
+          "w": 1371,
+          "h": 909.9,
+          "rot": 18.1,
+          "z": 1,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 72,
+          "y": 29.4,
+          "w": 82.6,
+          "h": 1047.3,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv017/media/image4-3.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 5.9,
+          "y": 419.3,
+          "w": 307.7,
+          "h": 319.4,
+          "rot": 270,
+          "z": 3,
+          "src": "templates/cv017/media/image5-4.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 1024.7,
+          "y": -159.9,
+          "w": 454.2,
+          "h": 319.8,
+          "rot": 322,
+          "z": 6,
+          "src": "templates/cv017/media/image3-2.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 201.1,
+          "y": 62,
+          "w": 702.1,
+          "h": 86.5,
+          "z": 4,
+          "fontSize": 64,
+          "bold": false,
+          "color": "#000000",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "Introduction"
+        },
+        {
+          "role": "sub",
+          "pointIndex": null,
+          "x": 201.1,
+          "y": 175.7,
+          "w": 843.5,
+          "h": 403.3,
+          "z": 5,
+          "fontSize": 31,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        }
+      ],
+      "origSlideIndex": 2
+    },
+    {
+      "slideIndex": 3,
+      "kind": "image",
+      "label": "圖文 · 3圖拼貼",
+      "maxPoints": 0,
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "shapes": [],
+      "images": [
+        {
+          "x": -45.5,
+          "y": -47.5,
+          "w": 1371,
+          "h": 909.9,
+          "rot": 0,
+          "z": 1,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 113.1,
+          "y": 222.5,
+          "w": 505.2,
+          "h": 427.2,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv017/media/image12-8.jpeg",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": -227.1,
+          "y": -159.9,
+          "w": 454.2,
+          "h": 319.8,
+          "rot": 214.4,
+          "z": 4,
+          "src": "templates/cv017/media/image3-2.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 532.9,
+          "y": 554.3,
+          "w": 171.2,
+          "h": 155.4,
+          "rot": 0,
+          "z": 5,
+          "src": "templates/cv017/media/image13-9.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 212.6,
+          "y": 72.7,
+          "w": 995.4,
+          "h": 79.3,
+          "z": 3,
+          "fontSize": 67,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "Problem Statement"
+        },
+        {
+          "role": "sub",
+          "pointIndex": null,
+          "x": 674.7,
+          "y": 241.5,
+          "w": 533.3,
+          "h": 390.4,
+          "z": 6,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        }
+      ],
+      "origSlideIndex": 3
+    },
+    {
+      "slideIndex": 4,
+      "kind": "image",
+      "label": "圖文 · 2圖拼貼",
+      "maxPoints": 1,
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "shapes": [],
+      "images": [
+        {
+          "x": -45.5,
+          "y": -604.5,
+          "w": 1371,
+          "h": 909.9,
+          "rot": 0,
+          "z": 1,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 764.5,
+          "y": 376,
+          "w": 561,
+          "h": 395.1,
+          "rot": 0,
+          "z": 4,
+          "src": "templates/cv017/media/image3-2.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 331.6,
+          "y": 105.9,
+          "w": 616.9,
+          "h": 79.3,
+          "z": 2,
+          "fontSize": 67,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "Objectives"
+        },
+        {
+          "role": "pt-desc-0",
+          "pointIndex": 0,
+          "x": 72,
+          "y": 361.6,
+          "w": 606.4,
+          "h": 286.4,
+          "z": 3,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        }
+      ],
+      "origSlideIndex": 4
+    },
+    {
+      "slideIndex": 5,
+      "kind": "image",
+      "label": "圖文 · 主圖",
+      "maxPoints": 1,
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "shapes": [],
+      "images": [
+        {
+          "x": -45.5,
+          "y": -94.9,
+          "w": 1371,
+          "h": 909.9,
+          "rot": 0,
+          "z": 1,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 201.8,
+          "y": 166.6,
+          "w": 865.2,
+          "h": 53.5,
+          "rot": 0,
+          "z": 5,
+          "src": "templates/cv017/media/image8-6.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 1180.7,
+          "y": -55.3,
+          "w": 198.5,
+          "h": 139.8,
+          "rot": 330.7,
+          "z": 6,
+          "src": "templates/cv017/media/image3-2.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": -99.3,
+          "y": 664.4,
+          "w": 198.5,
+          "h": 139.8,
+          "rot": 130.6,
+          "z": 7,
+          "src": "templates/cv017/media/image3-2.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 0,
+          "y": 98.1,
+          "w": 1280,
+          "h": 68.5,
+          "z": 2,
+          "fontSize": 58,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "Research and Background"
+        },
+        {
+          "role": "pt-title-0",
+          "pointIndex": 0,
+          "x": 83.3,
+          "y": 281.8,
+          "w": 1124.7,
+          "h": 156.4,
+          "z": 3,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        },
+        {
+          "role": "pt-desc-0",
+          "pointIndex": 0,
+          "x": 72,
+          "y": 464.2,
+          "w": 1124.7,
+          "h": 156.4,
+          "z": 4,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        }
+      ],
+      "origSlideIndex": 5
+    },
+    {
+      "slideIndex": 6,
+      "kind": "image",
+      "label": "圖文 · 4圖拼貼",
+      "maxPoints": 3,
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "shapes": [],
+      "images": [
+        {
+          "x": -1271.4,
+          "y": -43.6,
+          "w": 1371,
+          "h": 909.9,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 1180.1,
+          "y": -94.9,
+          "w": 1371,
+          "h": 909.9,
+          "rot": 0,
+          "z": 3,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": -9.9,
+          "y": 493.9,
+          "w": 245.6,
+          "h": 255,
+          "rot": 270,
+          "z": 5,
+          "src": "templates/cv017/media/image5-4.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": 0
+        },
+        {
+          "x": 1044.3,
+          "y": -15.3,
+          "w": 245.6,
+          "h": 255,
+          "rot": 90,
+          "z": 6,
+          "src": "templates/cv017/media/image5-4.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": 2
+        },
+        {
+          "x": 1151.8,
+          "y": 570.1,
+          "w": 285.7,
+          "h": 201.2,
+          "rot": 45,
+          "z": 9,
+          "src": "templates/cv017/media/image3-2.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": -142.8,
+          "y": -83.1,
+          "w": 285.7,
+          "h": 201.2,
+          "rot": 228.6,
+          "z": 10,
+          "src": "templates/cv017/media/image3-2.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 240.3,
+          "y": 112.9,
+          "w": 799.3,
+          "h": 79.3,
+          "z": 1,
+          "fontSize": 67,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "Project Scope"
+        },
+        {
+          "role": "pt-desc-0",
+          "pointIndex": 0,
+          "x": 146.9,
+          "y": 242.1,
+          "w": 279.1,
+          "h": 416.4,
+          "z": 4,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        },
+        {
+          "role": "pt-desc-1",
+          "pointIndex": 1,
+          "x": 483.9,
+          "y": 242.1,
+          "w": 279.1,
+          "h": 416.4,
+          "z": 7,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        },
+        {
+          "role": "pt-desc-2",
+          "pointIndex": 2,
+          "x": 826.7,
+          "y": 242.1,
+          "w": 279.1,
+          "h": 416.4,
+          "z": 8,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        }
+      ],
+      "origSlideIndex": 6
+    },
+    {
+      "slideIndex": 7,
+      "kind": "image",
+      "label": "圖文 · 3圖拼貼",
+      "maxPoints": 1,
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "shapes": [],
+      "images": [
+        {
+          "x": 594.5,
+          "y": -63.2,
+          "w": 1371,
+          "h": 909.9,
+          "rot": 0,
+          "z": 1,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 41.8,
+          "y": 234.5,
+          "w": 495.7,
+          "h": 357.5,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv017/media/image14-10.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 422.5,
+          "y": 521,
+          "w": 288.3,
+          "h": 202.9,
+          "rot": 6.8,
+          "z": 3,
+          "src": "templates/cv017/media/image3-2.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 180.4,
+          "y": 285.7,
+          "w": 231.1,
+          "h": 255.1,
+          "rot": 0,
+          "z": 7,
+          "src": "templates/cv017/media/image7-5.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 240.3,
+          "y": 72.7,
+          "w": 799.3,
+          "h": 79.3,
+          "z": 4,
+          "fontSize": 67,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "Methodology"
+        },
+        {
+          "role": "sub",
+          "pointIndex": null,
+          "x": 748.6,
+          "y": 178.9,
+          "w": 459.4,
+          "h": 234.4,
+          "z": 5,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        },
+        {
+          "role": "pt-desc-0",
+          "pointIndex": 0,
+          "x": 748.6,
+          "y": 448,
+          "w": 459.4,
+          "h": 234.4,
+          "z": 6,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        }
+      ],
+      "origSlideIndex": 7
+    },
+    {
+      "slideIndex": 8,
+      "kind": "image",
+      "label": "圖文 · 3圖拼貼",
+      "maxPoints": 2,
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "shapes": [],
+      "images": [
+        {
+          "x": -45.5,
+          "y": 152,
+          "w": 1371,
+          "h": 909.9,
+          "rot": 0,
+          "z": 1,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 86.4,
+          "y": 30,
+          "w": 63.3,
+          "h": 844.1,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv017/media/image4-3.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": -39.2,
+          "y": 418.9,
+          "w": 334.1,
+          "h": 346.8,
+          "rot": 270,
+          "z": 8,
+          "src": "templates/cv017/media/image5-4.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 1019.1,
+          "y": -0.6,
+          "w": 295.1,
+          "h": 207.7,
+          "rot": 6.8,
+          "z": 9,
+          "src": "templates/cv017/media/image3-2.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 240.3,
+          "y": 72.7,
+          "w": 799.3,
+          "h": 79.3,
+          "z": 3,
+          "fontSize": 67,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "Timeline"
+        },
+        {
+          "role": "pt-desc-0",
+          "pointIndex": 0,
+          "x": 257.1,
+          "y": 294.8,
+          "w": 750.8,
+          "h": 130.4,
+          "z": 4,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        },
+        {
+          "role": "pt-num-0",
+          "pointIndex": 0,
+          "x": 562.2,
+          "y": 215.4,
+          "w": 140.6,
+          "h": 79.3,
+          "z": 5,
+          "fontSize": 67,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "1"
+        },
+        {
+          "role": "pt-num-1",
+          "pointIndex": 1,
+          "x": 562.2,
+          "y": 438.2,
+          "w": 140.6,
+          "h": 79.3,
+          "z": 6,
+          "fontSize": 67,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "2"
+        },
+        {
+          "role": "pt-desc-1",
+          "pointIndex": 1,
+          "x": 264.6,
+          "y": 517.6,
+          "w": 750.8,
+          "h": 130.4,
+          "z": 7,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        }
+      ],
+      "origSlideIndex": 8
+    },
+    {
+      "slideIndex": 9,
+      "kind": "image",
+      "label": "圖文 · 2圖拼貼",
+      "maxPoints": 1,
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "shapes": [],
+      "images": [
+        {
+          "x": -58.7,
+          "y": -704.2,
+          "w": 1371,
+          "h": 909.9,
+          "rot": 0,
+          "z": 1,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 711.4,
+          "y": 190.5,
+          "w": 541.8,
+          "h": 502.7,
+          "rot": 0,
+          "z": 3,
+          "src": "templates/cv017/media/image15-11.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 72,
+          "y": 72.7,
+          "w": 1109.6,
+          "h": 79.3,
+          "z": 2,
+          "fontSize": 67,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "Results and Findings"
+        },
+        {
+          "role": "sub",
+          "pointIndex": null,
+          "x": 131.5,
+          "y": 253,
+          "w": 508.5,
+          "h": 182.4,
+          "z": 4,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        },
+        {
+          "role": "pt-desc-0",
+          "pointIndex": 0,
+          "x": 131.5,
+          "y": 465.6,
+          "w": 508.5,
+          "h": 182.4,
+          "z": 5,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        }
+      ],
+      "origSlideIndex": 9
+    },
+    {
+      "slideIndex": 10,
+      "kind": "image",
+      "label": "圖文 · 3圖拼貼",
+      "maxPoints": 0,
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "shapes": [],
+      "images": [
+        {
+          "x": -685.5,
+          "y": -59.8,
+          "w": 1371,
+          "h": 909.9,
+          "rot": 0,
+          "z": 1,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 18.8,
+          "y": 159.9,
+          "w": 638.3,
+          "h": 533.8,
+          "rot": 0,
+          "z": 4,
+          "src": "templates/cv017/media/image16-12.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": -147.5,
+          "y": -75.1,
+          "w": 295.1,
+          "h": 207.7,
+          "rot": 223.4,
+          "z": 5,
+          "src": "templates/cv017/media/image3-2.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 240.3,
+          "y": 72.7,
+          "w": 799.3,
+          "h": 79.3,
+          "z": 2,
+          "fontSize": 67,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "Analysis"
+        },
+        {
+          "role": "sub",
+          "pointIndex": null,
+          "x": 742,
+          "y": 205.6,
+          "w": 423,
+          "h": 442.4,
+          "z": 3,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        }
+      ],
+      "origSlideIndex": 10
+    },
+    {
+      "slideIndex": 11,
+      "kind": "image",
+      "label": "圖文 · 2圖拼貼",
+      "maxPoints": 2,
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "shapes": [],
+      "images": [
+        {
+          "x": 72,
+          "y": 193.8,
+          "w": 1109,
+          "h": 736,
+          "rot": 0,
+          "z": 1,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 1039.7,
+          "y": 72,
+          "w": 181.4,
+          "h": 182.8,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv017/media/image17-13.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": -155.3,
+          "y": 651,
+          "w": 357.6,
+          "h": 251.7,
+          "rot": 114.8,
+          "z": 6,
+          "src": "templates/cv017/media/image3-2.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 240.3,
+          "y": 72.7,
+          "w": 799.3,
+          "h": 79.3,
+          "z": 3,
+          "fontSize": 67,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "Conclusion"
+        },
+        {
+          "role": "pt-desc-0",
+          "pointIndex": 0,
+          "x": 152.8,
+          "y": 294.8,
+          "w": 947.5,
+          "h": 130.4,
+          "z": 4,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        },
+        {
+          "role": "pt-desc-1",
+          "pointIndex": 1,
+          "x": 152.8,
+          "y": 496.5,
+          "w": 947.5,
+          "h": 130.4,
+          "z": 5,
+          "fontSize": 22,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Shippori Antique",
+          "sampleText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non elit mauris. Cras euismod, metus ac finibus finibus, felis dui suscipit purus, a maximus leo ligula at dolor. Morbi et malesuada purus. Phasellus a lacus sit amet urna tempor sollicitudin. Cr"
+        }
+      ],
+      "origSlideIndex": 11
+    },
+    {
+      "slideIndex": 12,
+      "kind": "image",
+      "label": "圖文 · 4圖拼貼",
+      "maxPoints": 0,
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "shapes": [
+        {
+          "x": 201.6,
+          "y": 301,
+          "w": 234.8,
+          "h": 303.5,
+          "rot": 0,
+          "opacity": 1,
+          "z": 8,
+          "geom": "svgPath",
+          "rx": 0,
+          "svgPath": "M79 0L694.9 0C738.5 0 773.9 35.4 773.9 79L773.9 921C773.9 964.6 738.5 1000 694.9 1000L79 1000C35.4 1000 0 964.6 0 921L0 79C0 35.4 35.4 0 79 0Z",
+          "vbW": 773.9,
+          "vbH": 1000,
+          "fill": "",
+          "fillGradient": "",
+          "stroke": "#000000",
+          "strokeWidth": 0.5,
+          "pointIndex": null
+        },
+        {
+          "x": 522.6,
+          "y": 301,
+          "w": 234.8,
+          "h": 303.5,
+          "rot": 0,
+          "opacity": 1,
+          "z": 10,
+          "geom": "svgPath",
+          "rx": 0,
+          "svgPath": "M79 0L694.9 0C738.5 0 773.9 35.4 773.9 79L773.9 921C773.9 964.6 738.5 1000 694.9 1000L79 1000C35.4 1000 0 964.6 0 921L0 79C0 35.4 35.4 0 79 0Z",
+          "vbW": 773.9,
+          "vbH": 1000,
+          "fill": "",
+          "fillGradient": "",
+          "stroke": "#000000",
+          "strokeWidth": 0.5,
+          "pointIndex": null
+        },
+        {
+          "x": 843.6,
+          "y": 301,
+          "w": 234.8,
+          "h": 303.5,
+          "rot": 0,
+          "opacity": 1,
+          "z": 12,
+          "geom": "svgPath",
+          "rx": 0,
+          "svgPath": "M79 0L694.9 0C738.5 0 773.9 35.4 773.9 79L773.9 921C773.9 964.6 738.5 1000 694.9 1000L79 1000C35.4 1000 0 964.6 0 921L0 79C0 35.4 35.4 0 79 0Z",
+          "vbW": 773.9,
+          "vbH": 1000,
+          "fill": "",
+          "fillGradient": "",
+          "stroke": "#000000",
+          "strokeWidth": 0.5,
+          "pointIndex": null
+        }
+      ],
+      "images": [
+        {
+          "x": -64.3,
+          "y": -139.6,
+          "w": 1408.5,
+          "h": 934.7,
+          "rot": 0,
+          "z": 1,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 1144.7,
+          "y": 112,
+          "w": 63.3,
+          "h": 844.1,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv017/media/image4-3.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 72,
+          "y": 112,
+          "w": 63.3,
+          "h": 844.1,
+          "rot": 0,
+          "z": 3,
+          "src": "templates/cv017/media/image4-3.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 163.9,
+          "y": 228.9,
+          "w": 310.2,
+          "h": 419.1,
+          "rot": 0,
+          "z": 4,
+          "src": "templates/cv017/media/image18-14.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 484.9,
+          "y": 228.9,
+          "w": 310.2,
+          "h": 419.1,
+          "rot": 0,
+          "z": 5,
+          "src": "templates/cv017/media/image18-14.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 805.9,
+          "y": 228.9,
+          "w": 310.2,
+          "h": 419.1,
+          "rot": 0,
+          "z": 6,
+          "src": "templates/cv017/media/image18-14.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 201.6,
+          "y": 301,
+          "w": 234.8,
+          "h": 303.5,
+          "rot": 0,
+          "z": 7,
+          "src": "templates/cv017/media/image19-15.jpeg",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 522.6,
+          "y": 301,
+          "w": 234.8,
+          "h": 303.5,
+          "rot": 0,
+          "z": 9,
+          "src": "templates/cv017/media/image20-16.jpeg",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 843.6,
+          "y": 301,
+          "w": 234.8,
+          "h": 303.5,
+          "rot": 0,
+          "z": 11,
+          "src": "templates/cv017/media/image21-17.jpeg",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 240.3,
+          "y": 72.7,
+          "w": 799.3,
+          "h": 79.3,
+          "z": 13,
+          "fontSize": 67,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "Documentation"
+        }
+      ],
+      "origSlideIndex": 12
+    },
+    {
+      "slideIndex": 13,
+      "kind": "image",
+      "label": "圖文 · 2圖拼貼",
+      "maxPoints": 0,
+      "background": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "shapes": [],
+      "images": [
+        {
+          "x": -56.5,
+          "y": -104.4,
+          "w": 1399,
+          "h": 928.4,
+          "rot": 0,
+          "z": 1,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 209.3,
+          "y": 72.3,
+          "w": 867.5,
+          "h": 575.7,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv017/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 231.8,
+          "y": 560.8,
+          "w": 828.4,
+          "h": 72.3,
+          "rot": 180,
+          "z": 4,
+          "src": "templates/cv017/media/image10-7.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 284.9,
+          "y": 205.5,
+          "w": 722.2,
+          "h": 295.2,
+          "z": 5,
+          "fontSize": 92,
+          "bold": false,
+          "color": "#221F1B",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Meteoritika",
+          "sampleText": "Q&A SESSION"
+        }
+      ],
+      "origSlideIndex": 13
+    }
+  ]
+}

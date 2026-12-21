@@ -1,0 +1,965 @@
+{
+  "id": "cv050",
+  "name": "Senate U.S. Government Presentation",
+  "category": "編輯",
+  "source": "Canva (免費範本)",
+  "cover": "templates/cv050/preview.jpg",
+  "theme": {
+    "bg": "#B1D4E0",
+    "surface": "#F8FAFC",
+    "text": "#172636",
+    "muted": "#4B5563",
+    "primary": "#EFEBE2",
+    "accent": "#6C9FC2",
+    "border": "rgba(17,24,39,0.14)",
+    "majorFont": "Bobby Jones",
+    "minorFont": "Jua",
+    "dark": false,
+    "palette": [
+      "#B1D4E0",
+      "#F8FAFC",
+      "#172636",
+      "#EFEBE2",
+      "#6C9FC2",
+      "#CA4948"
+    ]
+  },
+  "slides": [
+    {
+      "slideIndex": 0,
+      "kind": "cover",
+      "label": "封面 · 圖文主視覺",
+      "maxPoints": 1,
+      "background": {
+        "type": "solid",
+        "color": "#B1D4E0"
+      },
+      "shapes": [
+        {
+          "x": 0,
+          "y": 252,
+          "w": 1280,
+          "h": 216,
+          "rot": 0,
+          "opacity": 1,
+          "z": 1,
+          "geom": "svgPath",
+          "rx": 0,
+          "svgPath": "M0 0L1000 0L1000 168.8L0 168.8Z",
+          "vbW": 1000,
+          "vbH": 168.8,
+          "fill": "#EFEBE2",
+          "fillGradient": "",
+          "stroke": "",
+          "strokeWidth": 0,
+          "pointIndex": null
+        }
+      ],
+      "images": [
+        {
+          "x": 368.5,
+          "y": 20.7,
+          "w": 542.9,
+          "h": 678.7,
+          "rot": 270,
+          "z": 2,
+          "src": "templates/cv050/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 24.1,
+          "y": 49.4,
+          "w": 233.2,
+          "h": 233.2,
+          "rot": 346.4,
+          "z": 3,
+          "src": "templates/cv050/media/image3-2.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 1002.7,
+          "y": 442.9,
+          "w": 260,
+          "h": 260,
+          "rot": 0,
+          "z": 4,
+          "src": "templates/cv050/media/image5-3.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "pt-title-0",
+          "pointIndex": 0,
+          "x": 419.8,
+          "y": 195.1,
+          "w": 440.5,
+          "h": 117.5,
+          "z": 5,
+          "fontSize": 86,
+          "bold": false,
+          "color": "#EFEBE2",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Bobby Jones",
+          "sampleText": "what is the"
+        },
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 376,
+          "y": 309.6,
+          "w": 528.1,
+          "h": 221.5,
+          "z": 6,
+          "fontSize": 92,
+          "bold": false,
+          "color": "#EFEBE2",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Bobby Jones",
+          "sampleText": "senate?"
+        }
+      ],
+      "origSlideIndex": 0
+    },
+    {
+      "slideIndex": 1,
+      "kind": "cover",
+      "label": "封面 · 圖文主視覺",
+      "maxPoints": 0,
+      "background": {
+        "type": "solid",
+        "color": "#CA4948"
+      },
+      "shapes": [
+        {
+          "x": 0,
+          "y": 252,
+          "w": 1280,
+          "h": 216,
+          "rot": 0,
+          "opacity": 1,
+          "z": 1,
+          "geom": "svgPath",
+          "rx": 0,
+          "svgPath": "M0 0L1000 0L1000 168.8L0 168.8Z",
+          "vbW": 1000,
+          "vbH": 168.8,
+          "fill": "#B1D4E0",
+          "fillGradient": "",
+          "stroke": "",
+          "strokeWidth": 0,
+          "pointIndex": null
+        }
+      ],
+      "images": [
+        {
+          "x": 180.9,
+          "y": 72,
+          "w": 918.1,
+          "h": 576,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv050/media/image7-4.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 332.2,
+          "y": 110.9,
+          "w": 615.7,
+          "h": 132.2,
+          "z": 3,
+          "fontSize": 92,
+          "bold": false,
+          "color": "#172636",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Bobby Jones",
+          "sampleText": "introduction"
+        },
+        {
+          "role": "sub",
+          "pointIndex": null,
+          "x": 271.2,
+          "y": 285.8,
+          "w": 737.6,
+          "h": 278.8,
+          "z": 4,
+          "fontSize": 39,
+          "bold": false,
+          "color": "#172636",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Jua",
+          "sampleText": "Today we are going to learn about the Senate. The Senate is one of the chambers of Congress, and one of the parts of the Legislative Branch of the United States government."
+        }
+      ],
+      "origSlideIndex": 1
+    },
+    {
+      "slideIndex": 2,
+      "kind": "image",
+      "label": "圖文 · 2圖拼貼",
+      "maxPoints": 0,
+      "background": {
+        "type": "solid",
+        "color": "#B1D4E0"
+      },
+      "shapes": [
+        {
+          "x": 0,
+          "y": 252,
+          "w": 1280,
+          "h": 216,
+          "rot": 0,
+          "opacity": 1,
+          "z": 1,
+          "geom": "svgPath",
+          "rx": 0,
+          "svgPath": "M0 0L1000 0L1000 168.8L0 168.8Z",
+          "vbW": 1000,
+          "vbH": 168.8,
+          "fill": "#6C9FC2",
+          "fillGradient": "",
+          "stroke": "",
+          "strokeWidth": 0,
+          "pointIndex": null
+        }
+      ],
+      "images": [
+        {
+          "x": -246.2,
+          "y": -19.6,
+          "w": 1210.2,
+          "h": 759.2,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv050/media/image7-4.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 852,
+          "y": 367,
+          "w": 324.6,
+          "h": 288,
+          "rot": 345.2,
+          "z": 4,
+          "src": "templates/cv050/media/image9-5.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "sub",
+          "pointIndex": null,
+          "x": 90.7,
+          "y": 265.2,
+          "w": 704.2,
+          "h": 284,
+          "z": 3,
+          "fontSize": 50,
+          "bold": false,
+          "color": "#172636",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Jua",
+          "sampleText": "There are 100 senators in the Senate. Each state has 2 senators, regardless of the state’s population."
+        },
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 134.9,
+          "y": 64.2,
+          "w": 615.7,
+          "h": 132.2,
+          "z": 5,
+          "fontSize": 92,
+          "bold": false,
+          "color": "#172636",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Bobby Jones",
+          "sampleText": "senators"
+        }
+      ],
+      "origSlideIndex": 2
+    },
+    {
+      "slideIndex": 3,
+      "kind": "image",
+      "label": "圖文 · 主圖",
+      "maxPoints": 1,
+      "background": {
+        "type": "solid",
+        "color": "#CA4948"
+      },
+      "shapes": [
+        {
+          "x": 0,
+          "y": 252,
+          "w": 1280,
+          "h": 216,
+          "rot": 0,
+          "opacity": 1,
+          "z": 1,
+          "geom": "svgPath",
+          "rx": 0,
+          "svgPath": "M0 0L1000 0L1000 168.8L0 168.8Z",
+          "vbW": 1000,
+          "vbH": 168.8,
+          "fill": "#B1D4E0",
+          "fillGradient": "",
+          "stroke": "",
+          "strokeWidth": 0,
+          "pointIndex": null
+        }
+      ],
+      "images": [
+        {
+          "x": 180.9,
+          "y": 72,
+          "w": 918.1,
+          "h": 576,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv050/media/image7-4.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 42.2,
+          "y": 58,
+          "w": 227.4,
+          "h": 206.7,
+          "rot": 344.8,
+          "z": 3,
+          "src": "templates/cv050/media/image11-6.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 332.2,
+          "y": 110.9,
+          "w": 615.7,
+          "h": 132.2,
+          "z": 4,
+          "fontSize": 92,
+          "bold": false,
+          "color": "#172636",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Bobby Jones",
+          "sampleText": "Senators"
+        },
+        {
+          "role": "sub",
+          "pointIndex": null,
+          "x": 256.5,
+          "y": 294.5,
+          "w": 766.9,
+          "h": 53,
+          "z": 5,
+          "fontSize": 35,
+          "bold": false,
+          "color": "#172636",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Jua",
+          "sampleText": "There are three requirements to be a senator:"
+        },
+        {
+          "role": "pt-desc-0",
+          "pointIndex": 0,
+          "x": 265.9,
+          "y": 398.8,
+          "w": 766.9,
+          "h": 145.2,
+          "z": 6,
+          "fontSize": 34,
+          "bold": false,
+          "color": "#172636",
+          "align": "left",
+          "vAnchor": "top",
+          "fontFamily": "Jua",
+          "sampleText": "Must be at least 30 years old Must be a U.S. citizen for at least 9 years Must be a resident of the state they represent"
+        }
+      ],
+      "origSlideIndex": 3
+    },
+    {
+      "slideIndex": 4,
+      "kind": "image",
+      "label": "圖文 · 2圖拼貼",
+      "maxPoints": 0,
+      "background": {
+        "type": "solid",
+        "color": "#B1D4E0"
+      },
+      "shapes": [
+        {
+          "x": 0,
+          "y": 252,
+          "w": 1280,
+          "h": 216,
+          "rot": 0,
+          "opacity": 1,
+          "z": 1,
+          "geom": "svgPath",
+          "rx": 0,
+          "svgPath": "M0 0L1000 0L1000 168.8L0 168.8Z",
+          "vbW": 1000,
+          "vbH": 168.8,
+          "fill": "#EFEBE2",
+          "fillGradient": "",
+          "stroke": "",
+          "strokeWidth": 0,
+          "pointIndex": null
+        }
+      ],
+      "images": [
+        {
+          "x": 502.1,
+          "y": 0,
+          "w": 576,
+          "h": 720,
+          "rot": 270,
+          "z": 2,
+          "src": "templates/cv050/media/image13-7.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 72,
+          "y": 216,
+          "w": 288,
+          "h": 288,
+          "rot": 0,
+          "z": 3,
+          "src": "templates/cv050/media/image15-8.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 499.1,
+          "y": 143.5,
+          "w": 581.7,
+          "h": 130.9,
+          "z": 4,
+          "fontSize": 92,
+          "bold": false,
+          "color": "#EFEBE2",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Bobby Jones",
+          "sampleText": "SENATE TermS"
+        },
+        {
+          "role": "sub",
+          "pointIndex": null,
+          "x": 499.4,
+          "y": 316,
+          "w": 581.4,
+          "h": 229.3,
+          "z": 5,
+          "fontSize": 40,
+          "bold": false,
+          "color": "#EFEBE2",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Jua",
+          "sampleText": "Each senator serves for 6 years, but there is no limit to the number of terms they can be elected for."
+        }
+      ],
+      "origSlideIndex": 4
+    },
+    {
+      "slideIndex": 5,
+      "kind": "image",
+      "label": "圖文 · 2圖拼貼",
+      "maxPoints": 0,
+      "background": {
+        "type": "solid",
+        "color": "#CA4948"
+      },
+      "shapes": [
+        {
+          "x": 0,
+          "y": 252,
+          "w": 1280,
+          "h": 216,
+          "rot": 0,
+          "opacity": 1,
+          "z": 1,
+          "geom": "svgPath",
+          "rx": 0,
+          "svgPath": "M0 0L1000 0L1000 168.8L0 168.8Z",
+          "vbW": 1000,
+          "vbH": 168.8,
+          "fill": "#B1D4E0",
+          "fillGradient": "",
+          "stroke": "",
+          "strokeWidth": 0,
+          "pointIndex": null
+        }
+      ],
+      "images": [
+        {
+          "x": -246.2,
+          "y": -19.6,
+          "w": 1210.2,
+          "h": 759.2,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv050/media/image7-4.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 818.5,
+          "y": 371.2,
+          "w": 275.2,
+          "h": 275.2,
+          "rot": 350.1,
+          "z": 3,
+          "src": "templates/cv050/media/image17-9.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "sub",
+          "pointIndex": null,
+          "x": 92.7,
+          "y": 301.2,
+          "w": 704.2,
+          "h": 270.5,
+          "z": 4,
+          "fontSize": 47,
+          "bold": false,
+          "color": "#172636",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Jua",
+          "sampleText": "The Senate meets in the Senate Chamber in the north wing of the U.S. Capitol Building. Their desks are arranged in a semicircle."
+        },
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 90.3,
+          "y": 111.6,
+          "w": 709.1,
+          "h": 132.2,
+          "z": 5,
+          "fontSize": 92,
+          "bold": false,
+          "color": "#172636",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Bobby Jones",
+          "sampleText": "senate chamber"
+        }
+      ],
+      "origSlideIndex": 5
+    },
+    {
+      "slideIndex": 6,
+      "kind": "image",
+      "label": "圖文 · 2圖拼貼",
+      "maxPoints": 0,
+      "background": {
+        "type": "solid",
+        "color": "#B1D4E0"
+      },
+      "shapes": [
+        {
+          "x": 0,
+          "y": 252,
+          "w": 1280,
+          "h": 216,
+          "rot": 0,
+          "opacity": 1,
+          "z": 1,
+          "geom": "svgPath",
+          "rx": 0,
+          "svgPath": "M0 0L1000 0L1000 168.8L0 168.8Z",
+          "vbW": 1000,
+          "vbH": 168.8,
+          "fill": "#EFEBE2",
+          "fillGradient": "",
+          "stroke": "",
+          "strokeWidth": 0,
+          "pointIndex": null
+        }
+      ],
+      "images": [
+        {
+          "x": 185.8,
+          "y": 0,
+          "w": 576,
+          "h": 720,
+          "rot": 270,
+          "z": 2,
+          "src": "templates/cv050/media/image1-1.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 904.4,
+          "y": 216,
+          "w": 288,
+          "h": 288,
+          "rot": 0,
+          "z": 3,
+          "src": "templates/cv050/media/image19-10.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 209.6,
+          "y": 142.9,
+          "w": 528.3,
+          "h": 148.9,
+          "z": 4,
+          "fontSize": 92,
+          "bold": false,
+          "color": "#EFEBE2",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Bobby Jones",
+          "sampleText": "Fun Fact"
+        },
+        {
+          "role": "sub",
+          "pointIndex": null,
+          "x": 200.5,
+          "y": 326,
+          "w": 546.6,
+          "h": 209,
+          "z": 5,
+          "fontSize": 48,
+          "bold": false,
+          "color": "#EFEBE2",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Jua",
+          "sampleText": "The Senate is sometimes called the “upper” house of Congress."
+        }
+      ],
+      "origSlideIndex": 6
+    },
+    {
+      "slideIndex": 7,
+      "kind": "image",
+      "label": "圖文 · 主圖",
+      "maxPoints": 0,
+      "background": {
+        "type": "solid",
+        "color": "#CA4948"
+      },
+      "shapes": [
+        {
+          "x": 0,
+          "y": 252,
+          "w": 1280,
+          "h": 216,
+          "rot": 0,
+          "opacity": 1,
+          "z": 1,
+          "geom": "svgPath",
+          "rx": 0,
+          "svgPath": "M0 0L1000 0L1000 168.8L0 168.8Z",
+          "vbW": 1000,
+          "vbH": 168.8,
+          "fill": "#B1D4E0",
+          "fillGradient": "",
+          "stroke": "",
+          "strokeWidth": 0,
+          "pointIndex": null
+        }
+      ],
+      "images": [
+        {
+          "x": 180.9,
+          "y": 72,
+          "w": 918.1,
+          "h": 576,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv050/media/image7-4.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 974.6,
+          "y": 32.7,
+          "w": 213.8,
+          "h": 186.6,
+          "rot": 338.5,
+          "z": 3,
+          "src": "templates/cv050/media/image21-11.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 332.2,
+          "y": 110.9,
+          "w": 615.7,
+          "h": 132.2,
+          "z": 4,
+          "fontSize": 92,
+          "bold": false,
+          "color": "#172636",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Bobby Jones",
+          "sampleText": "Vice President"
+        },
+        {
+          "role": "sub",
+          "pointIndex": null,
+          "x": 256.5,
+          "y": 307.1,
+          "w": 766.9,
+          "h": 253.7,
+          "z": 5,
+          "fontSize": 45,
+          "bold": false,
+          "color": "#172636",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Jua",
+          "sampleText": "The Vice President of the United States of America also serves as the President of the Senate. They only vote to a break a tie in the Senate."
+        }
+      ],
+      "origSlideIndex": 7
+    },
+    {
+      "slideIndex": 8,
+      "kind": "image",
+      "label": "圖文 · 左側主圖",
+      "maxPoints": 0,
+      "background": {
+        "type": "solid",
+        "color": "#B1D4E0"
+      },
+      "shapes": [
+        {
+          "x": 0,
+          "y": 252,
+          "w": 1280,
+          "h": 216,
+          "rot": 0,
+          "opacity": 1,
+          "z": 1,
+          "geom": "svgPath",
+          "rx": 0,
+          "svgPath": "M0 0L1000 0L1000 168.8L0 168.8Z",
+          "vbW": 1000,
+          "vbH": 168.8,
+          "fill": "#6C9FC2",
+          "fillGradient": "",
+          "stroke": "",
+          "strokeWidth": 0,
+          "pointIndex": null
+        }
+      ],
+      "images": [
+        {
+          "x": -246.2,
+          "y": -19.6,
+          "w": 1210.2,
+          "h": 759.2,
+          "rot": 0,
+          "z": 2,
+          "src": "templates/cv050/media/image7-4.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 885,
+          "y": 175.4,
+          "w": 222.6,
+          "h": 180.9,
+          "rot": 347.6,
+          "z": 4,
+          "src": "templates/cv050/media/image23-12.png",
+          "role": "decoImg",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "sub",
+          "pointIndex": null,
+          "x": 78.5,
+          "y": 261.9,
+          "w": 773.6,
+          "h": 285.3,
+          "z": 3,
+          "fontSize": 40,
+          "bold": false,
+          "color": "#172636",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Jua",
+          "sampleText": "The main job of the Senate is to vote on new laws. The House of Representatives also votes on new laws. They can also approve appointments made by the President, such as Supreme Court Justices."
+        },
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 90.7,
+          "y": 64.2,
+          "w": 749.2,
+          "h": 132.2,
+          "z": 5,
+          "fontSize": 92,
+          "bold": false,
+          "color": "#172636",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Bobby Jones",
+          "sampleText": "Job of the senate"
+        }
+      ],
+      "origSlideIndex": 8
+    },
+    {
+      "slideIndex": 9,
+      "kind": "image",
+      "label": "圖文 · 2圖拼貼",
+      "maxPoints": 0,
+      "background": {
+        "type": "solid",
+        "color": "#CA4948"
+      },
+      "shapes": [
+        {
+          "x": 0,
+          "y": 252,
+          "w": 1280,
+          "h": 216,
+          "rot": 0,
+          "opacity": 1,
+          "z": 1,
+          "geom": "svgPath",
+          "rx": 0,
+          "svgPath": "M0 0L1000 0L1000 168.8L0 168.8Z",
+          "vbW": 1000,
+          "vbH": 168.8,
+          "fill": "#EFEBE2",
+          "fillGradient": "",
+          "stroke": "",
+          "strokeWidth": 0,
+          "pointIndex": null
+        }
+      ],
+      "images": [
+        {
+          "x": 185.8,
+          "y": 0,
+          "w": 576,
+          "h": 720,
+          "rot": 270,
+          "z": 2,
+          "src": "templates/cv050/media/image25-13.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        },
+        {
+          "x": 904.4,
+          "y": 216,
+          "w": 288,
+          "h": 288,
+          "rot": 0,
+          "z": 3,
+          "src": "templates/cv050/media/image19-10.png",
+          "role": "contentPhoto",
+          "borderRadius": 0,
+          "pointIndex": null
+        }
+      ],
+      "slots": [
+        {
+          "role": "title",
+          "pointIndex": null,
+          "x": 209.6,
+          "y": 142.9,
+          "w": 528.3,
+          "h": 148.9,
+          "z": 4,
+          "fontSize": 92,
+          "bold": false,
+          "color": "#EFEBE2",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Bobby Jones",
+          "sampleText": "Fun Fact"
+        },
+        {
+          "role": "sub",
+          "pointIndex": null,
+          "x": 200.5,
+          "y": 326,
+          "w": 546.6,
+          "h": 209,
+          "z": 5,
+          "fontSize": 48,
+          "bold": false,
+          "color": "#EFEBE2",
+          "align": "center",
+          "vAnchor": "top",
+          "fontFamily": "Jua",
+          "sampleText": "The name Senate comes from the Senate of the Ancient Roman Republic."
+        }
+      ],
+      "origSlideIndex": 9
+    }
+  ]
+}

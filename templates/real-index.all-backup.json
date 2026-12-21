@@ -1,0 +1,9342 @@
+[
+  {
+    "id": "sc00213",
+    "name": "Corporate about me",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00213/preview.jpg",
+    "palette": [
+      "#FFD2CC",
+      "#F8FAFC",
+      "#2F465B",
+      "#E47464",
+      "#7C9FBE",
+      "#FFD966"
+    ],
+    "theme": {
+      "bg": "#FFD2CC",
+      "surface": "#F8FAFC",
+      "text": "#2F465B",
+      "muted": "#4B5563",
+      "primary": "#2F465B",
+      "accent": "#E47464",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Merriweather Sans",
+      "minorFont": "Merriweather Sans Light",
+      "dark": false,
+      "palette": [
+        "#FFD2CC",
+        "#F8FAFC",
+        "#2F465B",
+        "#E47464",
+        "#7C9FBE",
+        "#FFD966"
+      ]
+    },
+    "slideCount": 14,
+    "kinds": {
+      "cover": 1,
+      "image": 9,
+      "cards": 1,
+      "section": 1,
+      "list": 1,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "sc00217",
+    "name": "Career summary about me",
+    "category": "深色",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00217/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#111827",
+      "#3F6462",
+      "#97B8B5",
+      "#FFD966"
+    ],
+    "theme": {
+      "bg": "#122120",
+      "surface": "#F8FAFC",
+      "text": "#F8FAFC",
+      "muted": "#4B5563",
+      "primary": "#3F6462",
+      "accent": "#97B8B5",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "DM Sans",
+      "minorFont": "DM Sans",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#111827",
+        "#3F6462",
+        "#97B8B5",
+        "#FFD966"
+      ]
+    },
+    "slideCount": 14,
+    "kinds": {
+      "cover": 1,
+      "image": 7,
+      "cards": 2,
+      "section": 3,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "sc00221",
+    "name": "Modern resume",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00221/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#E4793C",
+      "#C85103",
+      "#E4A63C"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#E4793C",
+      "accent": "#C85103",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Poppins Medium",
+      "minorFont": "Poppins Medium",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#E4793C",
+        "#C85103",
+        "#E4A63C"
+      ]
+    },
+    "slideCount": 12,
+    "kinds": {
+      "cover": 1,
+      "list": 4,
+      "image": 3,
+      "cards": 2,
+      "section": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "list",
+        "maxPoints": 5,
+        "label": "清單 · 5項條列"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      }
+    ]
+  },
+  {
+    "id": "sc00223",
+    "name": "Doodle Resume",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00223/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#191919",
+      "#FFCC47",
+      "#F86645",
+      "#9061B8"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#191919",
+      "muted": "#4B5563",
+      "primary": "#FFCC47",
+      "accent": "#F86645",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Fredoka One",
+      "minorFont": "Nunito",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#191919",
+        "#FFCC47",
+        "#F86645",
+        "#9061B8"
+      ]
+    },
+    "slideCount": 16,
+    "kinds": {
+      "cover": 1,
+      "list": 3,
+      "image": 5,
+      "cards": 4,
+      "section": 2,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      },
+      {
+        "slideIndex": 15,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc00224",
+    "name": "Minimalist resume",
+    "category": "深色",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00224/preview.jpg",
+    "palette": [
+      "#191918",
+      "#1E293B",
+      "#FFFFFF",
+      "#E17153",
+      "#EBAC3D",
+      "#92DDDD"
+    ],
+    "theme": {
+      "bg": "#191918",
+      "surface": "#1E293B",
+      "text": "#FFFFFF",
+      "muted": "#CBD5E1",
+      "primary": "#E17153",
+      "accent": "#EBAC3D",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Archivo Black",
+      "minorFont": "DM Sans",
+      "dark": true,
+      "palette": [
+        "#191918",
+        "#1E293B",
+        "#FFFFFF",
+        "#E17153",
+        "#EBAC3D",
+        "#92DDDD"
+      ]
+    },
+    "slideCount": 16,
+    "kinds": {
+      "cover": 1,
+      "image": 6,
+      "cards": 5,
+      "list": 2,
+      "section": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 15,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc00225",
+    "name": "Corporate resume",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00225/preview.jpg",
+    "palette": [
+      "#191919",
+      "#1E293B",
+      "#F8FAFC",
+      "#009490",
+      "#D88CE1",
+      "#E8BFED"
+    ],
+    "theme": {
+      "bg": "#191919",
+      "surface": "#1E293B",
+      "text": "#F8FAFC",
+      "muted": "#CBD5E1",
+      "primary": "#009490",
+      "accent": "#D88CE1",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Rubik",
+      "minorFont": "Rubik",
+      "dark": true,
+      "palette": [
+        "#191919",
+        "#1E293B",
+        "#F8FAFC",
+        "#009490",
+        "#D88CE1",
+        "#E8BFED"
+      ]
+    },
+    "slideCount": 14,
+    "kinds": {
+      "cover": 1,
+      "image": 5,
+      "list": 3,
+      "cards": 2,
+      "section": 2,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "list",
+        "maxPoints": 3,
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "sc00226",
+    "name": "Student resume",
+    "category": "學術",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00226/preview.jpg",
+    "palette": [
+      "#F1F1F1",
+      "#F8FAFC",
+      "#000000",
+      "#2843FF",
+      "#F2D925",
+      "#99B83C"
+    ],
+    "theme": {
+      "bg": "#F1F1F1",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#2843FF",
+      "accent": "#F2D925",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Open Sans",
+      "minorFont": "Open Sans",
+      "dark": false,
+      "palette": [
+        "#F1F1F1",
+        "#F8FAFC",
+        "#000000",
+        "#2843FF",
+        "#F2D925",
+        "#99B83C"
+      ]
+    },
+    "slideCount": 11,
+    "kinds": {
+      "cover": 1,
+      "list": 3,
+      "image": 3,
+      "cards": 2,
+      "section": 1,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 3,
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "list",
+        "maxPoints": 3,
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "sc00227",
+    "name": "Floral Resume Presentation",
+    "category": "深色",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00227/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#022D42",
+      "#EC4F22",
+      "#E8BB2B",
+      "#BADBF3"
+    ],
+    "theme": {
+      "bg": "#022D42",
+      "surface": "#F8FAFC",
+      "text": "#F8FAFC",
+      "muted": "#4B5563",
+      "primary": "#EC4F22",
+      "accent": "#E8BB2B",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Quicksand",
+      "minorFont": "Quicksand",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#022D42",
+        "#EC4F22",
+        "#E8BB2B",
+        "#BADBF3"
+      ]
+    },
+    "slideCount": 17,
+    "kinds": {
+      "cover": 1,
+      "list": 4,
+      "image": 6,
+      "cards": 4,
+      "section": 1,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "list",
+        "maxPoints": 3,
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 15,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      },
+      {
+        "slideIndex": 16,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc00228",
+    "name": "Academic resume",
+    "category": "學術",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00228/preview.jpg",
+    "palette": [
+      "#FDF5B6",
+      "#F8FAFC",
+      "#191918",
+      "#E64FA5",
+      "#5470D6",
+      "#C7CFFB"
+    ],
+    "theme": {
+      "bg": "#FDF5B6",
+      "surface": "#F8FAFC",
+      "text": "#191918",
+      "muted": "#4B5563",
+      "primary": "#E64FA5",
+      "accent": "#5470D6",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Mali Light",
+      "minorFont": "Mali Light",
+      "dark": false,
+      "palette": [
+        "#FDF5B6",
+        "#F8FAFC",
+        "#191918",
+        "#E64FA5",
+        "#5470D6",
+        "#C7CFFB"
+      ]
+    },
+    "slideCount": 13,
+    "kinds": {
+      "cover": 1,
+      "section": 2,
+      "image": 4,
+      "cards": 3,
+      "list": 2,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "sc00229",
+    "name": "Creative resume",
+    "category": "編輯",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00229/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#191919",
+      "#FFACEC",
+      "#7F73E3",
+      "#FFA500"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#191919",
+      "muted": "#4B5563",
+      "primary": "#FFACEC",
+      "accent": "#7F73E3",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Fira Sans Medium",
+      "minorFont": "Fira Sans Medium",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#191919",
+        "#FFACEC",
+        "#7F73E3",
+        "#FFA500"
+      ]
+    },
+    "slideCount": 16,
+    "kinds": {
+      "cover": 1,
+      "list": 3,
+      "image": 4,
+      "cards": 2,
+      "timeline": 3,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      },
+      {
+        "slideIndex": 15,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc00240",
+    "name": "Mathematics Lesson",
+    "category": "深色",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00240/preview.jpg",
+    "palette": [
+      "#423EE1",
+      "#1E293B",
+      "#FFFFFF",
+      "#3833B0",
+      "#FFD966",
+      "#EDECED"
+    ],
+    "theme": {
+      "bg": "#423EE1",
+      "surface": "#1E293B",
+      "text": "#FFFFFF",
+      "muted": "#CBD5E1",
+      "primary": "#3833B0",
+      "accent": "#FFD966",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Poppins Medium",
+      "minorFont": "Poppins Light",
+      "dark": true,
+      "palette": [
+        "#423EE1",
+        "#1E293B",
+        "#FFFFFF",
+        "#3833B0",
+        "#FFD966",
+        "#EDECED"
+      ]
+    },
+    "slideCount": 15,
+    "kinds": {
+      "cover": 1,
+      "list": 1,
+      "cards": 3,
+      "image": 6,
+      "section": 3,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc00242",
+    "name": "Fun social media",
+    "category": "編輯",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00242/preview.jpg",
+    "palette": [
+      "#F1FAEE",
+      "#F8FAFC",
+      "#1D3557",
+      "#A8DADC",
+      "#457B9D",
+      "#FFD16C"
+    ],
+    "theme": {
+      "bg": "#F1FAEE",
+      "surface": "#F8FAFC",
+      "text": "#1D3557",
+      "muted": "#4B5563",
+      "primary": "#A8DADC",
+      "accent": "#457B9D",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Dosis",
+      "minorFont": "Questrial",
+      "dark": false,
+      "palette": [
+        "#F1FAEE",
+        "#F8FAFC",
+        "#1D3557",
+        "#A8DADC",
+        "#457B9D",
+        "#FFD16C"
+      ]
+    },
+    "slideCount": 7,
+    "kinds": {
+      "cards": 2,
+      "image": 2,
+      "section": 2,
+      "list": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc00244",
+    "name": "Colorful Social Media",
+    "category": "編輯",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00244/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#FF7B1B",
+      "#399BE6",
+      "#FF4F63"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#FF7B1B",
+      "accent": "#399BE6",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Just Another Hand",
+      "minorFont": "DM Sans",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#FF7B1B",
+        "#399BE6",
+        "#FF4F63"
+      ]
+    },
+    "slideCount": 16,
+    "kinds": {
+      "cover": 1,
+      "list": 1,
+      "image": 6,
+      "section": 4,
+      "cards": 4
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4欄並列"
+      },
+      {
+        "slideIndex": 15,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc00246",
+    "name": "Social media brand guidelines",
+    "category": "深色",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00246/preview.jpg",
+    "palette": [
+      "#DA8F00",
+      "#1E293B",
+      "#FFFFFF",
+      "#FFD966",
+      "#1D1716"
+    ],
+    "theme": {
+      "bg": "#DA8F00",
+      "surface": "#1E293B",
+      "text": "#FFFFFF",
+      "muted": "#CBD5E1",
+      "primary": "#FFD966",
+      "accent": "#1D1716",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Merriweather Sans",
+      "minorFont": "Merriweather Sans",
+      "dark": true,
+      "palette": [
+        "#DA8F00",
+        "#1E293B",
+        "#FFFFFF",
+        "#FFD966",
+        "#1D1716"
+      ]
+    },
+    "slideCount": 13,
+    "kinds": {
+      "cover": 1,
+      "list": 2,
+      "image": 6,
+      "timeline": 1,
+      "section": 2,
+      "cards": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc00247",
+    "name": "Social media sales",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00247/preview.jpg",
+    "palette": [
+      "#667B5C",
+      "#1E293B",
+      "#F8FAFC",
+      "#FFD966",
+      "#EDF0F2",
+      "#000000"
+    ],
+    "theme": {
+      "bg": "#667B5C",
+      "surface": "#1E293B",
+      "text": "#F8FAFC",
+      "muted": "#CBD5E1",
+      "primary": "#FFD966",
+      "accent": "#EDF0F2",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "DM Sans",
+      "minorFont": "DM Sans",
+      "dark": true,
+      "palette": [
+        "#667B5C",
+        "#1E293B",
+        "#F8FAFC",
+        "#FFD966",
+        "#EDF0F2",
+        "#000000"
+      ]
+    },
+    "slideCount": 14,
+    "kinds": {
+      "cover": 1,
+      "list": 1,
+      "image": 9,
+      "cards": 2,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 3,
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 6圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc00249",
+    "name": "Social media strategy",
+    "category": "編輯",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00249/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#DF5244",
+      "#60CFCF",
+      "#495CE6"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#DF5244",
+      "accent": "#60CFCF",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Poppins Medium",
+      "minorFont": "Poppins Light",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#DF5244",
+        "#60CFCF",
+        "#495CE6"
+      ]
+    },
+    "slideCount": 13,
+    "kinds": {
+      "cover": 1,
+      "list": 3,
+      "image": 3,
+      "section": 5,
+      "cards": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 2,
+        "label": "清單 · 2項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "list",
+        "maxPoints": 5,
+        "label": "清單 · 5項條列"
+      }
+    ]
+  },
+  {
+    "id": "sc00254",
+    "name": "Business Infographic Presentation",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00254/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#7ED8FD",
+      "#00C282",
+      "#1885F1"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#7ED8FD",
+      "accent": "#00C282",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Open Sans Bold",
+      "minorFont": "Noto Sans",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#7ED8FD",
+        "#00C282",
+        "#1885F1"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "cover": 1,
+      "image": 5,
+      "timeline": 1,
+      "cards": 1,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 5,
+        "label": "圖文 · 主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00257",
+    "name": "Elevator Pitch Infographic Presentation",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00257/preview.jpg",
+    "palette": [
+      "#E9FFE8",
+      "#F8FAFC",
+      "#000000",
+      "#F81B1B",
+      "#F4CEE4",
+      "#5CE1E6"
+    ],
+    "theme": {
+      "bg": "#E9FFE8",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#F81B1B",
+      "accent": "#F4CEE4",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Open Sans Extra Bold",
+      "minorFont": "Open Sans Light",
+      "dark": false,
+      "palette": [
+        "#E9FFE8",
+        "#F8FAFC",
+        "#000000",
+        "#F81B1B",
+        "#F4CEE4",
+        "#5CE1E6"
+      ]
+    },
+    "slideCount": 7,
+    "kinds": {
+      "cover": 1,
+      "image": 2,
+      "cards": 2,
+      "section": 1,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "sc00258",
+    "name": "Minimalist Infographic Presentation",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00258/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#DCC2FD",
+      "#C395FF",
+      "#7C2AE8"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#DCC2FD",
+      "accent": "#C395FF",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Zilla Slab Light",
+      "minorFont": "Lato",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#DCC2FD",
+        "#C395FF",
+        "#7C2AE8"
+      ]
+    },
+    "slideCount": 5,
+    "kinds": {
+      "cover": 1,
+      "image": 3,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 左側主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00261",
+    "name": "Check Out This Project Roadmap",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00261/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#111827",
+      "#EE604A",
+      "#4BB8BE",
+      "#A16AE8"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#EE604A",
+      "accent": "#4BB8BE",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Fira Sans",
+      "minorFont": "Assistant",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#111827",
+        "#EE604A",
+        "#4BB8BE",
+        "#A16AE8"
+      ]
+    },
+    "slideCount": 8,
+    "kinds": {
+      "cover": 1,
+      "image": 3,
+      "list": 2,
+      "cards": 1,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "list",
+        "maxPoints": 5,
+        "label": "清單 · 5項條列"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "sc00262",
+    "name": "Check Out This Company Roadmap",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00262/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#111827",
+      "#0C48BB",
+      "#B4E3EF",
+      "#486FB6"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#0C48BB",
+      "accent": "#B4E3EF",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Tenor Sans",
+      "minorFont": "Assistant",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#111827",
+        "#0C48BB",
+        "#B4E3EF",
+        "#486FB6"
+      ]
+    },
+    "slideCount": 8,
+    "kinds": {
+      "cover": 1,
+      "image": 4,
+      "timeline": 1,
+      "section": 1,
+      "cards": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4欄並列"
+      }
+    ]
+  },
+  {
+    "id": "sc00263",
+    "name": "Goal Roadmap",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00263/preview.jpg",
+    "palette": [
+      "#FCBDF8",
+      "#F8FAFC",
+      "#284379",
+      "#FFED00",
+      "#FFEA77",
+      "#888888"
+    ],
+    "theme": {
+      "bg": "#FCBDF8",
+      "surface": "#F8FAFC",
+      "text": "#284379",
+      "muted": "#4B5563",
+      "primary": "#FFED00",
+      "accent": "#284379",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Gloria Hallelujah",
+      "minorFont": "Poppins",
+      "dark": false,
+      "palette": [
+        "#FCBDF8",
+        "#F8FAFC",
+        "#284379",
+        "#FFED00",
+        "#FFEA77",
+        "#888888"
+      ]
+    },
+    "slideCount": 8,
+    "kinds": {
+      "cover": 1,
+      "list": 1,
+      "image": 3,
+      "cards": 2,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 5,
+        "label": "清單 · 5項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc00264",
+    "name": "Opportunity Roadmap",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00264/preview.jpg",
+    "palette": [
+      "#FEF6E0",
+      "#F8FAFC",
+      "#000000",
+      "#00B1D2",
+      "#FE2E60",
+      "#FEBC1D"
+    ],
+    "theme": {
+      "bg": "#FEF6E0",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#00B1D2",
+      "accent": "#FE2E60",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Raleway Black",
+      "minorFont": "Cabin",
+      "dark": false,
+      "palette": [
+        "#FEF6E0",
+        "#F8FAFC",
+        "#000000",
+        "#00B1D2",
+        "#FE2E60",
+        "#FEBC1D"
+      ]
+    },
+    "slideCount": 6,
+    "kinds": {
+      "cover": 1,
+      "image": 3,
+      "cards": 1,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "sc00277",
+    "name": "Discover the Winter Sales",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00277/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#327EEC",
+      "#E52155",
+      "#FBDD67"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#327EEC",
+      "accent": "#E52155",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Playfair Display Black",
+      "minorFont": "Rubik",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#327EEC",
+        "#E52155",
+        "#FBDD67"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "cover": 1,
+      "list": 2,
+      "image": 3,
+      "kpi": 1,
+      "section": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "list",
+        "maxPoints": 3,
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "kpi",
+        "maxPoints": 3,
+        "label": "數據 · 3項KPI"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 左側主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00282",
+    "name": "Check Out This Project Timeline",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00282/preview.jpg",
+    "palette": [
+      "#EBE8E2",
+      "#F8FAFC",
+      "#000000",
+      "#4F81BD",
+      "#C0504D",
+      "#9BBB59"
+    ],
+    "theme": {
+      "bg": "#EBE8E2",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#4F81BD",
+      "accent": "#C0504D",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Merriweather",
+      "minorFont": "Alegreya Sans Medium",
+      "dark": false,
+      "palette": [
+        "#EBE8E2",
+        "#F8FAFC",
+        "#000000",
+        "#4F81BD",
+        "#C0504D",
+        "#9BBB59"
+      ]
+    },
+    "slideCount": 11,
+    "kinds": {
+      "cover": 1,
+      "image": 9,
+      "list": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 5,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00284",
+    "name": "Vertical Timeline",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00284/preview.jpg",
+    "palette": [
+      "#BCC4C0",
+      "#F8FAFC",
+      "#395245",
+      "#4F81BD",
+      "#C0504D",
+      "#9BBB59"
+    ],
+    "theme": {
+      "bg": "#BCC4C0",
+      "surface": "#F8FAFC",
+      "text": "#395245",
+      "muted": "#4B5563",
+      "primary": "#395245",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Caveat",
+      "minorFont": "Barlow Medium",
+      "dark": false,
+      "palette": [
+        "#BCC4C0",
+        "#F8FAFC",
+        "#395245",
+        "#4F81BD",
+        "#C0504D",
+        "#9BBB59"
+      ]
+    },
+    "slideCount": 13,
+    "kinds": {
+      "cover": 1,
+      "image": 9,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 5,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 2圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00290",
+    "name": "Discover the Fascinating History Timeline",
+    "category": "學術",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00290/preview.jpg",
+    "palette": [
+      "#3482CB",
+      "#1E293B",
+      "#FFFFFF",
+      "#D8F67F",
+      "#8EB8DF",
+      "#C0504D"
+    ],
+    "theme": {
+      "bg": "#3482CB",
+      "surface": "#1E293B",
+      "text": "#FFFFFF",
+      "muted": "#CBD5E1",
+      "primary": "#D8F67F",
+      "accent": "#8EB8DF",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Itim",
+      "minorFont": "Itim",
+      "dark": true,
+      "palette": [
+        "#3482CB",
+        "#1E293B",
+        "#FFFFFF",
+        "#D8F67F",
+        "#8EB8DF",
+        "#C0504D"
+      ]
+    },
+    "slideCount": 12,
+    "kinds": {
+      "cover": 1,
+      "timeline": 1,
+      "image": 7,
+      "section": 2,
+      "list": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 右側主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00292",
+    "name": "Fashion Photographer Portfolio",
+    "category": "編輯",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00292/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#95B1C6",
+      "#B4C9D9",
+      "#98A67B"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#95B1C6",
+      "accent": "#B4C9D9",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Nunito Light",
+      "minorFont": "Nunito Light",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#95B1C6",
+        "#B4C9D9",
+        "#98A67B"
+      ]
+    },
+    "slideCount": 14,
+    "kinds": {
+      "cover": 1,
+      "image": 12,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 5,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 2圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00293",
+    "name": "Architecture Portfolio",
+    "category": "深色",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00293/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#111827",
+      "#7ED8FD",
+      "#00C282",
+      "#4F81BD"
+    ],
+    "theme": {
+      "bg": "#000000",
+      "surface": "#F8FAFC",
+      "text": "#F8FAFC",
+      "muted": "#4B5563",
+      "primary": "#7ED8FD",
+      "accent": "#00C282",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Open Sans",
+      "minorFont": "Open Sans",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#111827",
+        "#7ED8FD",
+        "#00C282",
+        "#4F81BD"
+      ]
+    },
+    "slideCount": 7,
+    "kinds": {
+      "image": 7
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 6,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00294",
+    "name": "Simple Pastel Doodles Portfolio",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00294/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#FFDE59",
+      "#775043",
+      "#E66EAA"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#FFDE59",
+      "accent": "#775043",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Lalezar",
+      "minorFont": "Lato",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#FFDE59",
+        "#775043",
+        "#E66EAA"
+      ]
+    },
+    "slideCount": 8,
+    "kinds": {
+      "cover": 1,
+      "image": 7
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 7圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 5圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00299",
+    "name": "Old School Portfolio",
+    "category": "學術",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00299/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#EE2C29",
+      "#4F81BD",
+      "#C0504D"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#EE2C29",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Graduate",
+      "minorFont": "Sanchez",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#EE2C29",
+        "#4F81BD",
+        "#C0504D"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "image": 5,
+      "cards": 2,
+      "section": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00307",
+    "name": "Science Subject For Elementary School Insects",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00307/preview.jpg",
+    "palette": [
+      "#F7EDE2",
+      "#F8FAFC",
+      "#444444",
+      "#BDDEAD",
+      "#F28482",
+      "#F5CAC3"
+    ],
+    "theme": {
+      "bg": "#F7EDE2",
+      "surface": "#F8FAFC",
+      "text": "#444444",
+      "muted": "#4B5563",
+      "primary": "#BDDEAD",
+      "accent": "#F28482",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Luckiest Guy",
+      "minorFont": "Tenor Sans",
+      "dark": false,
+      "palette": [
+        "#F7EDE2",
+        "#F8FAFC",
+        "#444444",
+        "#BDDEAD",
+        "#F28482",
+        "#F5CAC3"
+      ]
+    },
+    "slideCount": 12,
+    "kinds": {
+      "cards": 4,
+      "image": 3,
+      "section": 5
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc00308",
+    "name": "Illustrator Portfolio",
+    "category": "編輯",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00308/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#3B2F20",
+      "#B29E84",
+      "#CFC4B2",
+      "#803F2E"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#3B2F20",
+      "muted": "#4B5563",
+      "primary": "#B29E84",
+      "accent": "#CFC4B2",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Montserrat",
+      "minorFont": "Cabin",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#3B2F20",
+        "#B29E84",
+        "#CFC4B2",
+        "#803F2E"
+      ]
+    },
+    "slideCount": 13,
+    "kinds": {
+      "cover": 1,
+      "image": 8,
+      "timeline": 2,
+      "section": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "sc00310",
+    "name": "Check Out This College Newsletter",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00310/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#28C451",
+      "#883DF8",
+      "#FF4F63"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#28C451",
+      "accent": "#883DF8",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Luckiest Guy",
+      "minorFont": "Poppins",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#28C451",
+        "#883DF8",
+        "#FF4F63"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "cards": 2,
+      "image": 3,
+      "section": 4
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "sc00311",
+    "name": "Check Out This Yellow Teacher Newsletter",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00311/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#545454",
+      "#F8E175",
+      "#FAECA6",
+      "#D5D5D5"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#545454",
+      "muted": "#4B5563",
+      "primary": "#F8E175",
+      "accent": "#FAECA6",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Ubuntu",
+      "minorFont": "Open Sans",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#545454",
+        "#F8E175",
+        "#FAECA6",
+        "#D5D5D5"
+      ]
+    },
+    "slideCount": 11,
+    "kinds": {
+      "cover": 1,
+      "image": 2,
+      "cards": 1,
+      "section": 4,
+      "timeline": 2,
+      "list": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "sc00312",
+    "name": "Minimalistic Newsletter",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00312/preview.jpg",
+    "palette": [
+      "#7DBFF8",
+      "#F8FAFC",
+      "#000000",
+      "#B89D40",
+      "#666666",
+      "#C0C0C0"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#B89D40",
+      "accent": "#666666",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Alice",
+      "minorFont": "Open Sans",
+      "dark": false,
+      "palette": [
+        "#7DBFF8",
+        "#F8FAFC",
+        "#000000",
+        "#B89D40",
+        "#666666",
+        "#C0C0C0"
+      ]
+    },
+    "slideCount": 14,
+    "kinds": {
+      "cover": 1,
+      "section": 4,
+      "cards": 4,
+      "timeline": 1,
+      "image": 3,
+      "list": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "sc00313",
+    "name": "Geometric Email Newsletter",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00313/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#055E5C",
+      "#FDB600",
+      "#888888"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#055E5C",
+      "accent": "#FDB600",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Paytone One",
+      "minorFont": "Open Sans",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#055E5C",
+        "#FDB600",
+        "#888888"
+      ]
+    },
+    "slideCount": 13,
+    "kinds": {
+      "cover": 1,
+      "image": 6,
+      "cards": 2,
+      "section": 2,
+      "timeline": 1,
+      "list": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "list",
+        "maxPoints": 3,
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "sc00320",
+    "name": "Creative Personal Training Plan",
+    "category": "深色",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00320/preview.jpg",
+    "palette": [
+      "#F49B95",
+      "#F8FAFC",
+      "#111827",
+      "#503634",
+      "#FDD8D5",
+      "#4F81BD"
+    ],
+    "theme": {
+      "bg": "#F49B95",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#503634",
+      "accent": "#FDD8D5",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Josefin Sans",
+      "minorFont": "Josefin Sans",
+      "dark": false,
+      "palette": [
+        "#F49B95",
+        "#F8FAFC",
+        "#111827",
+        "#503634",
+        "#FDD8D5",
+        "#4F81BD"
+      ]
+    },
+    "slideCount": 18,
+    "kinds": {
+      "cover": 1,
+      "image": 11,
+      "section": 2,
+      "cards": 1,
+      "list": 2,
+      "kpi": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 15,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 16,
+        "kind": "image",
+        "maxPoints": 5,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 17,
+        "kind": "kpi",
+        "maxPoints": 6,
+        "label": "數據 · 6項KPI"
+      }
+    ]
+  },
+  {
+    "id": "sc00322",
+    "name": "Biotech Startup Pitch Deck",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00322/preview.jpg",
+    "palette": [
+      "#0A3972",
+      "#1E293B",
+      "#FFFFFF",
+      "#4F97ED",
+      "#1F5BA2",
+      "#4F81BD"
+    ],
+    "theme": {
+      "bg": "#0A3972",
+      "surface": "#1E293B",
+      "text": "#FFFFFF",
+      "muted": "#CBD5E1",
+      "primary": "#4F97ED",
+      "accent": "#1F5BA2",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Mukta Mahee ExtraLight",
+      "minorFont": "Mukta Mahee",
+      "dark": true,
+      "palette": [
+        "#0A3972",
+        "#1E293B",
+        "#FFFFFF",
+        "#4F97ED",
+        "#1F5BA2",
+        "#4F81BD"
+      ]
+    },
+    "slideCount": 17,
+    "kinds": {
+      "cover": 1,
+      "list": 5,
+      "timeline": 1,
+      "image": 9,
+      "cards": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 15,
+        "kind": "image",
+        "maxPoints": 5,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 16,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00332",
+    "name": "Minimalist Thesis Defense",
+    "category": "學術",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00332/preview.jpg",
+    "palette": [
+      "#EFEFEF",
+      "#F8FAFC",
+      "#000000",
+      "#1649FF",
+      "#4F81BD",
+      "#C0504D"
+    ],
+    "theme": {
+      "bg": "#EFEFEF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#1649FF",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Archivo Black",
+      "minorFont": "Roboto",
+      "dark": false,
+      "palette": [
+        "#EFEFEF",
+        "#F8FAFC",
+        "#000000",
+        "#1649FF",
+        "#4F81BD",
+        "#C0504D"
+      ]
+    },
+    "slideCount": 12,
+    "kinds": {
+      "cover": 1,
+      "image": 3,
+      "timeline": 2,
+      "cards": 1,
+      "list": 2,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "list",
+        "maxPoints": 3,
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "list",
+        "maxPoints": 3,
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "sc00333",
+    "name": "Minimalist Phd Dissertation",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00333/preview.jpg",
+    "palette": [
+      "#F3F6FA",
+      "#F8FAFC",
+      "#0B1320",
+      "#6874E8",
+      "#FF9F1C",
+      "#4DA1A9"
+    ],
+    "theme": {
+      "bg": "#F3F6FA",
+      "surface": "#F8FAFC",
+      "text": "#0B1320",
+      "muted": "#4B5563",
+      "primary": "#6874E8",
+      "accent": "#FF9F1C",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Playfair Display Black",
+      "minorFont": "Roboto",
+      "dark": false,
+      "palette": [
+        "#F3F6FA",
+        "#F8FAFC",
+        "#0B1320",
+        "#6874E8",
+        "#FF9F1C",
+        "#4DA1A9"
+      ]
+    },
+    "slideCount": 15,
+    "kinds": {
+      "cover": 1,
+      "cards": 2,
+      "image": 3,
+      "list": 5,
+      "section": 3,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc00334",
+    "name": "Formal Research Paper",
+    "category": "學術",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00334/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#ACE2E1",
+      "#F3C5EF",
+      "#B5B5F6"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#ACE2E1",
+      "accent": "#F3C5EF",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Forum",
+      "minorFont": "Sarabun",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#ACE2E1",
+        "#F3C5EF",
+        "#B5B5F6"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "cover": 1,
+      "image": 6,
+      "section": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00335",
+    "name": "Biology Thesis",
+    "category": "學術",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00335/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#403F3F",
+      "#9DD193",
+      "#2C6E49",
+      "#65BB8B"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#403F3F",
+      "muted": "#4B5563",
+      "primary": "#9DD193",
+      "accent": "#2C6E49",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Libre Baskerville",
+      "minorFont": "Libre Baskerville",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#403F3F",
+        "#9DD193",
+        "#2C6E49",
+        "#65BB8B"
+      ]
+    },
+    "slideCount": 13,
+    "kinds": {
+      "cover": 1,
+      "image": 10,
+      "section": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 右側主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00342",
+    "name": "Minimalist Aesthetic Theme",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00342/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#171616",
+      "#75ACB2",
+      "#B0826F",
+      "#EAA28A"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#171616",
+      "muted": "#4B5563",
+      "primary": "#75ACB2",
+      "accent": "#B0826F",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Nunito Light",
+      "minorFont": "Nunito Light",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#171616",
+        "#75ACB2",
+        "#B0826F",
+        "#EAA28A"
+      ]
+    },
+    "slideCount": 14,
+    "kinds": {
+      "cover": 1,
+      "image": 13
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 7圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 7圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 8圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 3圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00346",
+    "name": "3D Modern Background Pitch Deck",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00346/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#111827",
+      "#31479D",
+      "#D94334",
+      "#EF529C"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#31479D",
+      "accent": "#D94334",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Chakra Petch",
+      "minorFont": "Montserrat",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#111827",
+        "#31479D",
+        "#D94334",
+        "#EF529C"
+      ]
+    },
+    "slideCount": 13,
+    "kinds": {
+      "cover": 1,
+      "image": 12
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 6,
+        "label": "圖文 · 2圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00347",
+    "name": "Modern Space Style Thesis",
+    "category": "學術",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00347/preview.jpg",
+    "palette": [
+      "#FF2273",
+      "#1E293B",
+      "#F8FAFC",
+      "#FFD33B",
+      "#00BFC3",
+      "#4F81BD"
+    ],
+    "theme": {
+      "bg": "#FFD33B",
+      "surface": "#1E293B",
+      "text": "#111827",
+      "muted": "#CBD5E1",
+      "primary": "#FFD33B",
+      "accent": "#00BFC3",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Bungee",
+      "minorFont": "Rajdhani",
+      "dark": true,
+      "palette": [
+        "#FF2273",
+        "#1E293B",
+        "#F8FAFC",
+        "#FFD33B",
+        "#00BFC3",
+        "#4F81BD"
+      ]
+    },
+    "slideCount": 11,
+    "kinds": {
+      "cover": 1,
+      "image": 10
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 6圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 6圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 6,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 6圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 8圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 6圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 6,
+        "label": "圖文 · 3圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00363",
+    "name": "Cute Interface Marketing Plan",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00363/preview.jpg",
+    "palette": [
+      "#F6F9F7",
+      "#F8FAFC",
+      "#AC74F8",
+      "#C1EBE6",
+      "#7EDFBE",
+      "#FFE593"
+    ],
+    "theme": {
+      "bg": "#F6F9F7",
+      "surface": "#F8FAFC",
+      "text": "#AC74F8",
+      "muted": "#4B5563",
+      "primary": "#AC74F8",
+      "accent": "#C1EBE6",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Josefin Sans",
+      "minorFont": "Josefin Sans",
+      "dark": false,
+      "palette": [
+        "#F6F9F7",
+        "#F8FAFC",
+        "#AC74F8",
+        "#C1EBE6",
+        "#7EDFBE",
+        "#FFE593"
+      ]
+    },
+    "slideCount": 10,
+    "kinds": {
+      "cover": 1,
+      "image": 9
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 6圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 6,
+        "label": "圖文 · 7圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 6,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 7圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00364",
+    "name": "Charity Event Marketing Plan",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00364/preview.jpg",
+    "palette": [
+      "#D1C9C9",
+      "#F8FAFC",
+      "#5E7F73",
+      "#E39A81",
+      "#F1D487",
+      "#4F81BD"
+    ],
+    "theme": {
+      "bg": "#D1C9C9",
+      "surface": "#F8FAFC",
+      "text": "#5E7F73",
+      "muted": "#4B5563",
+      "primary": "#E39A81",
+      "accent": "#F1D487",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Bitter",
+      "minorFont": "Roboto",
+      "dark": false,
+      "palette": [
+        "#D1C9C9",
+        "#F8FAFC",
+        "#5E7F73",
+        "#E39A81",
+        "#F1D487",
+        "#4F81BD"
+      ]
+    },
+    "slideCount": 12,
+    "kinds": {
+      "cover": 1,
+      "image": 9,
+      "section": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00367",
+    "name": "Cute Animal Newsletter",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00367/preview.jpg",
+    "palette": [
+      "#EDECE7",
+      "#F8FAFC",
+      "#1B233F",
+      "#629F4C",
+      "#68B9E4",
+      "#E995B3"
+    ],
+    "theme": {
+      "bg": "#68B9E4",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#629F4C",
+      "accent": "#68B9E4",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Gaegu",
+      "minorFont": "Gaegu",
+      "dark": false,
+      "palette": [
+        "#EDECE7",
+        "#F8FAFC",
+        "#1B233F",
+        "#629F4C",
+        "#68B9E4",
+        "#E995B3"
+      ]
+    },
+    "slideCount": 10,
+    "kinds": {
+      "image": 9,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 右側主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00373",
+    "name": "Minimalist Aesthetic Resume",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00373/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#CEABDD",
+      "#4F81BD",
+      "#C0504D"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#CEABDD",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Nunito Light",
+      "minorFont": "Nunito Light",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#CEABDD",
+        "#4F81BD",
+        "#C0504D"
+      ]
+    },
+    "slideCount": 13,
+    "kinds": {
+      "cover": 1,
+      "image": 10,
+      "section": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 2圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00375",
+    "name": "Academic Aesthetic School Center",
+    "category": "學術",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00375/preview.jpg",
+    "palette": [
+      "#FFF8EC",
+      "#F8FAFC",
+      "#000000",
+      "#FF4F63",
+      "#7A8C5B",
+      "#EC8C0A"
+    ],
+    "theme": {
+      "bg": "#FFF8EC",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#FF4F63",
+      "accent": "#7A8C5B",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Pacifico",
+      "minorFont": "Arimo",
+      "dark": false,
+      "palette": [
+        "#FFF8EC",
+        "#F8FAFC",
+        "#000000",
+        "#FF4F63",
+        "#7A8C5B",
+        "#EC8C0A"
+      ]
+    },
+    "slideCount": 12,
+    "kinds": {
+      "cover": 1,
+      "image": 9,
+      "section": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 2圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00393",
+    "name": "Data Science Consulting",
+    "category": "深色",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00393/preview.jpg",
+    "palette": [
+      "#DEC0F1",
+      "#F8FAFC",
+      "#7D2AE8",
+      "#4F81BD",
+      "#C0504D",
+      "#9BBB59"
+    ],
+    "theme": {
+      "bg": "#DEC0F1",
+      "surface": "#F8FAFC",
+      "text": "#DEC0F1",
+      "muted": "#4B5563",
+      "primary": "#7D2AE8",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Russo One",
+      "minorFont": "Nunito Sans",
+      "dark": false,
+      "palette": [
+        "#DEC0F1",
+        "#F8FAFC",
+        "#7D2AE8",
+        "#4F81BD",
+        "#C0504D",
+        "#9BBB59"
+      ]
+    },
+    "slideCount": 6,
+    "kinds": {
+      "image": 3,
+      "section": 2,
+      "cards": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 6圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00394",
+    "name": "Blockchain Company Pitch Deck",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00394/preview.jpg",
+    "palette": [
+      "#D9D9D9",
+      "#F8FAFC",
+      "#2D2D2D",
+      "#EBFF45",
+      "#4F81BD",
+      "#C0504D"
+    ],
+    "theme": {
+      "bg": "#D9D9D9",
+      "surface": "#F8FAFC",
+      "text": "#2D2D2D",
+      "muted": "#4B5563",
+      "primary": "#EBFF45",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Staatliches",
+      "minorFont": "Quicksand",
+      "dark": false,
+      "palette": [
+        "#D9D9D9",
+        "#F8FAFC",
+        "#2D2D2D",
+        "#EBFF45",
+        "#4F81BD",
+        "#C0504D"
+      ]
+    },
+    "slideCount": 13,
+    "kinds": {
+      "cover": 1,
+      "image": 3,
+      "list": 4,
+      "cards": 2,
+      "section": 3
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 5,
+        "label": "圖文 · 左側主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00395",
+    "name": "Medical Techonology Breakthroughs",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00395/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#111827",
+      "#014E97",
+      "#2994E5",
+      "#41B8D5"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#014E97",
+      "accent": "#2994E5",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Libre Baskerville",
+      "minorFont": "Libre Franklin Light",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#111827",
+        "#014E97",
+        "#2994E5",
+        "#41B8D5"
+      ]
+    },
+    "slideCount": 16,
+    "kinds": {
+      "cover": 1,
+      "list": 5,
+      "image": 7,
+      "section": 2,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "list",
+        "maxPoints": 5,
+        "label": "清單 · 5項條列"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "image",
+        "maxPoints": 6,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 15,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "sc00397",
+    "name": "Illustrative Technology Thesis",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00397/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#111827",
+      "#60B3DD",
+      "#6CE5E8",
+      "#1B89DA"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#60B3DD",
+      "accent": "#6CE5E8",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Teko Medium",
+      "minorFont": "Montserrat",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#111827",
+        "#60B3DD",
+        "#6CE5E8",
+        "#1B89DA"
+      ]
+    },
+    "slideCount": 20,
+    "kinds": {
+      "cover": 1,
+      "image": 9,
+      "section": 4,
+      "list": 3,
+      "timeline": 2,
+      "kpi": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 2,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "list",
+        "maxPoints": 3,
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 15,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 16,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 17,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 18,
+        "kind": "kpi",
+        "maxPoints": 6,
+        "label": "數據 · 6項KPI"
+      },
+      {
+        "slideIndex": 19,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "sc00412",
+    "name": "Discover the Green Vintage Notebook Science",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00412/preview.jpg",
+    "palette": [
+      "#7DB898",
+      "#F8FAFC",
+      "#3A7D4D",
+      "#205930",
+      "#649F75",
+      "#4F81BD"
+    ],
+    "theme": {
+      "bg": "#7DB898",
+      "surface": "#F8FAFC",
+      "text": "#3A7D4D",
+      "muted": "#4B5563",
+      "primary": "#3A7D4D",
+      "accent": "#205930",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Sriracha",
+      "minorFont": "Sriracha",
+      "dark": false,
+      "palette": [
+        "#7DB898",
+        "#F8FAFC",
+        "#3A7D4D",
+        "#205930",
+        "#649F75",
+        "#4F81BD"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "cover": 1,
+      "image": 6,
+      "cards": 1,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 6,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00413",
+    "name": "Science Subject For Middle School Pollution",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00413/preview.jpg",
+    "palette": [
+      "#4054BB",
+      "#1E293B",
+      "#9EEFBC",
+      "#6980FA",
+      "#4F81BD",
+      "#C0504D"
+    ],
+    "theme": {
+      "bg": "#4054BB",
+      "surface": "#1E293B",
+      "text": "#9EEFBC",
+      "muted": "#CBD5E1",
+      "primary": "#9EEFBC",
+      "accent": "#6980FA",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Inter",
+      "minorFont": "Inter",
+      "dark": true,
+      "palette": [
+        "#4054BB",
+        "#1E293B",
+        "#9EEFBC",
+        "#6980FA",
+        "#4F81BD",
+        "#C0504D"
+      ]
+    },
+    "slideCount": 8,
+    "kinds": {
+      "image": 6,
+      "cards": 1,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00414",
+    "name": "Science Subject For Middle School Chemistry",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00414/preview.jpg",
+    "palette": [
+      "#EDEBE7",
+      "#F8FAFC",
+      "#EF4824",
+      "#71BDD8",
+      "#1BA5D6",
+      "#FFCC14"
+    ],
+    "theme": {
+      "bg": "#EDEBE7",
+      "surface": "#F8FAFC",
+      "text": "#EF4824",
+      "muted": "#4B5563",
+      "primary": "#EF4824",
+      "accent": "#71BDD8",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Montserrat Black",
+      "minorFont": "Montserrat SemiBold",
+      "dark": false,
+      "palette": [
+        "#EDEBE7",
+        "#F8FAFC",
+        "#EF4824",
+        "#71BDD8",
+        "#1BA5D6",
+        "#FFCC14"
+      ]
+    },
+    "slideCount": 8,
+    "kinds": {
+      "cover": 1,
+      "image": 4,
+      "section": 2,
+      "cards": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4欄並列"
+      }
+    ]
+  },
+  {
+    "id": "sc00415",
+    "name": "Science Subject For Middle School Healthy Living",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00415/preview.jpg",
+    "palette": [
+      "#2487CF",
+      "#1E293B",
+      "#FDFD54",
+      "#FF75CF",
+      "#00995E",
+      "#764AE6"
+    ],
+    "theme": {
+      "bg": "#00995E",
+      "surface": "#1E293B",
+      "text": "#F8FAFC",
+      "muted": "#CBD5E1",
+      "primary": "#FDFD54",
+      "accent": "#FF75CF",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Walter Turncoat",
+      "minorFont": "Walter Turncoat",
+      "dark": true,
+      "palette": [
+        "#2487CF",
+        "#1E293B",
+        "#FDFD54",
+        "#FF75CF",
+        "#00995E",
+        "#764AE6"
+      ]
+    },
+    "slideCount": 6,
+    "kinds": {
+      "image": 5,
+      "cards": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc00424",
+    "name": "Music Streaming App Pitch Deck Teal And Blue Creative Presentation",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00424/preview.jpg",
+    "palette": [
+      "#000000",
+      "#1E293B",
+      "#FFFFFF",
+      "#4F81BD",
+      "#C0504D",
+      "#9BBB59"
+    ],
+    "theme": {
+      "bg": "#000000",
+      "surface": "#1E293B",
+      "text": "#FFFFFF",
+      "muted": "#CBD5E1",
+      "primary": "#4F81BD",
+      "accent": "#C0504D",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Fira Sans Black",
+      "minorFont": "Open Sans",
+      "dark": true,
+      "palette": [
+        "#000000",
+        "#1E293B",
+        "#FFFFFF",
+        "#4F81BD",
+        "#C0504D",
+        "#9BBB59"
+      ]
+    },
+    "slideCount": 15,
+    "kinds": {
+      "cover": 1,
+      "image": 14
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 8圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 10圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 10圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 7圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 8圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 9圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 11圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 10圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 11圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 8圖拼貼"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 8圖拼貼"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 10圖拼貼"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 10圖拼貼"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 10圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00448",
+    "name": "Pastel Shapes And Illustrative Company Profile",
+    "category": "編輯",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00448/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#B8C481",
+      "#9DDDCB",
+      "#8A9CE8"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#B8C481",
+      "accent": "#9DDDCB",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Sansita ExtraBold",
+      "minorFont": "Sansita ExtraBold",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#B8C481",
+        "#9DDDCB",
+        "#8A9CE8"
+      ]
+    },
+    "slideCount": 11,
+    "kinds": {
+      "cover": 1,
+      "image": 10
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 6圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 7圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 8圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 4圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00452",
+    "name": "Animated App Pitch Deck",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00452/preview.jpg",
+    "palette": [
+      "#D4DECF",
+      "#F8FAFC",
+      "#202A79",
+      "#EB9F41",
+      "#4F81BD",
+      "#C0504D"
+    ],
+    "theme": {
+      "bg": "#D4DECF",
+      "surface": "#F8FAFC",
+      "text": "#202A79",
+      "muted": "#4B5563",
+      "primary": "#EB9F41",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Cinzel Decorative",
+      "minorFont": "Cinzel Decorative",
+      "dark": false,
+      "palette": [
+        "#D4DECF",
+        "#F8FAFC",
+        "#202A79",
+        "#EB9F41",
+        "#4F81BD",
+        "#C0504D"
+      ]
+    },
+    "slideCount": 14,
+    "kinds": {
+      "list": 2,
+      "image": 9,
+      "section": 1,
+      "cards": 1,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "cards",
+        "maxPoints": 6,
+        "label": "卡片 · 6格矩陣"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "timeline",
+        "maxPoints": 6,
+        "label": "時間軸 · 6節點"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      }
+    ]
+  },
+  {
+    "id": "sc00455",
+    "name": "Animated Consulting Deck",
+    "category": "深色",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00455/preview.jpg",
+    "palette": [
+      "#5CFF86",
+      "#F8FAFC",
+      "#0F2133",
+      "#6420FF",
+      "#FF4F63",
+      "#FFE70F"
+    ],
+    "theme": {
+      "bg": "#5CFF86",
+      "surface": "#F8FAFC",
+      "text": "#0F2133",
+      "muted": "#4B5563",
+      "primary": "#6420FF",
+      "accent": "#FF4F63",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Arial",
+      "minorFont": "DM Sans",
+      "dark": false,
+      "palette": [
+        "#5CFF86",
+        "#F8FAFC",
+        "#0F2133",
+        "#6420FF",
+        "#FF4F63",
+        "#FFE70F"
+      ]
+    },
+    "slideCount": 13,
+    "kinds": {
+      "timeline": 1,
+      "list": 5,
+      "image": 6,
+      "cards": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "list",
+        "maxPoints": 5,
+        "label": "清單 · 5項條列"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc00475",
+    "name": "Retro Internet Aesthetic Markeitng Plan",
+    "category": "編輯",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00475/preview.jpg",
+    "palette": [
+      "#70B0B1",
+      "#F8FAFC",
+      "#000000",
+      "#F8D941",
+      "#DFF2A8",
+      "#83DBD1"
+    ],
+    "theme": {
+      "bg": "#70B0B1",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#F8D941",
+      "accent": "#DFF2A8",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Poppins ExtraBold",
+      "minorFont": "Poppins",
+      "dark": false,
+      "palette": [
+        "#70B0B1",
+        "#F8FAFC",
+        "#000000",
+        "#F8D941",
+        "#DFF2A8",
+        "#83DBD1"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "cover": 1,
+      "image": 8
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 4圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc00550",
+    "name": "Check Out This Scrap Book School Newsletter",
+    "category": "學術",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc00550/preview.jpg",
+    "palette": [
+      "#5488BA",
+      "#1E293B",
+      "#F8FAFC",
+      "#FF4F63",
+      "#186AB4",
+      "#FABB17"
+    ],
+    "theme": {
+      "bg": "#5488BA",
+      "surface": "#1E293B",
+      "text": "#F8FAFC",
+      "muted": "#CBD5E1",
+      "primary": "#FF4F63",
+      "accent": "#186AB4",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Paytone One",
+      "minorFont": "Nunito Sans",
+      "dark": true,
+      "palette": [
+        "#5488BA",
+        "#1E293B",
+        "#F8FAFC",
+        "#FF4F63",
+        "#186AB4",
+        "#FABB17"
+      ]
+    },
+    "slideCount": 6,
+    "kinds": {
+      "image": 6
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 6圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 6圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc01006",
+    "name": "Glassmorphism Style Proposal",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc01006/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#FDBD53",
+      "#FFEA5F",
+      "#FFF4AB"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#FDBD53",
+      "accent": "#FFEA5F",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Bebas Neue",
+      "minorFont": "Fira Code",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#FDBD53",
+        "#FFEA5F",
+        "#FFF4AB"
+      ]
+    },
+    "slideCount": 15,
+    "kinds": {
+      "cover": 1,
+      "section": 4,
+      "image": 9,
+      "cards": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 6圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc01222",
+    "name": "Art Nouveau Aesthetic Pitch Deck",
+    "category": "編輯",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc01222/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#F5AD4C",
+      "#BB384E",
+      "#4F2A63"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#F5AD4C",
+      "accent": "#BB384E",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Anton",
+      "minorFont": "Marcellus",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#F5AD4C",
+        "#BB384E",
+        "#4F2A63"
+      ]
+    },
+    "slideCount": 8,
+    "kinds": {
+      "cover": 1,
+      "image": 2,
+      "section": 1,
+      "compare": 1,
+      "cards": 1,
+      "list": 2
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "compare",
+        "maxPoints": 2,
+        "label": "對比 · 雙欄比較"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "list",
+        "maxPoints": 3,
+        "label": "清單 · 3項條列"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc01253",
+    "name": "Create Engaging",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc01253/preview.jpg",
+    "palette": [
+      "#4D4D4D",
+      "#1E293B",
+      "#F8FAFC",
+      "#FFBD59",
+      "#CACACA",
+      "#A6A6A6"
+    ],
+    "theme": {
+      "bg": "#4D4D4D",
+      "surface": "#1E293B",
+      "text": "#F8FAFC",
+      "muted": "#CBD5E1",
+      "primary": "#FFBD59",
+      "accent": "#CACACA",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Chakra Petch",
+      "minorFont": "B612",
+      "dark": true,
+      "palette": [
+        "#4D4D4D",
+        "#1E293B",
+        "#F8FAFC",
+        "#FFBD59",
+        "#CACACA",
+        "#A6A6A6"
+      ]
+    },
+    "slideCount": 16,
+    "kinds": {
+      "cover": 1,
+      "image": 14,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 15,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "sc01254",
+    "name": "Athletic Trainer Portfolio",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc01254/preview.jpg",
+    "palette": [
+      "#2E2E2E",
+      "#1E293B",
+      "#FFFFFF",
+      "#CE435E",
+      "#A6A6A6",
+      "#888888"
+    ],
+    "theme": {
+      "bg": "#2E2E2E",
+      "surface": "#1E293B",
+      "text": "#FFFFFF",
+      "muted": "#CBD5E1",
+      "primary": "#CE435E",
+      "accent": "#A6A6A6",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Black Ops One",
+      "minorFont": "Prata",
+      "dark": true,
+      "palette": [
+        "#2E2E2E",
+        "#1E293B",
+        "#FFFFFF",
+        "#CE435E",
+        "#A6A6A6",
+        "#888888"
+      ]
+    },
+    "slideCount": 15,
+    "kinds": {
+      "cover": 1,
+      "timeline": 1,
+      "image": 9,
+      "compare": 1,
+      "kpi": 1,
+      "list": 1,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "compare",
+        "maxPoints": 2,
+        "label": "對比 · 雙欄比較"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "kpi",
+        "maxPoints": 3,
+        "label": "數據 · 3項KPI"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 12,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 13,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 14,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "sc01257",
+    "name": "Memphis Marketing Plan",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc01257/preview.jpg",
+    "palette": [
+      "#FFFFFF",
+      "#F8FAFC",
+      "#000000",
+      "#FFC418",
+      "#E30350",
+      "#0E8CFE"
+    ],
+    "theme": {
+      "bg": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#FFC418",
+      "accent": "#E30350",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Bungee",
+      "minorFont": "Lato",
+      "dark": false,
+      "palette": [
+        "#FFFFFF",
+        "#F8FAFC",
+        "#000000",
+        "#FFC418",
+        "#E30350",
+        "#0E8CFE"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "cover": 1,
+      "image": 7,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 3,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 7圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 5,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc01282",
+    "name": "Digital Company Newletter",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc01282/preview.jpg",
+    "palette": [
+      "#EFD3B1",
+      "#F8FAFC",
+      "#000000",
+      "#D4B592",
+      "#4F81BD",
+      "#C0504D"
+    ],
+    "theme": {
+      "bg": "#EFD3B1",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#D4B592",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Germania One",
+      "minorFont": "Germania One",
+      "dark": false,
+      "palette": [
+        "#EFD3B1",
+        "#F8FAFC",
+        "#000000",
+        "#D4B592",
+        "#4F81BD",
+        "#C0504D"
+      ]
+    },
+    "slideCount": 6,
+    "kinds": {
+      "image": 5,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      }
+    ]
+  },
+  {
+    "id": "sc01300",
+    "name": "Stem Education Workshop For Teachers",
+    "category": "學術",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc01300/preview.jpg",
+    "palette": [
+      "#EDD6B3",
+      "#F8FAFC",
+      "#3E1B0F",
+      "#6A4427",
+      "#4F81BD",
+      "#C0504D"
+    ],
+    "theme": {
+      "bg": "#EDD6B3",
+      "surface": "#F8FAFC",
+      "text": "#3E1B0F",
+      "muted": "#4B5563",
+      "primary": "#6A4427",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Girassol",
+      "minorFont": "Halant",
+      "dark": false,
+      "palette": [
+        "#EDD6B3",
+        "#F8FAFC",
+        "#3E1B0F",
+        "#6A4427",
+        "#4F81BD",
+        "#C0504D"
+      ]
+    },
+    "slideCount": 11,
+    "kinds": {
+      "cover": 1,
+      "timeline": 1,
+      "image": 7,
+      "compare": 1,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "compare",
+        "maxPoints": 2,
+        "label": "對比 · 雙欄比較"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "sc01307",
+    "name": "Cute And Animated Marketing Plan",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc01307/preview.jpg",
+    "palette": [
+      "#E3D1C4",
+      "#F8FAFC",
+      "#4C392A",
+      "#F6EFEF",
+      "#4285F4",
+      "#212121"
+    ],
+    "theme": {
+      "bg": "#E3D1C4",
+      "surface": "#F8FAFC",
+      "text": "#4C392A",
+      "muted": "#4B5563",
+      "primary": "#4C392A",
+      "accent": "#F6EFEF",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Josefin Sans",
+      "minorFont": "Josefin Sans",
+      "dark": false,
+      "palette": [
+        "#E3D1C4",
+        "#F8FAFC",
+        "#4C392A",
+        "#F6EFEF",
+        "#4285F4",
+        "#212121"
+      ]
+    },
+    "slideCount": 12,
+    "kinds": {
+      "image": 12
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 7圖拼貼"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 8圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 9圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 8圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 9圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 7圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 10圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 8圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 10圖拼貼"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 8圖拼貼"
+      },
+      {
+        "slideIndex": 11,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 11圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc01586",
+    "name": "Check Out This Animated Creative Business",
+    "category": "編輯",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc01586/preview.jpg",
+    "palette": [
+      "#02A0C3",
+      "#1E293B",
+      "#F8FAFC",
+      "#4F81BD",
+      "#C0504D",
+      "#9BBB59"
+    ],
+    "theme": {
+      "bg": "#02A0C3",
+      "surface": "#1E293B",
+      "text": "#F8FAFC",
+      "muted": "#CBD5E1",
+      "primary": "#4F81BD",
+      "accent": "#C0504D",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Josefin Sans",
+      "minorFont": "Josefin Sans",
+      "dark": true,
+      "palette": [
+        "#02A0C3",
+        "#1E293B",
+        "#F8FAFC",
+        "#4F81BD",
+        "#C0504D",
+        "#9BBB59"
+      ]
+    },
+    "slideCount": 10,
+    "kinds": {
+      "cover": 1,
+      "image": 9
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc01664",
+    "name": "Stocks Trading Business Plan",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc01664/preview.jpg",
+    "palette": [
+      "#DFC7AB",
+      "#F8FAFC",
+      "#7B5325",
+      "#4F81BD",
+      "#C0504D",
+      "#9BBB59"
+    ],
+    "theme": {
+      "bg": "#DFC7AB",
+      "surface": "#F8FAFC",
+      "text": "#7B5325",
+      "muted": "#4B5563",
+      "primary": "#7B5325",
+      "accent": "#4F81BD",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Roboto Black",
+      "minorFont": "Roboto",
+      "dark": false,
+      "palette": [
+        "#DFC7AB",
+        "#F8FAFC",
+        "#7B5325",
+        "#4F81BD",
+        "#C0504D",
+        "#9BBB59"
+      ]
+    },
+    "slideCount": 6,
+    "kinds": {
+      "cover": 1,
+      "image": 5
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc02064",
+    "name": "French Fashion Aesthetic Marketing Plan",
+    "category": "編輯",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc02064/preview.jpg",
+    "palette": [
+      "#F7BCBB",
+      "#F8FAFC",
+      "#DB4274",
+      "#FDF3F3",
+      "#4F81BD",
+      "#C0504D"
+    ],
+    "theme": {
+      "bg": "#F7BCBB",
+      "surface": "#F8FAFC",
+      "text": "#DB4274",
+      "muted": "#4B5563",
+      "primary": "#FDF3F3",
+      "accent": "#DB4274",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Dancing Script",
+      "minorFont": "Poppins",
+      "dark": false,
+      "palette": [
+        "#F7BCBB",
+        "#F8FAFC",
+        "#DB4274",
+        "#FDF3F3",
+        "#4F81BD",
+        "#C0504D"
+      ]
+    },
+    "slideCount": 5,
+    "kinds": {
+      "image": 5
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 6圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 3圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc02310",
+    "name": "Discover How This Infographic Dashboard",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc02310/preview.jpg",
+    "palette": [
+      "#F4EAF7",
+      "#F8FAFC",
+      "#000000",
+      "#4285F4",
+      "#212121",
+      "#78909C"
+    ],
+    "theme": {
+      "bg": "#F4EAF7",
+      "surface": "#F8FAFC",
+      "text": "#000000",
+      "muted": "#4B5563",
+      "primary": "#4285F4",
+      "accent": "#212121",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Lato Light",
+      "minorFont": "Lato Light",
+      "dark": false,
+      "palette": [
+        "#F4EAF7",
+        "#F8FAFC",
+        "#000000",
+        "#4285F4",
+        "#212121",
+        "#78909C"
+      ]
+    },
+    "slideCount": 8,
+    "kinds": {
+      "cover": 1,
+      "timeline": 3,
+      "compare": 1,
+      "image": 2,
+      "cards": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "compare",
+        "maxPoints": 2,
+        "label": "對比 · 雙欄比較"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "timeline",
+        "maxPoints": 3,
+        "label": "時間軸 · 3節點"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 左側主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc02326",
+    "name": "McKinsey Consulting Report",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc02326/preview.jpg",
+    "palette": [
+      "#E7E7E7",
+      "#F8FAFC",
+      "#111827",
+      "#0B6AE9",
+      "#888888",
+      "#0F1A38"
+    ],
+    "theme": {
+      "bg": "#E7E7E7",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#0B6AE9",
+      "accent": "#888888",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Cardo",
+      "minorFont": "Inter Light",
+      "dark": false,
+      "palette": [
+        "#E7E7E7",
+        "#F8FAFC",
+        "#111827",
+        "#0B6AE9",
+        "#888888",
+        "#0F1A38"
+      ]
+    },
+    "slideCount": 5,
+    "kinds": {
+      "cover": 1,
+      "image": 3,
+      "cards": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 5,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 6,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      }
+    ]
+  },
+  {
+    "id": "sc02600",
+    "name": "Interior Design Portfolio",
+    "category": "深色",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc02600/preview.jpg",
+    "palette": [
+      "#A70000",
+      "#1E293B",
+      "#FFFFFF",
+      "#4285F4",
+      "#212121",
+      "#78909C"
+    ],
+    "theme": {
+      "bg": "#A70000",
+      "surface": "#1E293B",
+      "text": "#FFFFFF",
+      "muted": "#CBD5E1",
+      "primary": "#4285F4",
+      "accent": "#212121",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Playfair Display",
+      "minorFont": "Playfair Display",
+      "dark": true,
+      "palette": [
+        "#A70000",
+        "#1E293B",
+        "#FFFFFF",
+        "#4285F4",
+        "#212121",
+        "#78909C"
+      ]
+    },
+    "slideCount": 8,
+    "kinds": {
+      "cover": 1,
+      "list": 1,
+      "image": 5,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "label": "封面 · 原版幾何"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 5圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 5,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 5,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "sc02851",
+    "name": "Web Designer Portfolio",
+    "category": "深色",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc02851/preview.jpg",
+    "palette": [
+      "#000000",
+      "#1E293B",
+      "#FFFFFF",
+      "#BFD2E2",
+      "#E359FF",
+      "#4F81BD"
+    ],
+    "theme": {
+      "bg": "#000000",
+      "surface": "#1E293B",
+      "text": "#FFFFFF",
+      "muted": "#CBD5E1",
+      "primary": "#BFD2E2",
+      "accent": "#E359FF",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Michroma",
+      "minorFont": "Michroma",
+      "dark": true,
+      "palette": [
+        "#000000",
+        "#1E293B",
+        "#FFFFFF",
+        "#BFD2E2",
+        "#E359FF",
+        "#4F81BD"
+      ]
+    },
+    "slideCount": 11,
+    "kinds": {
+      "cover": 1,
+      "image": 8,
+      "section": 1,
+      "list": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 6圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "list",
+        "maxPoints": 5,
+        "label": "清單 · 5項條列"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 10,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      }
+    ]
+  },
+  {
+    "id": "sc02852",
+    "name": "Check Out This 90 Day Planning Timeline",
+    "category": "深色",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc02852/preview.jpg",
+    "palette": [
+      "#0F1A38",
+      "#1E293B",
+      "#FFFFFF",
+      "#FABDE1",
+      "#4F81BD",
+      "#C0504D"
+    ],
+    "theme": {
+      "bg": "#0F1A38",
+      "surface": "#1E293B",
+      "text": "#FFFFFF",
+      "muted": "#CBD5E1",
+      "primary": "#FABDE1",
+      "accent": "#4F81BD",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Alata",
+      "minorFont": "Alata",
+      "dark": true,
+      "palette": [
+        "#0F1A38",
+        "#1E293B",
+        "#FFFFFF",
+        "#FABDE1",
+        "#4F81BD",
+        "#C0504D"
+      ]
+    },
+    "slideCount": 8,
+    "kinds": {
+      "cover": 1,
+      "image": 6,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 1,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      }
+    ]
+  },
+  {
+    "id": "sc03254",
+    "name": "Digital Transformation Proposal",
+    "category": "科技",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc03254/preview.jpg",
+    "palette": [
+      "#F89C59",
+      "#F8FAFC",
+      "#111827",
+      "#3156A6",
+      "#5478C6",
+      "#CFEDFF"
+    ],
+    "theme": {
+      "bg": "#F89C59",
+      "surface": "#F8FAFC",
+      "text": "#111827",
+      "muted": "#4B5563",
+      "primary": "#3156A6",
+      "accent": "#5478C6",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Barlow Black",
+      "minorFont": "Inter SemiBold",
+      "dark": false,
+      "palette": [
+        "#F89C59",
+        "#F8FAFC",
+        "#111827",
+        "#3156A6",
+        "#5478C6",
+        "#CFEDFF"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "cover": 1,
+      "image": 7,
+      "list": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "image",
+        "maxPoints": 4,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 1,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 4圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 2,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 6圖拼貼"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 主圖"
+      }
+    ]
+  },
+  {
+    "id": "sc04018",
+    "name": "Real Estate Investment",
+    "category": "商務",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc04018/preview.jpg",
+    "palette": [
+      "#3F3F3F",
+      "#1E293B",
+      "#FFFFFF",
+      "#527454",
+      "#4F81BD",
+      "#C0504D"
+    ],
+    "theme": {
+      "bg": "#3F3F3F",
+      "surface": "#1E293B",
+      "text": "#FFFFFF",
+      "muted": "#CBD5E1",
+      "primary": "#527454",
+      "accent": "#4F81BD",
+      "border": "rgba(255,255,255,0.16)",
+      "majorFont": "Amiko",
+      "minorFont": "Inter",
+      "dark": true,
+      "palette": [
+        "#3F3F3F",
+        "#1E293B",
+        "#FFFFFF",
+        "#527454",
+        "#4F81BD",
+        "#C0504D"
+      ]
+    },
+    "slideCount": 9,
+    "kinds": {
+      "cover": 1,
+      "list": 1,
+      "image": 6,
+      "timeline": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 1,
+        "label": "清單 · 1項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 3圖拼貼"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "timeline",
+        "maxPoints": 4,
+        "label": "時間軸 · 4節點"
+      }
+    ]
+  },
+  {
+    "id": "sc04174",
+    "name": "Minimalist Gym Presentation",
+    "category": "極簡",
+    "source": "SlidesCarnival",
+    "cover": "templates/sc04174/preview.jpg",
+    "palette": [
+      "#FEF8FA",
+      "#F8FAFC",
+      "#1C1C1C",
+      "#CADDAD",
+      "#FDD7C6",
+      "#4F81BD"
+    ],
+    "theme": {
+      "bg": "#FEF8FA",
+      "surface": "#F8FAFC",
+      "text": "#1C1C1C",
+      "muted": "#4B5563",
+      "primary": "#CADDAD",
+      "accent": "#FDD7C6",
+      "border": "rgba(17,24,39,0.14)",
+      "majorFont": "Work Sans Medium",
+      "minorFont": "Work Sans SemiBold",
+      "dark": false,
+      "palette": [
+        "#FEF8FA",
+        "#F8FAFC",
+        "#1C1C1C",
+        "#CADDAD",
+        "#FDD7C6",
+        "#4F81BD"
+      ]
+    },
+    "slideCount": 10,
+    "kinds": {
+      "cover": 1,
+      "list": 1,
+      "image": 5,
+      "cards": 2,
+      "section": 1
+    },
+    "slidesMeta": [
+      {
+        "slideIndex": 0,
+        "kind": "cover",
+        "maxPoints": 0,
+        "label": "封面 · 圖文主視覺"
+      },
+      {
+        "slideIndex": 1,
+        "kind": "list",
+        "maxPoints": 5,
+        "label": "清單 · 5項條列"
+      },
+      {
+        "slideIndex": 2,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 右側主圖"
+      },
+      {
+        "slideIndex": 3,
+        "kind": "image",
+        "maxPoints": 0,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 4,
+        "kind": "image",
+        "maxPoints": 5,
+        "label": "圖文 · 2圖拼貼"
+      },
+      {
+        "slideIndex": 5,
+        "kind": "cards",
+        "maxPoints": 4,
+        "label": "卡片 · 4格矩陣"
+      },
+      {
+        "slideIndex": 6,
+        "kind": "section",
+        "maxPoints": 0,
+        "label": "章節 · 過場標題"
+      },
+      {
+        "slideIndex": 7,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 8,
+        "kind": "image",
+        "maxPoints": 3,
+        "label": "圖文 · 左側主圖"
+      },
+      {
+        "slideIndex": 9,
+        "kind": "cards",
+        "maxPoints": 3,
+        "label": "卡片 · 3欄並列"
+      }
+    ]
+  }
+]
